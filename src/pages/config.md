@@ -1,5 +1,3 @@
-<!-- markdownlint-disable MD042 -->
-
 - pathPrefix:
     - /commerce/storefront/
 

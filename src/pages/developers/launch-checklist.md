@@ -13,7 +13,7 @@ Complete these steps before production traffic reaches your Adobe Commerce Store
 
 If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a storefront on Edge Delivery Services, start with the Optimizer program linked here: [Launch checklist (Adobe Commerce Optimizer) on Experience League](https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist). This ensures Cloud, Optimizer, and publishing stay aligned before moving on to storefront-specific tasks.
 
-<!-- Mirrors EL Optimizer checklist: Finalize Storefront Experience > Content and Authoring — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > Content and Authoring — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Content and authoring
 
@@ -37,7 +37,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] If Adobe Experience Platform (AEP) is configured, test the configured datastream.
 - [ ] Migrate customized `delayed.js` logic and check for trackers elsewhere that bypass consent. Brief support and launch teams about the limits on analytics and behavior-based recommendation data before consent. Publish the documentation with the code deployment.
 
-<!-- Mirrors EL Optimizer checklist: Finalize Storefront Experience > SEO and Indexing — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > SEO and Indexing — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### SEO and indexing
 
@@ -57,7 +57,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] For multilingual sites, include `hreflang` tags in the sitemap.
 - [ ] Review the Google Search Console coverage report and resolve any indexing errors.
 
-<!-- Mirrors EL Optimizer checklist: Finalize Storefront Experience > Pre-rendering — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > Pre-rendering — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Enable pre-rendering
 
@@ -67,7 +67,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] For each language or region you support, open a sample page and confirm the translated content loads.
 - [ ] Add any extra HTML your project needs (for example, analytics snippets that must appear in the initial HTML). If snippets depend on the Adobe Client Data Layer or storefront events, align them with [Analytics instrumentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/).
 
-<!-- Mirrors EL Optimizer checklist: Finalize Storefront Experience > Performance and Monitoring — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > Performance and Monitoring — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Performance and monitoring
 
@@ -78,7 +78,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Validate that the `environment` field in your [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#analytics) is set to `Testing` while you build, then change it to `Production` when you launch. See [Analytics](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/).
 - [ ] Confirm that your Lighthouse scores are green on key templates and aim for a strong score (for example, `100` on mobile and desktop where practical), using the same checks you already ran on your `.aem.live` preview site.
 
-<!-- Mirrors EL Optimizer checklist: Analytics and Monitoring (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Analytics and Monitoring (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Analytics and monitoring
 
@@ -88,7 +88,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Write down current analytics baselines (page views, bounce rate, and similar metrics) from your reporting tools so your team expects a shift after the new site ships. Separately, record Web Vitals and Lighthouse baselines using [Performance best practices](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/performance/) so you can compare site speed before and after launch.
 - [ ] Walk a test order from add to cart through checkout to the order confirmation page and confirm each step is tracked. See [Validation and testing](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/#validation-and-testing) in Analytics instrumentation (checkout-related events are listed under [Event collection and validation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/#event-collection-and-validation)), and use the [Snowplow debugger example](https://github.com/adobe/commerce-events/tree/main/examples/events/snowplow-debugger) in the commerce-events repository if you need a structured view of storefront events.
 
-<!-- Mirrors EL Optimizer checklist: Finalize Storefront Experience > Security and Access — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > Security and Access — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Security and access
 
@@ -100,7 +100,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Restrict Cross-Origin Resource Sharing (CORS) to the origins your storefront and tools actually use. See [CORS setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/cors-setup/).
 - [ ] Publish a privacy policy and a cookie consent flow that match your regions, including General Data Protection Regulation (GDPR) or California Consumer Privacy Act (CCPA) rules when they apply.
 
-<!-- Mirrors EL Optimizer checklist: Finalize Storefront Experience > CDN and Caching — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > CDN and Caching — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### CDN and caching
 
@@ -117,7 +117,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Confirm that the SSL/TLS certificate is provisioned and verified for the production domain and that HTTPS is enforced everywhere.
 - [ ] Confirm that visitors who type the apex domain and visitors who type `www` both land on the URL you want.
 
-<!-- Overlaps EL Optimizer checklist: Cloud and Optimizer Integration + Storefront and Optimizer Integration (storefront-side config only) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Overlaps EL Optimizer checklist: Cloud and Optimizer Integration + Storefront and Optimizer Integration (storefront-side config only) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Catalog service
 
@@ -145,7 +145,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 
 - [ ] Confirm production readiness and the launch date with the team responsible for your catalog integration.
 
-<!-- Mirrors EL Optimizer checklist: Testing (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Testing (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Testing
 
@@ -165,7 +165,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Establish a post-launch 404 monitoring plan.
 - [ ] Test your rollback plan to confirm it works if launch issues occur.
 
-<!-- Mirrors EL Optimizer checklist: Launch Day and Post-Launch (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05. -->
+[//]: # "Mirrors EL Optimizer checklist: Launch Day and Post-Launch (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Launch day and post-launch
 

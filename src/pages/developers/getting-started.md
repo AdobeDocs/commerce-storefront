@@ -3,9 +3,6 @@ title: Getting started as a developer
 description: Create or join an Adobe Commerce storefront project, run a local preview, and start customizing its design and included shopping features.
 ---
 
-import Diagram from '@components/Diagram.astro';
-import { Steps } from '@astrojs/starlight/components';
-
 # Getting started as a developer
 
 Welcome to storefront development. Every Adobe Commerce storefront begins with ready-made starter code. Product details, cart, checkout, and other shopping features are already included and integrated into Commerce blocks, so your work goes into making the storefront look and feel like your brand.
@@ -55,27 +52,27 @@ backend.](./images/developer-what-you-own.png)
 - **Initializers:** Set up each drop-in, including its API endpoint and labels, for example in `scripts/initializers/cart.js`.
 - **Styles:** Define design tokens that drop-ins also use, such as `--color-brand-500` in `styles/styles.css`.
 
-[Blocks and drop-ins](/blocks/blocks-and-dropins/) shows how these files connect.
+[Blocks and drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/blocks-and-dropins/) shows how these files connect.
 
 ## Create a new storefront
 
-Start with these steps if your team does not already have a storefront project. If it does, skip to [Run your storefront locally](/get-started/run-locally/).
+Start with these steps if your team does not already have a storefront project. If it does, skip to [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/).
 
-1. [Prerequisites](/get-started/before-you-start/): Gather the tools, accounts, and Commerce access you need.
+1. [Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/): Gather the tools, accounts, and Commerce access you need.
 
-1. [Backend options](/get-started/backends/): Confirm the license and setup requirements for Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer.
+1. [Backend options](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/): Confirm the license and setup requirements for Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer.
 
-1. [Create a storefront](/get-started/create-storefront/): Set up your project repository, Commerce connection, and starter content.
+1. [Create a storefront](./getting-started/create-storefront.md): Set up your project repository, Commerce connection, and starter content.
 
-1. [Run your storefront locally](/get-started/run-locally/): Open a local preview with your project's content and Commerce data.
+1. [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/): Open a local preview with your project's content and Commerce data.
 
-1. [Verify your storefront setup](/get-started/verify-setup/): Test the shopping features your project needs.
+1. [Verify your storefront setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/verify-setup/): Test the shopping features your project needs.
 
-Then try [Make your first change](/get-started/first-change/) to update a link color and see the result in your local preview.
+Then try [Make your first change](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/first-change/) to update a link color and see the result in your local preview.
 
 ## More help on this topic
 
-- [Find your code](/boilerplate/#find-your-code): Locate the files for your change.
-- [Developer how-tos](/how-tos/#how-tos-for-developers): Find instructions for a specific change.
-- [Architecture](/get-started/architecture/): Follow how content, code, and Commerce data work together.
-- [Install the AI tools](/ai/): Set up tools for AI-assisted changes.
+- [Find your code](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/#find-your-code): Locate the files for your change.
+- [Developer how-tos](../how-tos/index.md#how-tos-for-developers): Find instructions for a specific change.
+- [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/): Follow how content, code, and Commerce data work together.
+- [Install the AI tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/): Set up tools for AI-assisted changes.

@@ -88,8 +88,6 @@ To see what you can build from the same boilerplate, explore the CitiSignal demo
 
 [![CitiSignal demo storefront homepage showing navigation, hero banner, and product categories.](../images/728caf1259e2-citisignal-demo.png)](https://main--citisignal-one--adobedevxsc.aem.live/us/en/)
 
-<a id="manual-setup-without-site-creator"></a>
-
 ## Manual repository setup
 
 Create the repository from the [Commerce boilerplate template](https://github.com/hlxsites/aem-boilerplate-commerce) and install the [AEM Code Sync app](https://github.com/apps/aem-code-sync) through your approved GitHub process. Then use Site Creator's **Use existing code repo (content only)** option in [Add content](#add-content).
@@ -243,10 +241,6 @@ Before continuing, confirm that:
 
 Keep the repository URL, content preview URL, and selected Commerce environment together for local setup. These milestones confirm that the project has been created, not that every shopping feature has passed testing.
 
-<a id="set-up-local-environment"></a>
-
-<a id="run-your-storefront-and-confirm-your-data"></a>
-
 ## What's next
 
 Continue with [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/). It covers cloning or reusing the repository, installing dependencies, preparing drop-in assets, and starting the preview.
@@ -261,13 +255,9 @@ These tools support content editing. They are not prerequisites for the local co
 
 Experience Workspace lets authors edit content directly on the rendered page as well as in the document editor. Because it's off by default, you may need to update your storefront's code to enable it. Follow [Using Experience Workspace](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/experience-workspace/) for setup, then share that topic with your authors for day-to-day use.
 
-<a id="optional-use-sidekick-for-content-editing"></a>
-
 ### Use Sidekick for content editing
 
 Install the Sidekick browser extension from the Chrome Web Store, or follow the Edge installation steps in [Using AEM Sidekick](https://www.aem.live/docs/sidekick). Once installed, Sidekick detects your project's preview and live URLs automatically. If it doesn't recognize your project, add it manually from Sidekick's menu. For the access and setup you need first, see [Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/#sidekick-browser-extension).
-
-<a id="optional-secure-your-storefront"></a>
 
 ## Secure your storefront before sharing
 
