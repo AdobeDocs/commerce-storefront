@@ -1,0 +1,21 @@
+
+graph LR
+  A["Author<br/><small>Creates document</small>"]
+  B["Edge Delivery Services<br/><small>Publishes page</small>"]
+  C["Browser<br/><small>Loads HTML</small>"]
+  D["Block decorator<br/><small>initializer (top level) · decorate(block) · mount UI</small>"]
+  E["Drop-in<br/><small>Renders UI</small>"]
+  F["Commerce API<br/><small>Data</small>"]
+  A -->|"Document"| B
+  B -->|"HTML with divs"| C
+  C -->|"Decorates blocks"| D
+  D -->|"Renders"| E
+  E -->|"Fetch"| F
+  F -->|"Response"| E
+  style A fill:#E3F2FD,stroke:#2196F3,stroke-width:2px
+  style B fill:#F3E5F5,stroke:#9C27B0,stroke-width:2px
+  style C fill:#FFF9C4,stroke:#FBC02D,stroke-width:2px
+  style D fill:#E8F5E9,stroke:#4CAF50,stroke-width:2px
+  style E fill:#FFE0B2,stroke:#FF9800,stroke-width:2px
+  style F fill:#FFCDD2,stroke:#F44336,stroke-width:2px
+
