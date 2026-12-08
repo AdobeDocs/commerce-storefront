@@ -1,0 +1,129 @@
+---
+title: How-tos for authors and developers
+description: Find storefront tasks for authors and developers, from creating
+  commerce pages and changing labels to customizing checkout, search, and
+  analytics.
+---
+
+# How-tos for authors and developers
+
+Create commerce pages, update storefront content, or customize shopper features. Choose an author task to work with content and settings, or a developer task to change storefront code.
+
+## How-tos for authors
+
+Start here when your task involves authoring storefront content rather than changing code.
+
+### Pages and blocks
+
+| How-to                                                                                                                          | Result                                                              |
+| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| [Create a commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/)         | Build a category page with commerce blocks and metadata.            |
+| [Build a category page manually](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/manual-category-page/) | Author a category page and its search engine optimization metadata. |
+| [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/)             | Place and configure a supported Commerce or content block.          |
+| [Add page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-page-metadata/)                 | Set the page's title, description, and other page-level properties. |
+| [Apply section styling](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/apply-section-styling/)         | Apply a supported style to the section around your blocks.          |
+
+### Products and campaigns
+
+| How-to                                                                                                                                                      | Result                                                                          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [Preview a product](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/preview-product/)                                               | View live product data in the shared template and check a real product URL.     |
+| [Feature a product on a campaign page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/feature-product-on-campaign-page/)           | Display one product's shopping controls on a campaign page.                     |
+| [Add supporting content to product pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-supporting-content-to-product-pages/) | Place headings, images, or companion blocks around the shared product template. |
+| [Show enrichment content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-enrichment-content/)                                 | Show supporting content only for selected products or categories.               |
+| [Show targeted content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/)                                     | Show content to selected customer groups, segments, or cart-rule audiences.     |
+| [Add product recommendations](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/)                         | Display a recommendation unit on a storefront page.                             |
+
+### Labels and experiments
+
+| How-to                                                                                                                                        | Result                                                                      |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| [Change labels and placeholders](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/change-labels-and-placeholders/)     | Update the words shoppers see in commerce blocks.                           |
+| [Create a page experiment](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-page-experiment/)                   | Connect an alternate page to the original and compare versions in preview.  |
+| [Test alternate storefront labels](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/test-alternate-storefront-labels/) | Give one experiment variant different labels without changing the original. |
+
+### Publishing and translation
+
+| How-to                                                                                                                                  | Result                                                                                      |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Copy content between projects](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/copy-content-between-projects/) | Copy storefront content to another Document Authoring project, then preview and publish it. |
+| [Translate storefront content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/)   | Translate documents into another language and hand off Commerce-specific checks.            |
+| [Submit a storefront sitemap](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/submit-storefront-sitemap/)       | Submit your sitemap to Google Search Console and check its processing status.               |
+
+### Checkout agreements
+
+| How-to                                                                                                                        | Result                                                   |
+| ----------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| [Add terms and conditions](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-terms-and-conditions/) | Add agreement documents and checkbox labels to checkout. |
+
+For authoring concepts and block settings, see the [authoring guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/authoring/) and [commerce block reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/).
+
+Use the [page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/page-metadata/) and [section metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/section-metadata/) references when configuring page and section settings.
+
+## How-tos for developers
+
+Start here when your task involves changing storefront code. Each how-to describes the result you'll build. Check its requirements before you begin.
+
+- [Product and category pages](#product-and-category-pages)
+- [Cart and checkout](#cart-and-checkout)
+- [Accounts and wishlist](#accounts-and-wishlist)
+- [Orders](#orders)
+- [Search](#search)
+- [Analytics](#analytics)
+
+### Product and category pages
+
+| How-to                                                                                                                                        | What you'll build                                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Add breadcrumbs to product and category pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/breadcrumbs-plp-pdp/) | Show a breadcrumb trail on category and product pages.                    |
+| [Add gift options to a product page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/gift-options/)                   | Add gift options to the product page and save them to the cart.           |
+| [Add a Notify Me button](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/notify-me-cta/)                              | Replace Add to Cart with a Notify Me button when an item is out of stock. |
+| [Generate category pages programmatically](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/automatic-category-page/)  | Create category-page documents with a script and publish them in bulk.    |
+
+### Cart and checkout
+
+| How-to                                                                                                                                                            | What you'll build                                                                           |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Add a custom payment method](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-payment-method/)                                        | Integrate a third-party payment provider.                                                   |
+| [Add custom product lines to the cart summary](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-lines-to-cart-summary/)        | Add custom lines tied to products in the cart summary.                                      |
+| [Add messages to the mini cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-messages-to-mini-cart/)                               | Show inline feedback when items are added or updated in the mini cart.                      |
+| [Add payment buttons to checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-buttons-to-checkout/)                               | Show PayPal, Apple Pay, or Google Pay buttons for the selected payment method.              |
+| [Configure buy online, pick up in store](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/buy-online-pickup-in-store/)                     | Build a flow that lets shoppers buy online and collect their order in a store.              |
+| [Configure the cart summary](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/configure-cart-summary/)                                     | Restyle the cart summary layout and savings display.                                        |
+| [Customize order summary lines](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/order-summary-lines/)                                     | Change the lines shown in the cart's order summary.                                         |
+| [Enable product variation updates in the cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/enable-product-variation-updates-in-cart/) | Let shoppers change product variations from the cart and mini cart.                         |
+| [Implement multi-step checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/multi-step/)                                              | Replace the default checkout with a multi-step flow.                                        |
+| [Integrate address verification](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/address-integration/)                                    | Connect a third-party address verification service.                                         |
+| [Use saved cards in checkout](./vaulted-cards-in-checkout.md)                                                                                                     | Let shoppers pay with a saved card, using the pre-release versions required by this how-to. |
+| [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/)                                 | Confirm a suggested address before the order is placed.                                     |
+
+### Accounts and wishlist
+
+| How-to                                                                                                                                                         | What you'll build                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| [Add stored payment methods to My Account](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/payment-services-my-account/)               | Show saved Payment Services cards on the My Account page.                                                                  |
+| [Customize the address form layout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/customize-layout/)                                 | Rearrange the fields in the account address form.                                                                          |
+| [Display an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/)                          | Use a reference pattern for a separate list alongside the shopper's main wishlist, with Save for Later as the example.     |
+| [Sign in or create an account for AI agents](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/sign-in-or-create-account-for-ai-agents/) | Add an OAuth 2.0 handoff that returns an authorization code to an AI agent after a shopper signs in or creates an account. |
+| [Validate a saved address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-address/)                                          | Confirm a suggested address when a shopper saves it.                                                                       |
+
+### Orders
+
+| How-to                                                                                                                      | What you'll build                              |
+| --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| [Implement order cancellation](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/order-cancellation/) | Let shoppers cancel an order after placing it. |
+
+### Search
+
+| How-to                                                                                                                                  | What you'll build                                          |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| [Combine content and product search results](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/federated-search/) | Show content and product results in one search experience. |
+| [Configure search redirects](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/search-redirects/)                 | Send specific search terms straight to a target page.      |
+
+### Analytics
+
+| How-to                                                                                                                                           | What you'll build                                                               |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| [Instrument analytics events](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-analytics-events/)              | Publish Adobe Client Data Layer events when you bypass or replace the drop-ins. |
+| [Publish an add-to-cart event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-add-to-cart-event/)            | Publish an add-to-cart event from a custom add-to-cart action.                  |
+| [Publish a product page view event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-product-page-view-event/) | Publish a product-page-view event from a custom product page.                   |

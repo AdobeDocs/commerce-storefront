@@ -19,11 +19,11 @@ Learn to build Adobe Commerce storefronts using Edge Delivery Services, Commerce
 
 ## Shortcuts
 
-- [Developers](developers/getting-started.md)
-- [Authors](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/)
-- [How-tos](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/)
-- [API Reference](/api-reference/)
-- [Releases](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/)
+- [Developers](developers/index.md)
+- [Authors](authors/index.md)
+- [How-tos](how-tos/index.md)
+- [API Reference](api-reference/index.md)
+- [Releases](releases/index.md)
 
 ## Developers
 

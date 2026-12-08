@@ -128,8 +128,11 @@ test('routes registered project block assets requested by the shared runtime', a
 });
 
 test('keeps unregistered blocks on the shared asset service', async () => {
-  const response = await fetch(`${origin}/hlx_statics/blocks/header/header.js`);
-  assert.equal(await response.text(), 'shared:/hlx_statics/blocks/header/header.js');
+  for (const blockName of ['header', 'breadcrumbs']) {
+    const path = `/hlx_statics/blocks/${blockName}/${blockName}.js`;
+    const response = await fetch(`${origin}${path}`);
+    assert.equal(await response.text(), `shared:${path}`);
+  }
 });
 
 test('preserves upstream error status', async () => {

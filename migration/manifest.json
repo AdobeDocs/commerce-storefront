@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "page": "ai/static-text-files.mdx",
+      "url": "/ai/static-text-files/",
+      "devsite": "developers/ai-tools/static-text-files.md",
+      "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
+      "sourceHash": "ab4320c7a2499de5dff4b9ee94249b99b6712308ecaf7f1bd867409d01c3aaef",
+      "outputHash": "378b6a05c7285daf1d17ada77e565bcb6870743a6a289de55703a0779c837bb4",
+      "components": [
+        "TabItem",
+        "Tabs"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "architecture/how-a-page-loads.mdx",
+      "url": "/get-started/architecture/how-a-page-loads/",
+      "devsite": "developers/architecture/how-a-page-loads.md",
+      "sha": "b6a58b41cfb267b626ade1ef982ba9576536ef63",
+      "sourceHash": "50417b4c0dd8016f3f379aaa2aeea8ddd10a6b789e2783a10d8505de6e1a4760",
+      "outputHash": "8d5a80d91a7dcb3211e4bf68fe6ecb3731b2712c9885f1d6d1b90fc226e53c09",
+      "components": [
+        "Diagram",
+        "Term"
+      ],
+      "assets": [
+        "developers/images/1d74ef15c3ff-diagram.mmd",
+        "developers/images/1d74ef15c3ff-diagram.png"
+      ],
+      "assetHashes": {
+        "developers/images/1d74ef15c3ff-diagram.mmd": "01efcc2a3918d9e6b844afaf4de38fa99ffd601770ddee9972c11aa27aeeeb89",
+        "developers/images/1d74ef15c3ff-diagram.png": "ec560969b4358dcd38394c4f66e8894eeb832f3ce9a6c3e6b057b00f00d0fe35"
+      }
+    },
+    {
+      "page": "commerce-backend/enrichment-configuration.mdx",
+      "url": "/setup/configuration/enrichment/",
+      "devsite": "developers/configuration/enrichment.md",
+      "sha": "6a78300fd9ff82fccdf66dd5771875b3d2a59926",
+      "sourceHash": "3f7afbd62b9ca0453d2c3a138b5fba7cd1d9bbc3446639b68b92bb6d7e11d2b9",
+      "outputHash": "ac98e9ed2064911a66d3119d5103c2b47bb6020ce6b129b572039347f2dedeba",
+      "components": [
+        "Callouts",
+        "Code",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "custom-features/creating.mdx",
+      "url": "/dropins/all/creating/",
+      "devsite": "developers/dropins/creating.md",
+      "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
+      "sourceHash": "11ab67abbc7f2b6261f6dc729eac687ca0dff64d48181c9e4490415ed202b710",
+      "outputHash": "2f1a67f2c91e54bc6ddb65f1c1be73a648da06b9f7204f219e2a363898ba58b6",
+      "components": [
+        "Diagram",
+        "ExternalLink",
+        "FileTree",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "developers/images/779ccb8c1a6a-frontend.png"
+      ],
+      "assetHashes": {
+        "developers/images/779ccb8c1a6a-frontend.png": "779ccb8c1a6aa59d8d52b55b2d12d3c60427c3f276ed4168d6c4bc6afa21d6e0"
+      }
+    },
+    {
+      "page": "custom-features/extend-or-create.mdx",
+      "url": "/dropins/all/extend-or-create/",
+      "devsite": "developers/dropins/extend-or-create.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "31edbd93adfd1e543edccd0306d811caeaf437f4d6b3ed4edf79e3413c5826e2",
+      "outputHash": "8e0ba1fb3bc6a9cce75fc605ee8162997a8ec3acf44db8ee98b77d5ef568c665",
+      "components": [
+        "Option",
+        "Options",
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/index.mdx",
+      "url": "/dropins-b2b/company-switcher/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/index.md",
+      "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
+      "sourceHash": "ed312e2f861d542ad05515a4894a458b06486831f84839cc4b1d644de1bb403c",
+      "outputHash": "022651fb18d5169a2812f2569d9deb512c90ee3a113d1dc3eacae5c5b3553e7b",
+      "components": [
+        "Badge"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/cart/containers/cart-summary-grid.mdx",
+      "url": "/dropins/cart/containers/cart-summary-grid/",
+      "devsite": "api-reference/dropins/cart/containers/cart-summary-grid.md",
+      "sha": "b4947760618e8aa07404283dc263879e5ee77543",
+      "sourceHash": "1ab13db3ce825f9636ac50b0c7d40b48885ee1223a30ff9d066c777f3321530c",
+      "outputHash": "2494db297c15f1bd1d8b81dcbe753110cbe384b84a80fec5c6fc9ab1e117bc51",
+      "components": [
+        "CodeInclude",
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/27cf0abadf14-cart-summary-grid-small.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/27cf0abadf14-cart-summary-grid-small.png": "27cf0abadf149ccd569ce6d73085cc3f4039a16339e6bd4967ac6b5a044647cb"
+      }
+    },
+    {
+      "page": "dropins/cart/containers/empty-cart.mdx",
+      "url": "/dropins/cart/containers/empty-cart/",
+      "devsite": "api-reference/dropins/cart/containers/empty-cart.md",
+      "sha": "b4947760618e8aa07404283dc263879e5ee77543",
+      "sourceHash": "6d52049b48b43c44ba4eab73916293db99d5a07875c94dcb4bbe36407e294a96",
+      "outputHash": "40c0f846721763b2c05d2e327a76a9b2975d43cbf032ec3d44e463b9c26fd356",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/849ad99e6f90-empty-cart.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/849ad99e6f90-empty-cart.png": "849ad99e6f90cdb18f75e85d230c3d70c5c36c58e4949270b8dc1d55174a4c9c"
+      }
+    },
+    {
+      "page": "dropins/container-slots.mdx",
+      "url": "/dropins/all/slots/",
+      "devsite": "developers/dropins/slots.md",
+      "sha": "f102cfa2417c5133b1a8809332b28f22d058c8b7",
+      "sourceHash": "92c5dcfaa8e906080fa7ebe140edbb6be91b241f0f79033aaae6c05bc422cac0",
+      "outputHash": "e748707800944f6ac987f43348400bb3a79c94441926612ae52c8e995c2c1b0b",
+      "components": [
+        "Callouts",
+        "Diagram",
+        "Term"
+      ],
+      "assets": [
+        "developers/images/6b5ebc32ea28-what-is-a-slot.svg",
+        "developers/images/60a6e3537558-what-is-a-slot.png"
+      ],
+      "assetHashes": {
+        "developers/images/6b5ebc32ea28-what-is-a-slot.svg": "6b5ebc32ea281be69c9cf0984ded5a923f94b1161aa276de186411942fa1b5cb",
+        "developers/images/60a6e3537558-what-is-a-slot.png": "60a6e35375589c4833349b219544cf010f201f053e77c05558e26fcf5345858c"
+      }
+    },
+    {
+      "page": "dropins/product-details/containers/product-description.mdx",
+      "url": "/dropins/product-details/containers/product-description/",
+      "devsite": "api-reference/dropins/product-details/containers/product-description.md",
+      "sha": "f02a8e83c2f2871607e865c08f02d70aa551ccea",
+      "sourceHash": "2e769633d987a44e88ec3c8186b00bf0d44f50ec6673c5c90f04c6d9e6b146c6",
+      "outputHash": "94d69187d390d1e47571b44abdeb3842f2bba96becf4ed5e7fae3421b0b3ef43",
+      "components": [
+        "OptionsTable"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "get-started/create-storefront.mdx",
+      "url": "/get-started/create-storefront/",
+      "devsite": "developers/getting-started/create-storefront.md",
+      "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
+      "sourceHash": "75f1d6b787ec7ac193a88722f3da5133b7efbd195518b5b4062c32bf271bc080",
+      "outputHash": "9c5a7a351f49c3dafd2e02905d9fd883ffcc7874231836c9e0816c9964fec929",
+      "components": [
+        "Callouts",
+        "Diagram",
+        "TabItem",
+        "Tabs",
+        "Task",
+        "Tasks",
+        "Term"
+      ],
+      "assets": [
+        "developers/images/bf3c0601f6eb-CreateStorefrontSteps.png",
+        "developers/images/728caf1259e2-citisignal-demo.png",
+        "developers/images/1136211ce3bd-create-repo.webp",
+        "developers/images/00b9cbbdad75-code-sync.webp",
+        "developers/images/cf91a5408509-site-creator.png"
+      ],
+      "assetHashes": {
+        "developers/images/bf3c0601f6eb-CreateStorefrontSteps.png": "bf3c0601f6ebc1c006b0bf947220e8d1b61dab97f021639551e3a6058184f8a3",
+        "developers/images/728caf1259e2-citisignal-demo.png": "728caf1259e26b7a3f4b147e07e5480c2f076eb94518e9b735f4a4339e874dfb",
+        "developers/images/1136211ce3bd-create-repo.webp": "1136211ce3bd7dae92b40862e281d6f0b03160214a2dbf2671f61fab1213faa9",
+        "developers/images/00b9cbbdad75-code-sync.webp": "00b9cbbdad75262abebecef869fb47d9f50a6adbd0ff49cfcd0bcc761db64b29",
+        "developers/images/cf91a5408509-site-creator.png": "cf91a5408509911c1ac216e972be5a2ec0c8be5b15e2c6b7def4a04d5d298e81"
+      }
+    },
+    {
+      "page": "how-tos/index.mdx",
+      "url": "/how-tos/",
+      "devsite": "how-tos/index.md",
+      "sha": "a9553d4856660a675ca49701529630e3abd9e541",
+      "sourceHash": "2b19e58090d69d1f806c068d18157a0f16798d1087ba883099d9d1c765e3a7ec",
+      "outputHash": "0ecd24454bf30d620e98f3a337a4f752c7f5c05fa4d8a19d13328bf1800c60bc",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/vaulted-cards-in-checkout.mdx",
+      "url": "/how-tos/vaulted-cards-in-checkout/",
+      "devsite": "how-tos/vaulted-cards-in-checkout.md",
+      "sha": "6ee24b8770a8e42e86a672f3cec170646f70ecdc",
+      "sourceHash": "c3fb17ae905479e95789827731a40b1c848bf4090c782ac82958373c145712d9",
+      "outputHash": "ca7f1791644b24c766853e6ac593aecf44093a7da86988e6f92e5c5d097840fb",
+      "components": [
+        "Card",
+        "CardGrid",
+        "Task",
+        "Tasks",
+        "style"
+      ],
+      "assets": [
+        "how-tos/images/2e413e8dd5ef-aps-checkout-use-vaulted-card.png",
+        "how-tos/images/5c300b58feb3-aps-checkout-vault-new-card.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/2e413e8dd5ef-aps-checkout-use-vaulted-card.png": "2e413e8dd5ef942ab60ec8f46320c324dc7119703f029777dd8e1f946877e81f",
+        "how-tos/images/5c300b58feb3-aps-checkout-vault-new-card.png": "5c300b58feb32e0032fd0bb8ec65c48c86884438a0af49a98f6a4be62459f757"
+      }
+    },
+    {
+      "page": "launch/launch-checklist.mdx",
+      "url": "/setup/launch/launch-checklist/",
+      "devsite": "developers/launch-checklist.md",
+      "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
+      "sourceHash": "7d84a1527f1174934d02e8e423226a89906ff9c25745af6282ce48e95a11949f",
+      "outputHash": "6795abc8c11217b09637180e972847cacef2560fd804b647dae3b04dac6c25f9",
+      "components": [
+        "Checklist"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/seller-assisted-buying.mdx",
+      "url": "/merchants/blocks/seller-assisted-buying/",
+      "devsite": "authors/b2c-blocks/accounts/seller-assisted-buying.md",
+      "sha": "95af657bf440ef734efece896d523ef3fe6c481d",
+      "sourceHash": "27180b24ff5de8126e8f15269de29077d895ebcaaddfa9272162a6707d27b9f3",
+      "outputHash": "e85c3a00c00774f2faa2819c2e5b505b3e560bd69ac3961b57b8534d13ef53da",
+      "components": [
+        "Diagram",
+        "TaskSection",
+        "table"
+      ],
+      "assets": [
+        "authors/images/cfa4e41cc7dc-SAB-Settings.png",
+        "authors/images/c267710a85b4-SAB-log.png",
+        "authors/images/2fad77ef2cb3-SAB-Boilerplate.png"
+      ],
+      "assetHashes": {
+        "authors/images/cfa4e41cc7dc-SAB-Settings.png": "cfa4e41cc7dc9a2443827e29d7e44ccea254a79533fde75200511f0cc887ced1",
+        "authors/images/c267710a85b4-SAB-log.png": "c267710a85b422321437d86dcfb0c24990fb7463e1b6429201d52db435c44dbe",
+        "authors/images/2fad77ef2cb3-SAB-Boilerplate.png": "2fad77ef2cb3f99ce30ded005e43fc94392c9d9af7929845fd391393c2d94e3c"
+      }
+    },
+    {
+      "page": "merchants/content-customizations/enrichment.mdx",
+      "url": "/merchants/content-customizations/enrichment/",
+      "devsite": "authors/customization/enrichment.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "0b04cacb84047a04dec9d8f8c71dd6a6305c89a916e1b3d07f0d2e7bf12c805a",
+      "outputHash": "7e8d08d815f191c3d1c57e24132764d2a4fc0d6412c2861c83601991b0aee93b",
+      "components": [
+        "Callouts",
+        "Diagram",
+        "OptionsTable",
+        "Term"
+      ],
+      "assets": [
+        "authors/images/29babb0aa180-AddContent.png",
+        "authors/images/1fdaf1c2db11-AddEnrichmentBlock.png"
+      ],
+      "assetHashes": {
+        "authors/images/29babb0aa180-AddContent.png": "29babb0aa1805bd3b4bd3313e9574d058fbe9504032814ab136626d82f864e11",
+        "authors/images/1fdaf1c2db11-AddEnrichmentBlock.png": "1fdaf1c2db11d0bb46e66cd69b72a64ec0eb88c0a48a3174cc634c7b8bc5029b"
+      }
+    },
+    {
+      "page": "merchants/content-customizations/experiments.mdx",
+      "url": "/merchants/content-customizations/experiments/",
+      "devsite": "authors/customization/experiments.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "cead041f8c707817f433779f1520ec942d5d6cf3250d97e864a456027f0e5f17",
+      "outputHash": "02436cd612347e1bb2957983e706db14a04d13f638c5f27d4242b301db16fc9e",
+      "components": [
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/content-customizations/index.mdx",
+      "url": "/merchants/content-customizations/",
+      "devsite": "authors/customization/index.md",
+      "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
+      "sourceHash": "9bd13ccac416430b77d7c1e018bc31b075d658a5e2c3d59b3adec856578af523",
+      "outputHash": "f88c6d7c52739552391a439a9c8c78d918c527131623510f8e6121320d02eadd",
+      "components": [
+        "CardGrid",
+        "LinkCard"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/components/divider.mdx",
+      "url": "/sdk/components/divider/",
+      "devsite": "api-reference/sdk/components/divider.md",
+      "sha": "f368a777e9c9aa8b566b95877995e1c291862a57",
+      "sourceHash": "5c708fe481b17b3052bc600df12de4ce98d9bf8a8d19ae22d468a68c8ccc959f",
+      "outputHash": "07b474d47429ba692076e81751c0fd658041849fde1aab8b5c1111b3732635c2",
+      "components": [
+        "ComponentPreview"
+      ],
+      "assets": [
+        "api-reference/images/ed7d5489785f-divider.webp"
+      ],
+      "assetHashes": {
+        "api-reference/images/ed7d5489785f-divider.webp": "ed7d5489785f4c1d5edaeb13face3752a068c44aa72ac739eda53db71f2aca8c"
+      }
+    },
+    {
+      "page": "sdk/components/icon.mdx",
+      "url": "/sdk/components/icon/",
+      "devsite": "api-reference/sdk/components/icon.md",
+      "sha": "f368a777e9c9aa8b566b95877995e1c291862a57",
+      "sourceHash": "da7530a4a1dbf122e52691a8bf0676f74cac243d610c7c31c114d6efc424ea89",
+      "outputHash": "db3ab3e7f475f76534cdf85ed2b133ce709aeb6f55bca3445380cf3c4d8f5e92",
+      "components": [
+        "ComponentPreview",
+        "IconGallery"
+      ],
+      "assets": [
+        "api-reference/images/57fa86f03dc3-icon.webp",
+        "api-reference/images/b3191d959903-Add.svg",
+        "api-reference/images/335b7b021957-AddressBook.svg",
+        "api-reference/images/12171e0ed47d-Bulk.svg",
+        "api-reference/images/07a93ec88c0b-Burger.svg",
+        "api-reference/images/f45b79ff7251-Business.svg",
+        "api-reference/images/ff679c7d0cf4-Card.svg",
+        "api-reference/images/2c5c7c32a595-Cart.svg",
+        "api-reference/images/c885bb9d5cee-Check.svg",
+        "api-reference/images/6c90fa73551c-CheckWithCircle.svg",
+        "api-reference/images/e012a846695f-ChevronDown.svg",
+        "api-reference/images/32db066a1bea-ChevronRight.svg",
+        "api-reference/images/b239b916c1f5-ChevronUp.svg",
+        "api-reference/images/2c1f2504c202-Close.svg",
+        "api-reference/images/cb3897c948d3-Coupon.svg",
+        "api-reference/images/9f3e8b400ead-Date.svg",
+        "api-reference/images/3048296281c7-Delivery.svg",
+        "api-reference/images/e76a693fbd4f-Edit.svg",
+        "api-reference/images/8cdaf470c55b-EmptyBox.svg",
+        "api-reference/images/77ba94f1d4e7-Eye.svg",
+        "api-reference/images/f995e4333241-EyeClose.svg",
+        "api-reference/images/406bb20ed381-Gift.svg",
+        "api-reference/images/1e02cb940ecd-GiftCard.svg",
+        "api-reference/images/0d1ebe10ec55-Heart.svg",
+        "api-reference/images/48b09c39bee2-HeartFilled.svg",
+        "api-reference/images/1869ee11bf6a-InfoFilled.svg",
+        "api-reference/images/7d336a806bce-List.svg",
+        "api-reference/images/d4d9085ecd65-Locker.svg",
+        "api-reference/images/8bfde2566d21-Minus.svg",
+        "api-reference/images/563b763ebd46-Order.svg",
+        "api-reference/images/6b63ea91f3c8-OrderError.svg",
+        "api-reference/images/5ec553c1c538-OrderSuccess.svg",
+        "api-reference/images/9466ad96435e-PaymentError.svg",
+        "api-reference/images/188e246eb5f6-Placeholder.svg",
+        "api-reference/images/c1038a62a133-PlaceholderFilled.svg",
+        "api-reference/images/5717a7dd0d58-Purchase.svg",
+        "api-reference/images/6c20ded02242-Quote.svg",
+        "api-reference/images/c2500378cfc8-Search.svg",
+        "api-reference/images/9c8bbe007921-SearchFilled.svg",
+        "api-reference/images/6d351529d3ca-Sort.svg",
+        "api-reference/images/db7f43b51218-Star.svg",
+        "api-reference/images/ad69b5629e32-Structure.svg",
+        "api-reference/images/c7401d280bc9-Team.svg",
+        "api-reference/images/dfcc67f56d8f-Trash.svg",
+        "api-reference/images/0c4126b73226-User.svg",
+        "api-reference/images/140430df903a-View.svg",
+        "api-reference/images/655699f53a4b-Wallet.svg",
+        "api-reference/images/4af8dc35c3fb-Warning.svg",
+        "api-reference/images/47bf820eb58d-WarningFilled.svg",
+        "api-reference/images/436968e5d4e1-WarningWithCircle.svg",
+        "api-reference/images/1520660c5b00-Add.png",
+        "api-reference/images/7b95a1b0527c-AddressBook.png",
+        "api-reference/images/252f156cc826-Bulk.png",
+        "api-reference/images/364193c33d0c-Burger.png",
+        "api-reference/images/35e9ef0067ed-Business.png",
+        "api-reference/images/e21e791e303d-Card.png",
+        "api-reference/images/2d3e0c7fd1e7-Cart.png",
+        "api-reference/images/ca25345517e4-Check.png",
+        "api-reference/images/e7d3729ef483-CheckWithCircle.png",
+        "api-reference/images/b9fd463df33c-ChevronDown.png",
+        "api-reference/images/f35c276198b0-ChevronRight.png",
+        "api-reference/images/e007a353b152-ChevronUp.png",
+        "api-reference/images/19a264720265-Close.png",
+        "api-reference/images/47c6f6f173de-Coupon.png",
+        "api-reference/images/afe28349794c-Date.png",
+        "api-reference/images/a8a9117389b2-Delivery.png",
+        "api-reference/images/0496f099bfea-Edit.png",
+        "api-reference/images/1c625b8379fd-EmptyBox.png",
+        "api-reference/images/8c9525a23722-Eye.png",
+        "api-reference/images/ae27ade60769-EyeClose.png",
+        "api-reference/images/4d4e24205b00-Gift.png",
+        "api-reference/images/bda57e543995-GiftCard.png",
+        "api-reference/images/f9b1ce81a14a-Heart.png",
+        "api-reference/images/46d68494ddb5-HeartFilled.png",
+        "api-reference/images/5d2baa7c5845-InfoFilled.png",
+        "api-reference/images/29b3c48553a2-List.png",
+        "api-reference/images/68de2ed47e4d-Locker.png",
+        "api-reference/images/73de697bd70a-Minus.png",
+        "api-reference/images/e3a19e1730ec-Order.png",
+        "api-reference/images/be46cabb5715-OrderError.png",
+        "api-reference/images/b859a4f4e6f2-OrderSuccess.png",
+        "api-reference/images/110250d909a4-PaymentError.png",
+        "api-reference/images/57e55d9d09f8-Placeholder.png",
+        "api-reference/images/23da44084a7c-PlaceholderFilled.png",
+        "api-reference/images/39b9b2c491e0-Purchase.png",
+        "api-reference/images/57df463f3fb7-Quote.png",
+        "api-reference/images/efdfdc3c150a-Search.png",
+        "api-reference/images/628e94e262d4-SearchFilled.png",
+        "api-reference/images/35583366e1dd-Sort.png",
+        "api-reference/images/8a437bc8a059-Star.png",
+        "api-reference/images/41e2000f4eea-Structure.png",
+        "api-reference/images/224279fef3ae-Team.png",
+        "api-reference/images/1f1579ee3374-Trash.png",
+        "api-reference/images/fdf1f255037a-User.png",
+        "api-reference/images/9f8d4f67502e-View.png",
+        "api-reference/images/b3177089148b-Wallet.png",
+        "api-reference/images/d4fd2ca94dc3-Warning.png",
+        "api-reference/images/8240b6a7d2a9-WarningFilled.png",
+        "api-reference/images/635b87589725-WarningWithCircle.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/57fa86f03dc3-icon.webp": "57fa86f03dc31cc8b11535debb3be70886c655dd9a60545f516d70fc97f66fdd",
+        "api-reference/images/b3191d959903-Add.svg": "b3191d959903d296958e65c4dfff4d1282bce012067026137ceb5ac59d1e0bae",
+        "api-reference/images/335b7b021957-AddressBook.svg": "335b7b021957a7373c6b91250e148f3a49112781cd0ea44c45c73e020091617a",
+        "api-reference/images/12171e0ed47d-Bulk.svg": "12171e0ed47d9dbc6522729f9e2fd2886c6f80f68c8d9c4388140b71788838c1",
+        "api-reference/images/07a93ec88c0b-Burger.svg": "07a93ec88c0b48f788a65b9e279099999a6e67a5d15d061757c76ecaeddbd6dc",
+        "api-reference/images/f45b79ff7251-Business.svg": "f45b79ff7251114aaff7b37389ceb32023822837fe529aec9d53aee441c5d25e",
+        "api-reference/images/ff679c7d0cf4-Card.svg": "ff679c7d0cf470a386240193a56955e93f5f59cbd4d37bc2042865441410a1c4",
+        "api-reference/images/2c5c7c32a595-Cart.svg": "2c5c7c32a5951b35d8551d7edce1d9f16ac7c6da6bf43e965f86084965da15ed",
+        "api-reference/images/c885bb9d5cee-Check.svg": "c885bb9d5cee34ef47dc891a29e807eae61e65c5b87fd03e2b00b32fa19db2f3",
+        "api-reference/images/6c90fa73551c-CheckWithCircle.svg": "6c90fa73551cdd581681442abf2f8067e6a4a935232a50634f89e71a56c21c12",
+        "api-reference/images/e012a846695f-ChevronDown.svg": "e012a846695f368b61af733193c70e032642c14d9db4b071453c88ba2e399b18",
+        "api-reference/images/32db066a1bea-ChevronRight.svg": "32db066a1beaffca4372aff8711e749db371f04a63d025ccafac31b3260e4bc3",
+        "api-reference/images/b239b916c1f5-ChevronUp.svg": "b239b916c1f51fcce58305b594995ef94ba73ac398d7518087e4b5032373366c",
+        "api-reference/images/2c1f2504c202-Close.svg": "2c1f2504c202a15b15c5c628ce4698c3f75ee7baf491b6e04143ec8cdad77a1a",
+        "api-reference/images/cb3897c948d3-Coupon.svg": "cb3897c948d35dade2c417d5ba1d16322068e56286375d3b9388bf6c0a3121ee",
+        "api-reference/images/9f3e8b400ead-Date.svg": "9f3e8b400ead3396d7238f8ac16282c6339a1141ac90af3dd162356f5c3d6fcd",
+        "api-reference/images/3048296281c7-Delivery.svg": "3048296281c7a21f5500f5c51ad6b15906a4581c432a8092ecf9d1daad0f463b",
+        "api-reference/images/e76a693fbd4f-Edit.svg": "e76a693fbd4f7160c3944a17cbb92d473735191fc6dbaeeadecca750ab566d8c",
+        "api-reference/images/8cdaf470c55b-EmptyBox.svg": "8cdaf470c55bdf963bfbc195c50a5ca8784ad47c1479ff83282e6a4439c89a39",
+        "api-reference/images/77ba94f1d4e7-Eye.svg": "77ba94f1d4e7782434e95239b53f711349a1898414222a01402edc28e2cc0c44",
+        "api-reference/images/f995e4333241-EyeClose.svg": "f995e433324158920cfb1a7499b27b7d7d1281f797d9c6bdf2c33c6fa4ec5b21",
+        "api-reference/images/406bb20ed381-Gift.svg": "406bb20ed381b5384b1cfa49b7907ccbb0255a37cb5a2ba5c4e01ba386650a5d",
+        "api-reference/images/1e02cb940ecd-GiftCard.svg": "1e02cb940ecd908475d9112022355da44df5828cf5a75ca7842335cba1f29881",
+        "api-reference/images/0d1ebe10ec55-Heart.svg": "0d1ebe10ec55a2d406d28ade6bccd0519359c20fff2c47f6cf4d649313b8096e",
+        "api-reference/images/48b09c39bee2-HeartFilled.svg": "48b09c39bee25e05061610e84460c7de978d8b7cd18431bebc7ee8ebd0bb8f90",
+        "api-reference/images/1869ee11bf6a-InfoFilled.svg": "1869ee11bf6a880ee069520ff33f69a909737ed0ef6f79f43b5ef50c0a68e341",
+        "api-reference/images/7d336a806bce-List.svg": "7d336a806bce7a3262e28c7109fac6153f14c91fb9376430dfd69afbba175f3c",
+        "api-reference/images/d4d9085ecd65-Locker.svg": "d4d9085ecd652b9b2e51f6fccb70c809d159691a2a50ca7f1254daa3e44cce7a",
+        "api-reference/images/8bfde2566d21-Minus.svg": "8bfde2566d216e6a83ac44df561b58d70eb704750437c6d84f9ae9139566efab",
+        "api-reference/images/563b763ebd46-Order.svg": "563b763ebd46a26555103b244f5cd15679ffba1125e5df12477be6a7c69e2079",
+        "api-reference/images/6b63ea91f3c8-OrderError.svg": "6b63ea91f3c85f41726a46eb982bade4a12a5ed882c63728b36408313582232e",
+        "api-reference/images/5ec553c1c538-OrderSuccess.svg": "5ec553c1c538f8b9df50053c1d1b9293644a7e9dabd7901da4d9585ce5d94853",
+        "api-reference/images/9466ad96435e-PaymentError.svg": "9466ad96435ed1e2b99b9e07146ef0e2dee8ea7a90ff747dae6f8756ce48371e",
+        "api-reference/images/188e246eb5f6-Placeholder.svg": "188e246eb5f668f0272bbdf58314e53ee310839d224fb88565713e23c52a4513",
+        "api-reference/images/c1038a62a133-PlaceholderFilled.svg": "c1038a62a13362784fd243aef858e8b3f751676854c435995dcbb5476f2bd96d",
+        "api-reference/images/5717a7dd0d58-Purchase.svg": "5717a7dd0d58dba10e8762074ec3ea9319949379176dcba25a5fb2f3d8d2405a",
+        "api-reference/images/6c20ded02242-Quote.svg": "6c20ded0224235ef369a0559dfbbedc75d9665a807d27d2cff61e52498208739",
+        "api-reference/images/c2500378cfc8-Search.svg": "c2500378cfc8fc45efa18bde9ec46fa6dd35182a634293f82eb517eb0c9d5930",
+        "api-reference/images/9c8bbe007921-SearchFilled.svg": "9c8bbe00792182de5975d8fcef9841b28f00bd228d534cdef2bc89823b0aa214",
+        "api-reference/images/6d351529d3ca-Sort.svg": "6d351529d3caacbcf8caecfeccc667a554900d39576072f884ee188efa8cb719",
+        "api-reference/images/db7f43b51218-Star.svg": "db7f43b5121857fb4ef2b0b7badfe6d6ca4298f425c3699a4324b818740240cc",
+        "api-reference/images/ad69b5629e32-Structure.svg": "ad69b5629e32854e959e63d85b27a6164405588d6e99c1bdd7518c619f9d3a73",
+        "api-reference/images/c7401d280bc9-Team.svg": "c7401d280bc91ad1f95c6c41343e48d9869a796e4ab9960f3339e42d593b2aca",
+        "api-reference/images/dfcc67f56d8f-Trash.svg": "dfcc67f56d8f2c62b4dbbc461e881b7e1a8a39e7b859929b501a46656189c679",
+        "api-reference/images/0c4126b73226-User.svg": "0c4126b7322685859a4d43126193c7f26908658927705c2dfae40ca69591e553",
+        "api-reference/images/140430df903a-View.svg": "140430df903a571b04eaf4ac3ac5a9211f7249ec4172cc1351ca5511600a76e1",
+        "api-reference/images/655699f53a4b-Wallet.svg": "655699f53a4b812cf1ebee64ec8041f54861ff2cded64104c35fc510a00ba358",
+        "api-reference/images/4af8dc35c3fb-Warning.svg": "4af8dc35c3fba2d781cf0314b05815bcd06e67766a6ad4905ed6370173176e6d",
+        "api-reference/images/47bf820eb58d-WarningFilled.svg": "47bf820eb58ded4ed7d72c3d81bbdf4905b856fa67bf8de9dfcdd3fcdf9ab80e",
+        "api-reference/images/436968e5d4e1-WarningWithCircle.svg": "436968e5d4e171b650b8cb9dadbb54ca472299eb21bb2848416a0a90b8b6ed3e",
+        "api-reference/images/1520660c5b00-Add.png": "1520660c5b00cad2d5e64b3357e571e59af790dbb4b8bc0cf098d10ad6f2bc2e",
+        "api-reference/images/7b95a1b0527c-AddressBook.png": "7b95a1b0527c3ca7b014d74327961b2e9e88c51547d3678cd1e9c4efbcb4b5ef",
+        "api-reference/images/252f156cc826-Bulk.png": "252f156cc82622078c7ec4cdf403a3a97428fa43c5c78c91c12de04cc5637c61",
+        "api-reference/images/364193c33d0c-Burger.png": "364193c33d0cd7b51df4092efe833a06783f43e1ea953bb20bd3f6025206c5d6",
+        "api-reference/images/35e9ef0067ed-Business.png": "35e9ef0067edaba3136590c933cd99c87765a43ad53e17ee6af01292d667fbb1",
+        "api-reference/images/e21e791e303d-Card.png": "e21e791e303da525e3f773b1c34f619cb3fabb6d805f0f5c22f816abf4c580b0",
+        "api-reference/images/2d3e0c7fd1e7-Cart.png": "2d3e0c7fd1e79fbedcfd275458a6c588680fa2bce7c3d9f0b9aa79819726ebac",
+        "api-reference/images/ca25345517e4-Check.png": "ca25345517e4b33b7e2536ddcb3bd747ee4a4be80d3274728a53254ff6c6c44b",
+        "api-reference/images/e7d3729ef483-CheckWithCircle.png": "e7d3729ef4834e71a0f81333b1efe69129a95c2c1d5efadb70537c38a7743a55",
+        "api-reference/images/b9fd463df33c-ChevronDown.png": "b9fd463df33c83556dcb8a82f10f3239be2d4f23012104551fc6756d51951561",
+        "api-reference/images/f35c276198b0-ChevronRight.png": "f35c276198b00d7f5355b4288777b5ea2c035347717fa198fed8cc37677d20f3",
+        "api-reference/images/e007a353b152-ChevronUp.png": "e007a353b152464dd7320dee21e5414c549ba2840e6ef0338f786f134af7a898",
+        "api-reference/images/19a264720265-Close.png": "19a264720265f29e0e6d7cebc5795795865eb047572bb49a28674adba9686b61",
+        "api-reference/images/47c6f6f173de-Coupon.png": "47c6f6f173de525ef7020ea57db2bef15c01f0dc895f30408806af4c1be47dcf",
+        "api-reference/images/afe28349794c-Date.png": "afe28349794c71ee569f5998fec6aa65e4983bc6281233e15d4356a31cdc7f66",
+        "api-reference/images/a8a9117389b2-Delivery.png": "a8a9117389b2cb21014321011beaa1fc38e01a50a24b3fd6bf4012db1adb0974",
+        "api-reference/images/0496f099bfea-Edit.png": "0496f099bfeada9787e404a0f437ffb94fd52de7a7d05a1e77b7947b96171002",
+        "api-reference/images/1c625b8379fd-EmptyBox.png": "1c625b8379fd3f2490e4867e1e3d2b2f7fa38b209e7d3afd67987de726946035",
+        "api-reference/images/8c9525a23722-Eye.png": "8c9525a237220ca5381ea2e0b49e9a1f0a21a18b64b9b42d6ea144676f77848a",
+        "api-reference/images/ae27ade60769-EyeClose.png": "ae27ade60769a191302c734cad65ca832033f0146c00c21de4cb38f5596c6553",
+        "api-reference/images/4d4e24205b00-Gift.png": "4d4e24205b002baeb97e8c79e8d35e504458ef657a9f5802865768176d9c7ab9",
+        "api-reference/images/bda57e543995-GiftCard.png": "bda57e543995533e7014d7cbab7822138cbc1d3de116a36f654f94c5cf21f367",
+        "api-reference/images/f9b1ce81a14a-Heart.png": "f9b1ce81a14a4093830de8c3077d165b0260ab0d75dbe8d1bdae9e6a1653486f",
+        "api-reference/images/46d68494ddb5-HeartFilled.png": "46d68494ddb5789ad6be23fb701a25fa89519015c4ddf7e35b21c5af4e7170d8",
+        "api-reference/images/5d2baa7c5845-InfoFilled.png": "5d2baa7c58453b2ad8b852bab44bfe2ab15cf06b6e2cfc593a1670c8553ea21b",
+        "api-reference/images/29b3c48553a2-List.png": "29b3c48553a24ed010b8ae02d6070b6149d3914cd6b176c8efdf06ef1923c40f",
+        "api-reference/images/68de2ed47e4d-Locker.png": "68de2ed47e4d19ee8c839c19322cba1ac5ec40c076309c4018ad8c2e53a0704d",
+        "api-reference/images/73de697bd70a-Minus.png": "73de697bd70a41dd9ab671f8365885258781270316da0e03e0c2018060e3e772",
+        "api-reference/images/e3a19e1730ec-Order.png": "e3a19e1730ecc162f99e039df4a34a0f4fb6b1c1963540acec6f8f1289d53526",
+        "api-reference/images/be46cabb5715-OrderError.png": "be46cabb57159fe97e742eeecfa05ff3a3445ad7897f521174c042c7c45d2997",
+        "api-reference/images/b859a4f4e6f2-OrderSuccess.png": "b859a4f4e6f2906654888b342d2fd10ff1ac86d2ae84588adb32eeb0cbb67fd8",
+        "api-reference/images/110250d909a4-PaymentError.png": "110250d909a4a7f38107182c8b38c876a6145e25f52ccbe0c14d2da8ebd4d5b8",
+        "api-reference/images/57e55d9d09f8-Placeholder.png": "57e55d9d09f8b9cdc89976298c07c902b976e914b1c10e2bbf4e742e5ac04307",
+        "api-reference/images/23da44084a7c-PlaceholderFilled.png": "23da44084a7c948ef8ec99352d24117726531195cb1b1cd4f51a1b43b7267ead",
+        "api-reference/images/39b9b2c491e0-Purchase.png": "39b9b2c491e06b5d998ffd54a8e9ecac61e49300b33c70c83ba45b243a17cfe3",
+        "api-reference/images/57df463f3fb7-Quote.png": "57df463f3fb79108e73cd6070883c8694e779ff8fb5d54c9e46b46287a52141a",
+        "api-reference/images/efdfdc3c150a-Search.png": "efdfdc3c150aca2ec80ef0de9a5a081235ae75f34adbab23807d59c04fbcd64d",
+        "api-reference/images/628e94e262d4-SearchFilled.png": "628e94e262d4b848ac1640008e121926ebf836cb8c844c34ba79609bcb9d0222",
+        "api-reference/images/35583366e1dd-Sort.png": "35583366e1ddef545a1df7d252e3b6cb87e7ba76227a593f091191c8cac6548c",
+        "api-reference/images/8a437bc8a059-Star.png": "8a437bc8a0594fe4c185dc47c7d73686950897d5bbd873e725194b73bd455a94",
+        "api-reference/images/41e2000f4eea-Structure.png": "41e2000f4eea7a08f6ec3b952bdd9350838d51f69e233f9977b5d98903c5615e",
+        "api-reference/images/224279fef3ae-Team.png": "224279fef3aed6ae1dc3e942330ce658ac9f94a228594da9a9700f503e11b5cb",
+        "api-reference/images/1f1579ee3374-Trash.png": "1f1579ee3374d1a78cfb49c73a6ef01f7c10f43227cf8777577f3b7e917f62e5",
+        "api-reference/images/fdf1f255037a-User.png": "fdf1f255037adc9638b0799dfb15dc7bd1e84eadb997adce3dbc926932b4f39d",
+        "api-reference/images/9f8d4f67502e-View.png": "9f8d4f67502ebef9e4f2b4727494e3111f82edabc01c7db64e3fe45ed26bb43d",
+        "api-reference/images/b3177089148b-Wallet.png": "b3177089148bd4443956072032ef5dcc44e571ab907ac0122c19bc842ab5c56f",
+        "api-reference/images/d4fd2ca94dc3-Warning.png": "d4fd2ca94dc300014801fd9ea47f06c933f46a3eb2e93b78e481140dbffe5887",
+        "api-reference/images/8240b6a7d2a9-WarningFilled.png": "8240b6a7d2a9c5ded29d87f8ce4ef7b1c5aa947569dc8cce00089ab6b639bd38",
+        "api-reference/images/635b87589725-WarningWithCircle.png": "635b875897251f8f273efb8b168d67f5263349f32331b290442c03fc7c37226a"
+      }
+    },
+    {
+      "page": "sdk/design/typography.mdx",
+      "url": "/sdk/design/typography/",
+      "devsite": "api-reference/sdk/design/typography.md",
+      "sha": "d0144e48de00bd93635ae167850f778da7a5a831",
+      "sourceHash": "cd79b5261a7b0c96594db8f8825da6382cc07464926d6352beff5adb8e322a1a",
+      "outputHash": "250201285012db82e3df70678264546172522b3990f79a62e514da056af527c1",
+      "components": [
+        "IFrame"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/utilities/deepmerge.mdx",
+      "url": "/sdk/utilities/deepmerge/",
+      "devsite": "api-reference/sdk/utilities/deepmerge.md",
+      "sha": "c6c8221c8830a0a445892b0ffc7d9ebfe7520337",
+      "sourceHash": "72aeb9fc4ea7fbcd86c75be0cbdd649e4b573d1278a8e4af5e558f158c641b44",
+      "outputHash": "dc1bd1cbc929b38c20bab9e7436868ac2ef7613ef88df931430bed18b2791512",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "styling/branding.mdx",
+      "url": "/dropins/all/branding/",
+      "devsite": "developers/dropins/styling/branding.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "85b9646dfd1ca7840b34c8d9f0d47184daa4a031dc60e097e0a63414c23bf4ef",
+      "outputHash": "e5b77d09fd08a95e5242c74580fbf0800d88cdd68cf97c272d793590b4ba44be",
+      "components": [
+        "CodeExample",
+        "CodeImport",
+        "Diagram",
+        "FileTree",
+        "Task",
+        "Tasks",
+        "Term"
+      ],
+      "assets": [
+        "developers/images/d37f4b18cd43-howtobrand.svg",
+        "developers/images/cb9d85e79528-howtobrand.png"
+      ],
+      "assetHashes": {
+        "developers/images/d37f4b18cd43-howtobrand.svg": "d37f4b18cd435f640b3b224af12b126cf342daacbd1e27d20243ebf25dbfe321",
+        "developers/images/cb9d85e79528-howtobrand.png": "cb9d85e7952879317aba2a9e82657d9c6338a6e0fbe5bd2d31c4b81cc3bf0c20"
+      }
+    },
+    {
+      "page": "styling/styling.mdx",
+      "url": "/dropins/all/styling/",
+      "devsite": "developers/dropins/styling/index.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "92e5851048548715cdb8731623761d81678c3d0bf417d5618136045af6907b9c",
+      "outputHash": "4d5b7f0d4a69d3f6fd339e3dfad11c311f465851751ad147d065ed771e30fa05",
+      "components": [
+        "Callouts",
+        "ColorTokenList",
+        "Diagram"
+      ],
+      "assets": [
+        "developers/images/9d2b49a0bb31-findstyles.webp"
+      ],
+      "assetHashes": {
+        "developers/images/9d2b49a0bb31-findstyles.webp": "9d2b49a0bb3162dc87d329f3d6a4fa589445337e9e617a7e02994a167e762489"
+      }
+    }
+  ]
+}
