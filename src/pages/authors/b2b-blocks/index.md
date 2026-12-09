@@ -8,7 +8,7 @@ description: Complete reference guide for all B2B commerce blocks available in
 
 This reference provides a complete list of all B2B commerce blocks available for creating your storefront pages. These blocks power B2B storefronts and provide company management, purchase order workflows, quote negotiation, and requisition list features for business-to-business commerce.
 
-If you are new to Commerce blocks, read [Author and developer tasks](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/author-and-developer-tasks/) first. It explains drop-ins, blocks, and pages as three layers, what you can change without code, and when to hand off to a developer.
+If you are new to Commerce blocks, read [Author and developer tasks](../getting-started/author-and-developer-tasks.md) first. It explains drop-ins, blocks, and pages as three layers, what you can change without code, and when to hand off to a developer.
 
 ## B2B commerce blocks
 
@@ -141,7 +141,7 @@ For B2B storefronts, add these specialized pages:
 
 ## Related resources
 
-- [Create your first commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/) - Step-by-step how-to for creating a page.
+- [Create your first commerce page](../getting-started/create-commerce-page.md) - Step-by-step how-to for creating a page.
 - [Page metadata](../authoring/page-metadata.md) - Configure page-level settings.
 - [Section metadata](../authoring/section-metadata.md) - Style your page sections.
 - [B2C Commerce blocks](../b2c-blocks/index.md) - If you're building a B2C storefront, see the B2C blocks reference.

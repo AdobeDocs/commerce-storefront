@@ -175,7 +175,7 @@
       "devsite": "developers/getting-started/create-storefront.md",
       "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
       "sourceHash": "75f1d6b787ec7ac193a88722f3da5133b7efbd195518b5b4062c32bf271bc080",
-      "outputHash": "7b58c8eef31ff7bc08de3864740cf82243b030e8ffcc6fb7ce2d8481deef8ba5",
+      "outputHash": "3107a83b3c1dd30df3627c5143fcdef98b130d217fbf85e0c02cd83dd48e3363",
       "components": [
         "Callouts",
         "Diagram",
@@ -201,12 +201,27 @@
       }
     },
     {
+      "page": "how-tos/create-commerce-page.mdx",
+      "url": "/how-tos/create-commerce-page/",
+      "devsite": "authors/getting-started/create-commerce-page.md",
+      "sha": "613c3285c1a468c64be479982e5f9bd04c59050f",
+      "sourceHash": "28c834a1951e5ddaf45ed98f88f0d7b087894f657295d48cb38daaca5184b2c6",
+      "outputHash": "71c5d005e28ed2b5630b89276bf2961c11d8ead13379ae32691b3db865dc1b3e",
+      "components": [
+        "Task",
+        "Tasks",
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "how-tos/index.mdx",
       "url": "/how-tos/",
       "devsite": "how-tos/index.md",
       "sha": "a9553d4856660a675ca49701529630e3abd9e541",
       "sourceHash": "2b19e58090d69d1f806c068d18157a0f16798d1087ba883099d9d1c765e3a7ec",
-      "outputHash": "96430b24920be9a7432fde04432cf1c92a3dff88e88f89e5d984f189f3d89edb",
+      "outputHash": "49b78b2bce62dbb3481a65f32447503112d0f6d867909305ba443e0c9d72a5aa",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -253,10 +268,29 @@
       "devsite": "authors/authoring/index.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "0b270dde1b372dd3dd9da45cfd49b28a49f9324a9da0794aabc4a58ebd650631",
-      "outputHash": "df421828f0f1a5986db4654d874d25706879b69b49bfb35216eb3999a4f954dd",
+      "outputHash": "b2c9eab3df453288a836206b05ee5b7df5fdfa72ca90e54db3fae2f2e8921c06",
       "components": [],
       "assets": [],
       "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/author-and-developer-tasks.mdx",
+      "url": "/merchants/blocks/author-and-developer-tasks/",
+      "devsite": "authors/getting-started/author-and-developer-tasks.md",
+      "sha": "68db8472b1859eb5740885c4289f47ca76ae9532",
+      "sourceHash": "d612eb7da320c3ae3f5292a7a7dfbc5eac19163243eac675e4e1ba1925ace429",
+      "outputHash": "b55c067dc3e4619e7ed4a60e6805af9a59f6c8c032d914885c603ae020eb8b29",
+      "components": [
+        "Diagram",
+        "TaskSection",
+        "Term"
+      ],
+      "assets": [
+        "authors/images/f986dc0f85a9-author-who-makes-which-change.png"
+      ],
+      "assetHashes": {
+        "authors/images/f986dc0f85a9-author-who-makes-which-change.png": "f986dc0f85a943cd0122336dd0b0c23542cad04d3a3faf0fb9cf7253843cc6f1"
+      }
     },
     {
       "page": "merchants/blocks/b2b/index.mdx",
@@ -264,7 +298,7 @@
       "devsite": "authors/b2b-blocks/index.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "c5f38478dd98adc9ba404f803be8079ebab6077d8401a19e71f575ea81093e1b",
-      "outputHash": "f668a796cebfc885b5cf7dec31ddc4e339e988f3d90de071343cefbd6eb3a3b5",
+      "outputHash": "f24ebc999fd37eaea156f48dde99ea08998cab11b55222b7e25465b381a3667d",
       "components": [
         "table"
       ],
@@ -277,7 +311,7 @@
       "devsite": "authors/b2c-blocks/index.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "e52b17d9c415e283defa7e20fc0eb788bd1322be78a8fba3c91507cbc4994782",
-      "outputHash": "eaba098ddcc98948c4045a7164e691064ea74f30594d3b33f61f207bebd688b7",
+      "outputHash": "f544346f1505d903bc16973e6db9c1ce12e991ac72a4531f66d14eb720e9a90c",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -288,7 +322,7 @@
       "devsite": "authors/authoring/block-tables.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "13164d52569bb042428cdae43d1d0e383cdb0f6f601a92f2c3ba6e212c49b001",
-      "outputHash": "b7ed5cc6ef77fe5e926c7b0cb46d8fa7efb0a9587bae72b61ba8fbec36bac47e",
+      "outputHash": "6b057aff13f7f7d713c81a27aabbafbdfc2b6c33d62f268ee4baa736760b1f09",
       "components": [
         "Term",
         "table"
@@ -1017,7 +1051,7 @@
       "devsite": "authors/authoring/content-commerce-blocks.md",
       "sha": "68db8472b1859eb5740885c4289f47ca76ae9532",
       "sourceHash": "659af0667a66a39ab57b02b816f1fb97b4e6c6f55bf9eafb1f56bd56c4a8409b",
-      "outputHash": "a81cc322bba63654e6c6165b5cd32fe847035cc375152e79affac8310657b197",
+      "outputHash": "5501c704d4f5c07ec6c9ae89e60683b4dfa74dbda4090360a1a9f23d025d09f0",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1028,7 +1062,7 @@
       "devsite": "authors/authoring/blocks.md",
       "sha": "871db6cc0ce21ac604f6586b0e145ae529e8b610",
       "sourceHash": "f95c03a561a6199c6c469c740c724422f69dbd942fc6162e6058c6254f09400c",
-      "outputHash": "f543474600ec1fb590979cd3638c4873c467b337c845a81b1573370e9487cc7d",
+      "outputHash": "5cedc08bd9b41d9d85a7375212a81e6664600d9d384fe9a786de06f1a00a2e9e",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1252,12 +1286,77 @@
       "assetHashes": {}
     },
     {
+      "page": "merchants/quick-start/choose-visual-editor.mdx",
+      "url": "/merchants/quick-start/choose-visual-editor/",
+      "devsite": "authors/getting-started/visual-editing/index.md",
+      "sha": "0f94b1bc21205310c80d58038b1867ea3f68a582",
+      "sourceHash": "c527c2dfee3dbe12107cd13639ebadc042894d74d5cf256dda5628ed6378e6b8",
+      "outputHash": "e0b41556f5fa2725d3c8a7076be5e0b55a2a9088b11d66b1ea495b4149bf99f1",
+      "components": [
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/quick-start/content-model.mdx",
+      "url": "/merchants/quick-start/content-model/",
+      "devsite": "authors/getting-started/content-model.md",
+      "sha": "68db8472b1859eb5740885c4289f47ca76ae9532",
+      "sourceHash": "701bf47dcc3f77249a305793c4b1971b16262baa86d6696d0fd35c32db57f092",
+      "outputHash": "f52fd6a4fc83c5eca1055634af6606d801eb1fbbf86b8597e96194d87c84e9e6",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "authors/images/c672c0d91569-content-model-roles.png"
+      ],
+      "assetHashes": {
+        "authors/images/c672c0d91569-content-model-roles.png": "c672c0d915690b9640f0d6fb5e8dc15bb113e54ef38e426ba809b1ca8c13624b"
+      }
+    },
+    {
+      "page": "merchants/quick-start/create-content.mdx",
+      "url": "/merchants/quick-start/create-content/",
+      "devsite": "authors/getting-started/create-content.md",
+      "sha": "613c3285c1a468c64be479982e5f9bd04c59050f",
+      "sourceHash": "341b905271d4897db0975bd7db3700ef55e60d07e7d6c0d3f4d71a75ace9aaa0",
+      "outputHash": "eed15fe88cffe84b3481f9ffab9e90c1e6f9fc6ec3f1cedff7b02a01efd960de",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/quick-start/document-authoring.mdx",
+      "url": "/merchants/quick-start/document-authoring/",
+      "devsite": "authors/getting-started/document-authoring.md",
+      "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
+      "sourceHash": "16d3936b4331dc399f45608f1b6605392597a3d8f7fbd305842020bfa2cb1fa6",
+      "outputHash": "14cea5ad04b64040f2e83a538e0fe1a40ea886e16e03e4b1f0941b1fd7ec853c",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/quick-start/experience-workspace.mdx",
+      "url": "/merchants/quick-start/experience-workspace/",
+      "devsite": "authors/getting-started/visual-editing/experience-workspace.md",
+      "sha": "bb0dee0a279f04d23bb44faca9774c291adf060f",
+      "sourceHash": "2f71c1f990d6a868aae7904939a706fb066029d330f4f5ccd7e7a0ddb911d05f",
+      "outputHash": "f16bd9d9234c9559702e576cb32caf33a791a854ed2674cfe441d4351bf33310",
+      "components": [
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "merchants/quick-start/index.mdx",
       "url": "/merchants/quick-start/",
       "devsite": "authors/index.md",
       "sha": "68db8472b1859eb5740885c4289f47ca76ae9532",
       "sourceHash": "090375676b76b405568ba91d7d319b873e51dba0e2365f8f833fecd11d8e915d",
-      "outputHash": "6d87c7a1839dd39cd86d14607a3737f5ff915bf21681a35a976487d57f8954ed",
+      "outputHash": "cb1a38c78b5df9b10388ea0b64d9047a62cf60e3f1406c388f99b489a7c0492b",
       "components": [
         "Diagram"
       ],
@@ -1272,6 +1371,34 @@
         "authors/images/f986dc0f85a9-author-who-makes-which-change.png": "f986dc0f85a943cd0122336dd0b0c23542cad04d3a3faf0fb9cf7253843cc6f1",
         "authors/images/78e621e3ffa2-author-page-anatomy.png": "78e621e3ffa2be1d313ae21983f45df3b9a9a51a83269a55c8bc3a801af62a51",
         "authors/images/9eab8020c1ca-author-table-to-block.png": "9eab8020c1ca701487c0350471181b887aa934d0c43b103ea11747cafcad7930"
+      }
+    },
+    {
+      "page": "merchants/quick-start/universal-editor.mdx",
+      "url": "/merchants/quick-start/universal-editor/",
+      "devsite": "authors/getting-started/visual-editing/universal-editor.md",
+      "sha": "0f94b1bc21205310c80d58038b1867ea3f68a582",
+      "sourceHash": "4091bd438d1b95300eb7cac514696c16a74461d5dae1808c9a2fe89174b5536c",
+      "outputHash": "348f2ac250400c7301dd331b58601e91f0a4981118c97cf1f4feb039e3162ce2",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/storefront-builder/commerce-picker.mdx",
+      "url": "/merchants/storefront-builder/commerce-picker/",
+      "devsite": "authors/getting-started/visual-editing/commerce-picker.md",
+      "sha": "d9d3e0ecb9ab242aaede6c7aff05f7d10f54416b",
+      "sourceHash": "edcff99bec74ac214589bb2d9c1ed06a1969677710dd7c6c25bb17d838d58895",
+      "outputHash": "ba8af24de0f4d5796f09915b617d3d1678c7d6878a2c5894d00036782aef8dd8",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "authors/images/ceb2f60cd9a0-picker-config.png"
+      ],
+      "assetHashes": {
+        "authors/images/ceb2f60cd9a0-picker-config.png": "ceb2f60cd9a046f71d04f4b36417b053dd2bedab697e4759a83f3c6a756ec7a9"
       }
     },
     {

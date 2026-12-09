@@ -17,7 +17,7 @@ Start here when your task involves authoring storefront content rather than chan
 
 | How-to                                                                                                                          | Result                                                              |
 | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [Create a commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/)         | Build a category page with commerce blocks and metadata.            |
+| [Create a commerce page](../authors/getting-started/create-commerce-page.md)                                                    | Build a category page with commerce blocks and metadata.            |
 | [Build a category page manually](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/manual-category-page/) | Author a category page and its search engine optimization metadata. |
 | [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/)             | Place and configure a supported Commerce or content block.          |
 | [Add page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-page-metadata/)                 | Set the page's title, description, and other page-level properties. |

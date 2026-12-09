@@ -58,6 +58,11 @@
       "errors": []
     },
     {
+      "page": "how-tos/create-commerce-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/index.mdx",
       "pass": true,
       "errors": []
@@ -74,6 +79,11 @@
     },
     {
       "page": "merchants/authoring/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/author-and-developer-tasks.mdx",
       "pass": true,
       "errors": []
     },
@@ -453,7 +463,42 @@
       "errors": []
     },
     {
+      "page": "merchants/quick-start/choose-visual-editor.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/quick-start/content-model.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/quick-start/create-content.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/quick-start/document-authoring.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/quick-start/experience-workspace.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/quick-start/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/quick-start/universal-editor.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/storefront-builder/commerce-picker.mdx",
       "pass": true,
       "errors": []
     },

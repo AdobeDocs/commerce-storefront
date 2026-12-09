@@ -253,7 +253,7 @@ These tools support content editing. They are not prerequisites for the local co
 
 ### Use Experience Workspace for content editing
 
-Experience Workspace lets authors edit content directly on the rendered page as well as in the document editor. Because it's off by default, you may need to update your storefront's code to enable it. Follow [Using Experience Workspace](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/experience-workspace/) for setup, then share that topic with your authors for day-to-day use.
+Experience Workspace lets authors edit content directly on the rendered page as well as in the document editor. Because it's off by default, you may need to update your storefront's code to enable it. Follow [Using Experience Workspace](../../authors/getting-started/visual-editing/experience-workspace.md) for setup, then share that topic with your authors for day-to-day use.
 
 ### Use Sidekick for content editing
 

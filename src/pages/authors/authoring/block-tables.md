@@ -35,4 +35,4 @@ If a block does not appear on the page when previewed, the most common cause is 
 
 Follow [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/) to create the table, configure its rows, and preview and publish the result.
 
-For an end-to-end example that covers metadata, a commerce block, and section styling, work through [Create your first commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/).
+For an end-to-end example that covers metadata, a commerce block, and section styling, work through [Create your first commerce page](../getting-started/create-commerce-page.md).

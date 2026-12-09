@@ -41,7 +41,7 @@ You make content changes yourself. Page designers build blocks and layouts, and 
 - **Page designer:** Builds and styles blocks and layout options, and can connect an existing drop-in to a new Commerce block. Ask your team when you need a new layout option.
 - **Developer:** Adds and customizes drop-ins, changes shopping behavior, and helps connect the storefront to Commerce. Ask a developer when you need new shopping behavior.
 
-See [Author and developer tasks](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/author-and-developer-tasks/) for the full list.
+See [Author and developer tasks](./getting-started/author-and-developer-tasks.md) for the full list.
 
 ## What's on a storefront page
 
@@ -81,7 +81,7 @@ See [Block table structure](./authoring/block-tables.md) for the row types and [
 ## Create your first page
 
 - **Get access:** Ask your team for the DA.live link to your storefront's content, editing and preview access, and a folder for your test page.
-- **Create and edit a page:** Follow [Create your first commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/) to add metadata and a Commerce block to your test category page. Make the table edits in Experience Workspace's **Content** view, then preview the result.
+- **Create and edit a page:** Follow [Create your first commerce page](./getting-started/create-commerce-page.md) to add metadata and a Commerce block to your test category page. Make the table edits in Experience Workspace's **Content** view, then preview the result.
 
 ## Find your next task
 
@@ -96,7 +96,7 @@ Choose an [author how-to](../how-tos/index.md#how-tos-for-authors) for a specifi
 ## More help on this topic
 
 - [Content and Commerce blocks](./authoring/content-commerce-blocks.md): Compare the two block types.
-- [How a page comes together](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/content-model/): See how content and design work together.
-- [Storefront authoring tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/create-content/): Understand how the authoring tools and content delivery fit together.
-- [Document Authoring](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/document-authoring/): Learn the document editing workflow.
-- [Visual editing overview](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/choose-visual-editor/): Check editor support for new and existing storefronts.
+- [How a page comes together](./getting-started/content-model.md): See how content and design work together.
+- [Storefront authoring tools](./getting-started/create-content.md): Understand how the authoring tools and content delivery fit together.
+- [Document Authoring](./getting-started/document-authoring.md): Learn the document editing workflow.
+- [Visual editing overview](./getting-started/visual-editing/index.md): Check editor support for new and existing storefronts.

@@ -12,7 +12,7 @@ Content blocks and Commerce blocks are the two types of blocks you add to a stor
 
 Content blocks are pre-built UI components for layouts and page sections, such as cards, columns, accordions, carousels, headers, and footers. They come from Edge Delivery Services and the AEM block collection. You add a content block to a page with the same document table pattern you use for Commerce blocks. Plain text, images, and links that you write directly on the page are default content, not blocks.
 
-For the full list and how to author them, see the [Block Collection documentation](https://www.aem.live/developer/block-collection) and the [content blocks tutorial](https://www.aem.live/docs/authoring). For why the set of available blocks and variations is fixed rather than something you design freely, see [How a page comes together](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/content-model/).
+For the full list and how to author them, see the [Block Collection documentation](https://www.aem.live/developer/block-collection) and the [content blocks tutorial](https://www.aem.live/docs/authoring). For why the set of available blocks and variations is fixed rather than something you design freely, see [How a page comes together](../getting-started/content-model.md).
 
 ## Commerce blocks
 
