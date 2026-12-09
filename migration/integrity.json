@@ -73,6 +73,151 @@
       "errors": []
     },
     {
+      "page": "merchants/blocks/b2b/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-account-nav.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-negotiable-quote-template.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-negotiable-quote.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-flow.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-rule-details.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-rule-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-rules-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-checkout-success.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-comment-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-comments-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-company-purchase-orders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-customer-purchase-orders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-history-log.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-require-approval-purchase-orders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-status.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-quote-checkout.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-requisition-list-view.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-requisition-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-checkout-success.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-accept-invitation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-create.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-credit.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-profile.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-roles-permissions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-structure.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-company-users.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-customer-company.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/blocks/seller-assisted-buying.mdx",
       "pass": true,
       "errors": []

@@ -248,6 +248,383 @@
       "assetHashes": {}
     },
     {
+      "page": "merchants/blocks/b2b/index.mdx",
+      "url": "/merchants/blocks/b2b/",
+      "devsite": "authors/b2b-blocks/index.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "c5f38478dd98adc9ba404f803be8079ebab6077d8401a19e71f575ea81093e1b",
+      "outputHash": "8ef3d599c1528f9763cf324c5e3b3976b5a353a0c914fdd81fae62793d8478de",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-account-nav.mdx",
+      "url": "/merchants/blocks/commerce-account-nav/",
+      "devsite": "authors/b2b-blocks/shared-account-and-checkout/commerce-account-nav.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "9e5eff9eb4af637290cac09bf2c5bf1a3d3beabeed2443f2e07edf95f5c6f823",
+      "outputHash": "10fc5c1b7d9a9fe27936a65749959796c171a7f4268a52ae6e92c3563a5ae8b8",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-negotiable-quote-template.mdx",
+      "url": "/merchants/blocks/commerce-b2b-negotiable-quote-template/",
+      "devsite": "authors/b2b-blocks/quotes/commerce-b2b-negotiable-quote-template.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "c8a85d23acae6102c9c9d490bffea6d37724f5e3172fc392feffc679ee59a0e3",
+      "outputHash": "c00caf7ce6ca6d4fbbf56932291d007bf6109e184566ab0a35524f8aef83fc03",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-negotiable-quote.mdx",
+      "url": "/merchants/blocks/commerce-b2b-negotiable-quote/",
+      "devsite": "authors/b2b-blocks/quotes/commerce-b2b-negotiable-quote.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "55664d7db7cade868cb0f455c0c566aa9b7950046edbcfd290a705722a9d94bf",
+      "outputHash": "728eb2bee59a1f84d077c01edde74885331adef99d7c675f6a466338da862120",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-flow.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-approval-flow/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-flow.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "9bd8f126f2040083ecab4d7f847e6da3c69014e8f74d22f5189b1f6bc31b503a",
+      "outputHash": "55a624586c315ed1fcffb09526b62a689ef80207fceaede43c9d9b0f156de969",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-rule-details.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-approval-rule-details/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-rule-details.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "30c80c41f6e8fa964826adb4e93cf385dbd7c256d78d733635d0d72a2121f235",
+      "outputHash": "09928c1f3605e0a679fea39427ec1572dcfcba91702def025ca15249f7c902cd",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-rule-form.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-approval-rule-form/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-rule-form.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "2a80a8ce0bc221a2ca6572cbe2f0a0a73d6092a025d8624b0a909c9497d39493",
+      "outputHash": "4c337d86d584975e79380a44f5f48d2c3177c553a19828c2e0306f57b902447a",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-approval-rules-list.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-approval-rules-list/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-rules-list.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "c052c2eafd1f6b76ac0c2d62f01fe0935dfcbb54043e50d6d8071b97819ae479",
+      "outputHash": "04b18802699f27e810ce4e38c687cc2e0986c7a46d9421ec26b09971751857a9",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-checkout-success.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-checkout-success/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-checkout-success.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "e9dede38e38c0a98e23f084acf86f30a32e5b420821d444e01b580720cfda943",
+      "outputHash": "87d9acf2a8590f4c3637123a9d0585397b5525fda36ae4972aebab746a1289bc",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-comment-form.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-comment-form/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-comment-form.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "0e562c1f1b87dbfc7151c6ce33b40841feebb5c6d4400714e3857d31ab7d66a9",
+      "outputHash": "cc94f71df66242fcae7cf980801d335289ae1ef1b7f7878eb7b3df94b86742da",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-comments-list.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-comments-list/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-comments-list.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "a9b8ab7826149a0dd2be149ab94de3729ab93ff56580e9a59435950261cb8e54",
+      "outputHash": "89af900014a0b15273a898248ff19f6031a5b1cd805fd39ac05be1c20525a8cb",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-company-purchase-orders.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-company-purchase-orders/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-company-purchase-orders.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "f3a9d6802ec556a4a0e82a9a35104adc3b522125076ead802659bf490004f00d",
+      "outputHash": "2775f265fb8b0a5db4bbe68dcfbaf373b42e9895a0130d4afae8fe7db4034545",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-customer-purchase-orders.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-customer-purchase-orders/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-customer-purchase-orders.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "1f9c4875b96d08c4c6acf017818d42b8763aa2f1fafaf9c2a1be419eada56c6a",
+      "outputHash": "46d0cfee8c4e39e08cacd295bab63371c11edbcd3dde8b41ea1ff966ffca07f7",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-header.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-header/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-header.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "90851af584fbdc9111be95a60bc4ec1fa3fe959c57888e362d7121b483bc57b6",
+      "outputHash": "30d302fab18c97f7c401e4c19f6850e7692ed392abeae490f2eaa7f31bb12473",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-history-log.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-history-log/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-history-log.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "d496da6980248ff4e317ac9a758a51f3ec78c97f306a990a5b53b92be8a5e97b",
+      "outputHash": "bc5c275b4c809e6eb744c2064bdb0683c825b3869056895bb8f5f7c3fa7087f3",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-require-approval-purchase-orders.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-require-approval-purchase-orders/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-require-approval-purchase-orders.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "2319adccad33d8c0b44230c2d3e1358273402a92824de5f16ccd13478dee2ca1",
+      "outputHash": "cd5b61f6854b349feda6978da81c925da100235a3fe313a1e0e4bbe775a2d2d2",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-po-status.mdx",
+      "url": "/merchants/blocks/commerce-b2b-po-status/",
+      "devsite": "authors/b2b-blocks/purchase-orders/commerce-b2b-po-status.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "0c77e48e30c8e92326b739012017c4387d82ef448dd6acc2d64e63b580eeb218",
+      "outputHash": "8f6f5231197a9d9ed265fb75402a02f00d8b9c4058865a42bc72be1892aaf5d9",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-quote-checkout.mdx",
+      "url": "/merchants/blocks/commerce-b2b-quote-checkout/",
+      "devsite": "authors/b2b-blocks/quotes/commerce-b2b-quote-checkout.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "fe2fd94fedb5161b07589079a3416dc2b74cd26c217eeacbdc4a8267c9dec9aa",
+      "outputHash": "fcdfee32b2fbb2a8235a3cba3da7def57c5b0096e8c030a590b7ffcc0b831956",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-requisition-list-view.mdx",
+      "url": "/merchants/blocks/commerce-b2b-requisition-list-view/",
+      "devsite": "authors/b2b-blocks/requisition-lists/commerce-b2b-requisition-list-view.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "a731b0c581a41e65ecc20bd8081c180cf287b38cc3e46b7e6597538eb72672e9",
+      "outputHash": "b03f941dc64562cb89494a1c56ef1c7ef533da2f0a52cc7600e2be10ed466df9",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-b2b-requisition-list.mdx",
+      "url": "/merchants/blocks/commerce-b2b-requisition-list/",
+      "devsite": "authors/b2b-blocks/requisition-lists/commerce-b2b-requisition-list.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "517926a7073062d1796fb1adb819fc8a70d11882344556cf1b3a5497bb4bd0a8",
+      "outputHash": "ff6f6951ceac4015827807da118b85709228cfa198c119fafcec4ae9bf49d999",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-checkout-success.mdx",
+      "url": "/merchants/blocks/commerce-checkout-success/",
+      "devsite": "authors/b2b-blocks/shared-account-and-checkout/commerce-checkout-success.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "7e27e486a518d79ac22b27510b5d83589985e7ffe2cc83fc09fed2dfbf57c426",
+      "outputHash": "cf88831090a7d7637f1730c5f4c0fdf5aa716209fbf675668cf0ed31741127d6",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-accept-invitation.mdx",
+      "url": "/merchants/blocks/commerce-company-accept-invitation/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-accept-invitation.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "868258cdbfe77562763a1a765ffed5261e26788e4b5e7fa7f47c504b29dfcdd8",
+      "outputHash": "7b14b4694228eae958795b11a8db64d6fb1b830e24eb64581b67be39b98fb0ec",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-create.mdx",
+      "url": "/merchants/blocks/commerce-company-create/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-create.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "a0e1a04f9b170b9e988d10561fa38c36ac0df27fc502ab227d83ad7a979a12a2",
+      "outputHash": "ff0902efa58057bc2246f2e96036b6e78ee1214c7cf331d3108a44563a2f8cbd",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-credit.mdx",
+      "url": "/merchants/blocks/commerce-company-credit/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-credit.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "53b9c3403dc3baf9a7921351663e1cbd1d15574749987cfdc0ee8356aea58123",
+      "outputHash": "dd5cd9c6eb115b91d2905c37496089625596773b8f8762386024c82049fbbf0f",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-profile.mdx",
+      "url": "/merchants/blocks/commerce-company-profile/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-profile.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "3eb09452abcc2ed563b64aaeeac08b4d9ada790ca9f68bdae58e319c2222bf5a",
+      "outputHash": "5cd02c76847b5d8395cb8bb301a9287457e4ec2eebc284f10caa859db909e19e",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-roles-permissions.mdx",
+      "url": "/merchants/blocks/commerce-company-roles-permissions/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-roles-permissions.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "e10b8047dcf1f34165cbd5b1dc9ac08d2122db44f30f146a3de32b07e058fa33",
+      "outputHash": "94efb856736192c3a53b46ebecbfe708a4914f967daefb694ac26a9548ebcb17",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-structure.mdx",
+      "url": "/merchants/blocks/commerce-company-structure/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-structure.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "7d00acff150ff9f80a546f6a8dcbad881a7b5d1c0d2e9620b49f1466ad34d20a",
+      "outputHash": "eb6ade9f03a0fec471385507f16628216a1e457d097357fbd9e2b6c045cd5ab3",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-company-users.mdx",
+      "url": "/merchants/blocks/commerce-company-users/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-company-users.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "1766ee3857566da314a58321d525fb62d690381d8c582efaf1e0f8d88965a317",
+      "outputHash": "38d50a68ce7b17005231033803f2f26a1aa75dbec72da5c24664eaec52d5f6b8",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-customer-company.mdx",
+      "url": "/merchants/blocks/commerce-customer-company/",
+      "devsite": "authors/b2b-blocks/company-management/commerce-customer-company.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "161a2702d69401af5a3a530e6e91a7f53e13e2d410b1c9b6aa8166ca1dad3cb9",
+      "outputHash": "8ae6cdaf8f0b8782101fbe3dce919840cad418e68318e5e04daf7fb46a37e231",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "merchants/blocks/seller-assisted-buying.mdx",
       "url": "/merchants/blocks/seller-assisted-buying/",
       "devsite": "authors/b2c-blocks/accounts/seller-assisted-buying.md",
