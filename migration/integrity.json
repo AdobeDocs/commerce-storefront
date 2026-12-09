@@ -1,5 +1,5 @@
 {
-  "pass": true,
+  "pass": false,
   "live": false,
   "pages": [
     {
@@ -239,8 +239,10 @@
     },
     {
       "page": "releases/changelog/requisition-list.mdx",
-      "pass": true,
-      "errors": []
+      "pass": false,
+      "errors": [
+        "Output changed since conversion"
+      ]
     },
     {
       "page": "releases/changelog/storefront-compatibility-b2b-package.mdx",
