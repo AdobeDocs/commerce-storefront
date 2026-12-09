@@ -90,7 +90,7 @@ Choose an [author how-to](../how-tos/index.md#how-tos-for-authors) for a specifi
 - [Build pages](./authoring/index.md): Add blocks, configure metadata and layout, and change storefront labels.
 - [Find a Commerce block](./authoring/blocks.md): Look up blocks for B2C and B2B storefronts by task.
 - [Enhance the storefront](./customization/index.md): Enrich product content and add experiments, personalization, recommendations, and terms and conditions.
-- [Manage and publish](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/edge-delivery-services/): Schedule and migrate content, manage redirects and sitemaps, and understand platform limits.
+- [Manage and publish](./publishing/index.md): Schedule and migrate content, manage redirects and sitemaps, and understand platform limits.
 - [Localize content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/): Translate authored content and prepare localized storefront pages.
 
 ## More help on this topic

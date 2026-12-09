@@ -31,4 +31,4 @@ Choose a recommendation unit and place it on a storefront page.
 
 Require shoppers to accept terms and conditions, create agreement pages, and configure the labels they see.
 
-For scheduling, localization, content migration, redirects, sitemaps, and product-page lifecycle guidance, see [Manage and publish](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/edge-delivery-services/).
+For scheduling, localization, content migration, redirects, sitemaps, and product-page lifecycle guidance, see [Manage and publish](../publishing/index.md).

@@ -423,6 +423,36 @@
       "errors": []
     },
     {
+      "page": "merchants/content-customizations/prerendered-product-pages.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/edge-delivery-services/file-limits.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/edge-delivery-services/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/edge-delivery-services/redirects.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/edge-delivery-services/scheduling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/edge-delivery-services/sitemaps.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/quick-start/index.mdx",
       "pass": true,
       "errors": []

@@ -1164,11 +1164,90 @@
       "devsite": "authors/customization/index.md",
       "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
       "sourceHash": "9bd13ccac416430b77d7c1e018bc31b075d658a5e2c3d59b3adec856578af523",
-      "outputHash": "f88c6d7c52739552391a439a9c8c78d918c527131623510f8e6121320d02eadd",
+      "outputHash": "5c2b12a4da05e02888e2e9825931db12a09868ba104aa709dabc135003f75954",
       "components": [
         "CardGrid",
         "LinkCard"
       ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/content-customizations/prerendered-product-pages.mdx",
+      "url": "/merchants/content-customizations/prerendered-product-pages/",
+      "devsite": "authors/publishing/prerendered-product-pages.md",
+      "sha": "a84a361680ce2dc68e0a444923b5eb8c2f8d9046",
+      "sourceHash": "5eac6415fbe73e1c22ef667aa15a18900c092d06d090ed0ae441dad45b71a344",
+      "outputHash": "e448ce37bfc7309c1d0053df39735bf97540c9b8f0e3a9b71f167b49f74db42c",
+      "components": [
+        "Diagram",
+        "LinkCard",
+        "Term"
+      ],
+      "assets": [
+        "authors/images/f98eb9b85dd6-diagram.mmd",
+        "authors/images/f98eb9b85dd6-diagram.png"
+      ],
+      "assetHashes": {
+        "authors/images/f98eb9b85dd6-diagram.mmd": "bf64dae6703e9aa0745c1a59f8eec5819dfe382ea835e590e4e960f334b0586b",
+        "authors/images/f98eb9b85dd6-diagram.png": "7b327fe4a87341c7e1d37da433ce8b2e43b24a111ea9f9abc3a3b87784538a3e"
+      }
+    },
+    {
+      "page": "merchants/edge-delivery-services/file-limits.mdx",
+      "url": "/merchants/edge-delivery-services/file-limits/",
+      "devsite": "authors/publishing/file-limits.md",
+      "sha": "8adeda79447e13e4d5dda868bbf5f27a08853777",
+      "sourceHash": "7dc6d8232f9c41e0fca9b30736a0d868fe79f764f5493758eaa2a1f779860717",
+      "outputHash": "a2fd4bdb4f420182fcf6520bbed4d1e62ccf13962bc09a8d302e1b325c1586f2",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/edge-delivery-services/index.mdx",
+      "url": "/merchants/edge-delivery-services/",
+      "devsite": "authors/publishing/index.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "245aaf87cb592de9c9c4b647e2d92490c3b94bbc031591db74eee1cae2fdb772",
+      "outputHash": "cf63cd2a4562fe09814c72b357f9e2ce88706bea981994c4d6b1241337a52c48",
+      "components": [
+        "CardGrid",
+        "LinkCard"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/edge-delivery-services/redirects.mdx",
+      "url": "/merchants/edge-delivery-services/redirects/",
+      "devsite": "authors/publishing/redirects.md",
+      "sha": "edd3480b8647389925ddc85f37c9971d8ad86231",
+      "sourceHash": "50595a0b4a0115ec2cde7c477038edba07d434833b56e76f921457a1e4db9892",
+      "outputHash": "b0a14f04037c5b6aa4d194d0a6d601bd98f286d0fd95a481de44e5d0d65e74f1",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/edge-delivery-services/scheduling.mdx",
+      "url": "/merchants/edge-delivery-services/scheduling/",
+      "devsite": "authors/publishing/scheduling.md",
+      "sha": "d042a55fd3c9fa3405f3b339568dbb0b758a0f92",
+      "sourceHash": "effaa3467e291eb005a48a2583a11ed1683c0bd77e21bd793909258863883528",
+      "outputHash": "a68a1a644fd3545e42187840bbc1b9fbd2c09dafcd3a040c4389e8d7b0ceccaa",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/edge-delivery-services/sitemaps.mdx",
+      "url": "/merchants/edge-delivery-services/sitemaps/",
+      "devsite": "authors/publishing/sitemaps.md",
+      "sha": "6b055ea3e8a1f052492ebced43eac61eb43f1a09",
+      "sourceHash": "e5e9c67cf150b2c8697053860e6be4a185b1a8f88d022984c34c06e511fca199",
+      "outputHash": "f33ec9b444c1b7194c3d4bbace6c40fee88968999559ec4344d510e78e4e221d",
+      "components": [],
       "assets": [],
       "assetHashes": {}
     },
@@ -1178,7 +1257,7 @@
       "devsite": "authors/index.md",
       "sha": "68db8472b1859eb5740885c4289f47ca76ae9532",
       "sourceHash": "090375676b76b405568ba91d7d319b873e51dba0e2365f8f833fecd11d8e915d",
-      "outputHash": "06a5cd2e1c5b5fcc9a3a4cd75090923ccf7467721f34938140f2ad147f1a5d1f",
+      "outputHash": "6d87c7a1839dd39cd86d14607a3737f5ff915bf21681a35a976487d57f8954ed",
       "components": [
         "Diagram"
       ],

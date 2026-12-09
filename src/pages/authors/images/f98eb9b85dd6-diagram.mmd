@@ -1,0 +1,16 @@
+%%{init: {'theme':'base', 'themeVariables': {'edgeLabelBackground':'#ffffff'}}}%%
+flowchart LR
+  A["<span style='font-size:80px'>👨‍💼</span><br/><span style='font-size:18px'>You Update Products</span>"]:::merchant
+  B["<span style='font-size:80px'>⚙️</span><br/><span style='font-size:18px'>System Generates</span>"]:::auto
+  C["<span style='font-size:80px'>⚡</span><br/><span style='font-size:18px'>Pages Delivered</span>"]:::delivery
+  D["<span style='font-size:80px'>🛒</span><br/><span style='font-size:18px'>Customers</span>"]:::customer
+
+  A -->|"In Adobe Commerce<br/>(business as usual)"| B
+  B -->|"Automatically detects<br/>changes & creates pages"| C
+  C -->|"To customers<br/>& search engines"| D
+
+  classDef merchant fill:none,stroke:none,color:#000000
+  classDef auto fill:none,stroke:none,color:#000000
+  classDef delivery fill:none,stroke:none,color:#000000
+  classDef customer fill:none,stroke:none,color:#000000
+
