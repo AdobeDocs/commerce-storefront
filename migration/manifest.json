@@ -175,7 +175,7 @@
       "devsite": "developers/getting-started/create-storefront.md",
       "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
       "sourceHash": "75f1d6b787ec7ac193a88722f3da5133b7efbd195518b5b4062c32bf271bc080",
-      "outputHash": "9c5a7a351f49c3dafd2e02905d9fd883ffcc7874231836c9e0816c9964fec929",
+      "outputHash": "7b58c8eef31ff7bc08de3864740cf82243b030e8ffcc6fb7ce2d8481deef8ba5",
       "components": [
         "Callouts",
         "Diagram",
@@ -240,7 +240,7 @@
       "devsite": "developers/launch-checklist.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "7d84a1527f1174934d02e8e423226a89906ff9c25745af6282ce48e95a11949f",
-      "outputHash": "6795abc8c11217b09637180e972847cacef2560fd804b647dae3b04dac6c25f9",
+      "outputHash": "580d5b9e6e5e6f73d9350597cb92c39912bb62f72e129781c12e474bc101190a",
       "components": [
         "Checklist"
       ],
@@ -316,6 +316,17 @@
         "CardGrid",
         "LinkCard"
       ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/index.mdx",
+      "url": "/releases/",
+      "devsite": "releases/index.md",
+      "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
+      "sourceHash": "18825a316d6df6594d2a3ed668627eab50a99df7cf471850edc8aff675fbc017",
+      "outputHash": "74c677ca5cd15d05d08950a5ce901832fe56c4b12ea733edd8c198b6b815c5dc",
+      "components": [],
       "assets": [],
       "assetHashes": {}
     },

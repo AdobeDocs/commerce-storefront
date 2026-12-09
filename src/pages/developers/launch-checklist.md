@@ -179,7 +179,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] After launch, monitor 404 reports and add redirects for high-traffic legacy URLs.
 - [ ] After launch, confirm that MarTech and analytics data appears on production.
 - [ ] Ask your Adobe Customer Technical Advisor (CTA), Customer Service Engineer (CSE), or Account Manager (AM) to enable high-SLA monitoring.
-- [ ] Establish a process to track and upgrade boilerplate and extension packages to current versions. Start from [Updates](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/) and [Release Information](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/).
+- [ ] Establish a process to track and upgrade boilerplate and extension packages to current versions. Start from [Updates](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/) and [Release Information](../releases/index.md).
 
 ## Documentation
 
