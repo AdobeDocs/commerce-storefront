@@ -659,4 +659,4 @@
         - [User Authentication](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/user-authentication/)
         - [Wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/wishlist/)
       - Hotfixes
-        - [Centralized FetchGraphQL](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/hotfixes/centralized-fetchgraphql/)
+        - [Centralized FetchGraphQL](releases/hotfixes/centralized-fetchgraphql.md)
