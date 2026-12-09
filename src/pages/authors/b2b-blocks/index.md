@@ -63,7 +63,7 @@ Some blocks require additional setup and configuration beyond the basic block re
 2. Add configuration options as key-value pairs in the table.
 3. The block will automatically render when the page is published.
 
-If the table parts (block name row, key-value rows, and merged full-width content rows) are new to you, read [Block table structure](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/block-tables/) and then come back to this reference.
+If the table parts (block name row, key-value rows, and merged full-width content rows) are new to you, read [Block table structure](../authoring/block-tables.md) and then come back to this reference.
 
 **Examples:**
 
@@ -142,8 +142,8 @@ For B2B storefronts, add these specialized pages:
 ## Related resources
 
 - [Create your first commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/) - Step-by-step how-to for creating a page.
-- [Page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/page-metadata/) - Configure page-level settings.
-- [Section metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/section-metadata/) - Style your page sections.
+- [Page metadata](../authoring/page-metadata.md) - Configure page-level settings.
+- [Section metadata](../authoring/section-metadata.md) - Style your page sections.
 - [B2C Commerce blocks](../b2c-blocks/index.md) - If you're building a B2C storefront, see the B2C blocks reference.
 
 ## Need help?

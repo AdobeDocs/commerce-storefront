@@ -38,4 +38,4 @@ Control the section styling, spacing, and layout that wraps your commerce block.
 
 ### Learn more
 
-See the [Section Metadata guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/section-metadata/) for all available values and the [Page Metadata guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/page-metadata/) for SEO and caching options.
+See the [Section Metadata guide](../../authoring/section-metadata.md) for all available values and the [Page Metadata guide](../../authoring/page-metadata.md) for SEO and caching options.

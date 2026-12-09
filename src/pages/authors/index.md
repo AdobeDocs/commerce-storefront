@@ -76,7 +76,7 @@ A block table in Content view renders as a block in Layout view. Its first row n
 - **Settings:** The rows below the name, with a setting on the left and its value on the right.
 - **Layout view:** Shows the page as shoppers see it. Settings such as **Hide Heading** change what appears.
 
-See [Block table structure](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/block-tables/) for the row types and [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/) for the steps.
+See [Block table structure](./authoring/block-tables.md) for the row types and [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/) for the steps.
 
 ## Create your first page
 
@@ -87,15 +87,15 @@ See [Block table structure](https://experienceleague.adobe.com/en/tools/commerce
 
 Choose an [author how-to](../how-tos/index.md#how-tos-for-authors) for a specific change, or explore these topics.
 
-- [Build pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/authoring/): Add blocks, configure metadata and layout, and change storefront labels.
-- [Find a Commerce block](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/): Look up blocks for B2C and B2B storefronts by task.
+- [Build pages](./authoring/index.md): Add blocks, configure metadata and layout, and change storefront labels.
+- [Find a Commerce block](./authoring/blocks.md): Look up blocks for B2C and B2B storefronts by task.
 - [Enhance the storefront](./customization/index.md): Enrich product content and add experiments, personalization, recommendations, and terms and conditions.
 - [Manage and publish](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/edge-delivery-services/): Schedule and migrate content, manage redirects and sitemaps, and understand platform limits.
 - [Localize content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/): Translate authored content and prepare localized storefront pages.
 
 ## More help on this topic
 
-- [Content and Commerce blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/content-commerce-blocks/): Compare the two block types.
+- [Content and Commerce blocks](./authoring/content-commerce-blocks.md): Compare the two block types.
 - [How a page comes together](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/content-model/): See how content and design work together.
 - [Storefront authoring tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/create-content/): Understand how the authoring tools and content delivery fit together.
 - [Document Authoring](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/quick-start/document-authoring/): Learn the document editing workflow.

@@ -73,12 +73,22 @@
       "errors": []
     },
     {
+      "page": "merchants/authoring/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/blocks/b2b/index.mdx",
       "pass": true,
       "errors": []
     },
     {
       "page": "merchants/blocks/b2c/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/block-tables.mdx",
       "pass": true,
       "errors": []
     },
@@ -358,12 +368,37 @@
       "errors": []
     },
     {
+      "page": "merchants/blocks/content-commerce-blocks.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/page-metadata.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/placeholder-sheets.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/blocks/product-details.mdx",
       "pass": true,
       "errors": []
     },
     {
       "page": "merchants/blocks/product-list-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/section-metadata.mdx",
       "pass": true,
       "errors": []
     },
