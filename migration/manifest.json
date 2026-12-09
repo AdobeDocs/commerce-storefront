@@ -320,6 +320,17 @@
       "assetHashes": {}
     },
     {
+      "page": "releases/hotfixes/centralized-fetchgraphql.mdx",
+      "url": "/releases/hotfixes/centralized-fetchgraphql/",
+      "devsite": "releases/hotfixes/centralized-fetchgraphql.md",
+      "sha": "e5f8f94a9814b3ed55c42cf606ba37780b479bd6",
+      "sourceHash": "d37400d2480101190c16a25a18446946c10ab3c8b581ea3f79b5a382c3a68904",
+      "outputHash": "d5531cb97045c38b07efd6eeda9935cf293939ffd06cb733c06c7d979cbd9cfc",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "releases/index.mdx",
       "url": "/releases/",
       "devsite": "releases/index.md",
