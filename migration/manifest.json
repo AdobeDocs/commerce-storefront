@@ -320,6 +320,149 @@
       "assetHashes": {}
     },
     {
+      "page": "releases/2024-12.mdx",
+      "url": "/releases/2024-12/",
+      "devsite": "releases/2024-12.md",
+      "sha": "bd30869f2507543336cde3241d9d7fd76c13fc8c",
+      "sourceHash": "da03ee28f7dff4b2e904b048b10f5451385e95fa196867f1a9d669ebb99364c4",
+      "outputHash": "a51c9b136e428a98592f8e6c725bad88f0909584c8991de2e3e82cf352871ad2",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2025-04.mdx",
+      "url": "/releases/2025-04/",
+      "devsite": "releases/2025-04.md",
+      "sha": "bd30869f2507543336cde3241d9d7fd76c13fc8c",
+      "sourceHash": "54feae763871b975a441b3753bb8a6a686d5dee06db407e7bf0bcb3c1ecfa7b1",
+      "outputHash": "da45c2e5f89dd4b7139aa3b5be6955c9b6a1ceedc4ce7c205cbe0d75ab3eed16",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2025-06.mdx",
+      "url": "/releases/2025-06/",
+      "devsite": "releases/2025-06.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "36abc62fd9ef54fc021e281461db2659c7267403f8ced7a219e47c1d410909ec",
+      "outputHash": "fe99abd5a211678a1fe4b1d1684b806186f255574c52edd9b1102de77e54c41d",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2025-08.mdx",
+      "url": "/releases/2025-08/",
+      "devsite": "releases/2025-08.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "1ff3b6ae8f69a2b065b1d810ae624a6be83362f10c328f7d8edb6c5531c5e334",
+      "outputHash": "eba8728330de5df2d75aaa54e33b65f658b0a93cd4816c42eb2965ac6a002077",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2025-10.mdx",
+      "url": "/releases/2025-10/",
+      "devsite": "releases/2025-10.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "4c03b932c95326eacd4ef01b523165dd0ba0331f08b3d9ef239933eaa8f15ef5",
+      "outputHash": "3e8ac8d4943cb1496b62866418ce1fdfb403681ceef1767db88f7081da8953a0",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-01.mdx",
+      "url": "/releases/2026-01/",
+      "devsite": "releases/2026-01.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "f8c93300f85fd41517189db49dbe3e817feb800f6d90067ee0c48f428901f993",
+      "outputHash": "33036e3de8586dcf7d8f6561111e7b758ee13ef519286e5cb20072b45b9185c3",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-02.mdx",
+      "url": "/releases/2026-02/",
+      "devsite": "releases/2026-02.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "c041d376759fb28b9d85f18e6e2e3a1714b39dca6be83438c4d58ea5d0d443d8",
+      "outputHash": "d9ec70b40cf41359f6a2e6dd64f61ec239e038ff15ac8e7cfdf218f06c4d3a8d",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-03.mdx",
+      "url": "/releases/2026-03/",
+      "devsite": "releases/2026-03.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "2584a319da579ae2b90728d2697ba98d5a49006fc08ab2dabfb774472f7860f1",
+      "outputHash": "1431be82c96969e7e4926fe709d4839867dc3e08ab17df0daee2d5abf06f6427",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-04.mdx",
+      "url": "/releases/2026-04/",
+      "devsite": "releases/2026-04.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "3dd869aad24d47bf09131396eb017e9ab6590c46c23c64042bcc575d7116bd04",
+      "outputHash": "7487db0bf671978298b7c97a7a3701a42b7bdb9e3a577eda1284e87307780ff9",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-06.mdx",
+      "url": "/releases/2026-06/",
+      "devsite": "releases/2026-06.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
+      "outputHash": "87cd098e52db26f45b82eac248f10e81feeb78e5712fee7166723b343519417c",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-07.mdx",
+      "url": "/releases/2026-07/",
+      "devsite": "releases/2026-07.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
+      "outputHash": "35c197a0b80234e4ecf68f96b34e7ac15867ce5e6d241af8dfb62875bf86dd1b",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-09.mdx",
+      "url": "/releases/2026-09/",
+      "devsite": "releases/2026-09.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
+      "outputHash": "9f2a68f364e2fc071b04765f6e7be1c385d804dfc2bbd50ee970f50b243d24d9",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "releases/2026-10.mdx",
+      "url": "/releases/2026-10/",
+      "devsite": "releases/2026-10.md",
+      "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
+      "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
+      "outputHash": "f80964f948a004e5e232fd71a7fcebef43b965eb61c2272e6c1ff8abf77891cf",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "releases/hotfixes/centralized-fetchgraphql.mdx",
       "url": "/releases/hotfixes/centralized-fetchgraphql/",
       "devsite": "releases/hotfixes/centralized-fetchgraphql.md",
@@ -336,7 +479,7 @@
       "devsite": "releases/index.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "18825a316d6df6594d2a3ed668627eab50a99df7cf471850edc8aff675fbc017",
-      "outputHash": "74c677ca5cd15d05d08950a5ce901832fe56c4b12ea733edd8c198b6b815c5dc",
+      "outputHash": "81c4edb870bad18c86b4212e0ca1ef8c2b9db08c5ddd2c28c33bab8acf98e280",
       "components": [],
       "assets": [],
       "assetHashes": {}

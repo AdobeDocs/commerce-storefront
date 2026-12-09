@@ -93,6 +93,71 @@
       "errors": []
     },
     {
+      "page": "releases/2024-12.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2025-04.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2025-06.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2025-08.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2025-10.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-01.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-02.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-03.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-04.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-06.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-07.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-09.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/2026-10.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "releases/hotfixes/centralized-fetchgraphql.mdx",
       "pass": true,
       "errors": []
