@@ -1,7 +1,7 @@
 {
-  "total": 31,
+  "total": 148,
   "offset": 0,
-  "limit": 31,
+  "limit": 148,
   "data": [
     {
       "page": "/",
@@ -79,7 +79,343 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "10/13/2026"
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/block-tables",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/blocks",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/content-commerce-blocks",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/page-metadata",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/placeholder-sheets",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/authoring/section-metadata",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-accept-invitation",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-create",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-credit",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-profile",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-roles-permissions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-structure",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-company-users",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/company-management/commerce-customer-company",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-flow",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-rule-details",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-rule-form",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-approval-rules-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-checkout-success",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-comment-form",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-comments-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-company-purchase-orders",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-customer-purchase-orders",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-header",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-history-log",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-require-approval-purchase-orders",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/purchase-orders/commerce-b2b-po-status",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/quotes/commerce-b2b-negotiable-quote",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/quotes/commerce-b2b-negotiable-quote-template",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/quotes/commerce-b2b-quote-checkout",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/requisition-lists/commerce-b2b-requisition-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/requisition-lists/commerce-b2b-requisition-list-view",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/shared-account-and-checkout/commerce-account-nav",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2b-blocks/shared-account-and-checkout/commerce-checkout-success",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-account-header",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-account-sidebar",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-addresses",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-confirm-account",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-create-account",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-create-password",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-customer-details",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-customer-information",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-forgot-password",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-login",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/accounts/commerce-wishlist",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
     },
     {
       "page": "/authors/b2c-blocks/accounts/seller-assisted-buying",
@@ -89,11 +425,137 @@
       "lastUpdated": "12/8/2026"
     },
     {
+      "page": "/authors/b2c-blocks/cart-and-checkout/commerce-cart",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/cart-and-checkout/commerce-checkout",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/cart-and-checkout/commerce-gift-options",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/cart-and-checkout/commerce-mini-cart",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-create-return",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-order-comments",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-order-cost-summary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-order-header",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-order-product-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-order-returns",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-order-status",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-orders-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-return-header",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-returns-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-search-order",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/orders-and-returns/commerce-shipping-status",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/product-details-and-lists/product-details",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/b2c-blocks/product-details-and-lists/product-list-page",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
       "page": "/authors/customization/",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/9/2026"
     },
     {
       "page": "/authors/customization/enrichment",
@@ -110,12 +572,117 @@
       "lastUpdated": "12/8/2026"
     },
     {
+      "page": "/authors/getting-started/author-and-developer-tasks",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/content-model",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/create-commerce-page",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/create-content",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/document-authoring",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/visual-editing/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/visual-editing/commerce-picker",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/visual-editing/experience-workspace",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/getting-started/visual-editing/universal-editor",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/publishing/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/publishing/file-limits",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/publishing/prerendered-product-pages",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/publishing/redirects",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/publishing/scheduling",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/authors/publishing/sitemaps",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
       "page": "/config",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/9/2026"
     },
     {
       "page": "/developers/",
@@ -192,21 +759,21 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/9/2026"
     },
     {
       "page": "/developers/launch-checklist",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/9/2026"
     },
     {
       "page": "/how-tos/",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/9/2026"
     },
     {
       "page": "/how-tos/vaulted-cards-in-checkout",
@@ -220,7 +787,259 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "10/13/2026"
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2024-12",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2025-04",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2025-06",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2025-08",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2025-10",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-01",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-02",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-03",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-04",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-06",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-07",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-09",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/2026-10",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/boilerplate",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/cart",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/checkout",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/company-management",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/company-switcher",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/drop-in-sdk",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/order",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/payment-services",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/personalization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/product-details-page",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/product-discovery",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/product-recommendations",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/purchase-order",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/quick-order",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/quote-management",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/requisition-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/storefront-compatibility-b2b-package",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/storefront-compatibility-package",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/user-account",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/user-authentication",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/changelog/wishlist",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
+    },
+    {
+      "page": "/releases/hotfixes/centralized-fetchgraphql",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/9/2026"
     }
   ],
   ":type": "sheet"
