@@ -17,7 +17,7 @@ Start here when your task involves authoring storefront content rather than chan
 
 | How-to                                                                                                                          | Result                                                              |
 | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [Create a commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/)         | Build a category page with commerce blocks and metadata.            |
+| [Create a commerce page](../authors/getting-started/create-commerce-page.md)                                                    | Build a category page with commerce blocks and metadata.            |
 | [Build a category page manually](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/manual-category-page/) | Author a category page and its search engine optimization metadata. |
 | [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/)             | Place and configure a supported Commerce or content block.          |
 | [Add page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-page-metadata/)                 | Set the page's title, description, and other page-level properties. |
@@ -56,9 +56,9 @@ Start here when your task involves authoring storefront content rather than chan
 | ----------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | [Add terms and conditions](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-terms-and-conditions/) | Add agreement documents and checkbox labels to checkout. |
 
-For authoring concepts and block settings, see the [authoring guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/authoring/) and [commerce block reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/).
+For authoring concepts and block settings, see the [authoring guide](../authors/authoring/index.md) and [commerce block reference](../authors/authoring/blocks.md).
 
-Use the [page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/page-metadata/) and [section metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/section-metadata/) references when configuring page and section settings.
+Use the [page metadata](../authors/authoring/page-metadata.md) and [section metadata](../authors/authoring/section-metadata.md) references when configuring page and section settings.
 
 ## How-tos for developers
 
