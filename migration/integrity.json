@@ -93,6 +93,11 @@
       "errors": []
     },
     {
+      "page": "merchants/quick-start/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "releases/2024-12.mdx",
       "pass": true,
       "errors": []
