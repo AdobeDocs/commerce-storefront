@@ -78,7 +78,27 @@
       "errors": []
     },
     {
+      "page": "merchants/blocks/b2c/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-account-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/blocks/commerce-account-nav.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-account-sidebar.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-addresses.mdx",
       "pass": true,
       "errors": []
     },
@@ -173,7 +193,17 @@
       "errors": []
     },
     {
+      "page": "merchants/blocks/commerce-cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/blocks/commerce-checkout-success.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-checkout.mdx",
       "pass": true,
       "errors": []
     },
@@ -213,7 +243,127 @@
       "errors": []
     },
     {
+      "page": "merchants/blocks/commerce-confirm-account.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-create-account.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-create-password.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-create-return.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/blocks/commerce-customer-company.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-customer-details.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-customer-information.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-forgot-password.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-gift-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-login.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-mini-cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-order-comments.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-order-cost-summary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-order-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-order-product-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-order-returns.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-order-status.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-orders-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-return-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-returns-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-search-order.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-shipping-status.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/commerce-wishlist.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/product-details.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/blocks/product-list-page.mdx",
       "pass": true,
       "errors": []
     },

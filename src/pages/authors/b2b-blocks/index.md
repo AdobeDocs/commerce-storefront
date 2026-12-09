@@ -144,7 +144,7 @@ For B2B storefronts, add these specialized pages:
 - [Create your first commerce page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-commerce-page/) - Step-by-step how-to for creating a page.
 - [Page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/page-metadata/) - Configure page-level settings.
 - [Section metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/section-metadata/) - Style your page sections.
-- [B2C Commerce blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/blocks/b2c/) - If you're building a B2C storefront, see the B2C blocks reference.
+- [B2C Commerce blocks](../b2c-blocks/index.md) - If you're building a B2C storefront, see the B2C blocks reference.
 
 ## Need help?
 

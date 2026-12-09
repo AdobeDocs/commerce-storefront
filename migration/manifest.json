@@ -253,7 +253,31 @@
       "devsite": "authors/b2b-blocks/index.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "c5f38478dd98adc9ba404f803be8079ebab6077d8401a19e71f575ea81093e1b",
-      "outputHash": "8ef3d599c1528f9763cf324c5e3b3976b5a353a0c914fdd81fae62793d8478de",
+      "outputHash": "5eda6fa9bdf49fc67bb5791f07fac8e9e2cece2479e3ac3732bde3db9c02cbfe",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/b2c/index.mdx",
+      "url": "/merchants/blocks/b2c/",
+      "devsite": "authors/b2c-blocks/index.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "e52b17d9c415e283defa7e20fc0eb788bd1322be78a8fba3c91507cbc4994782",
+      "outputHash": "8f0653f5729dded1e944b811f542b29f3656b00cf985759a131b58c75abf6c41",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-account-header.mdx",
+      "url": "/merchants/blocks/commerce-account-header/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-account-header.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "5f3cefe59149f881a83789a15c9dbe70000544d64ee597f8290f016f0a9d854c",
+      "outputHash": "ba05e856c9fd3c652cbf6036aa3c561b457b79af2f003463b459bda12eafdafc",
       "components": [
         "table"
       ],
@@ -267,6 +291,32 @@
       "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
       "sourceHash": "9e5eff9eb4af637290cac09bf2c5bf1a3d3beabeed2443f2e07edf95f5c6f823",
       "outputHash": "10fc5c1b7d9a9fe27936a65749959796c171a7f4268a52ae6e92c3563a5ae8b8",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-account-sidebar.mdx",
+      "url": "/merchants/blocks/commerce-account-sidebar/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-account-sidebar.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "39fd9307daed2e526cbd199ac9af9a9412386b0d51956a021a0f51683d4dee74",
+      "outputHash": "889e0d57be14b15b9d9962b932aeeed7f7c662efe6db7568e4c8a9aeae6427ed",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-addresses.mdx",
+      "url": "/merchants/blocks/commerce-addresses/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-addresses.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "d0500184a3471340d6b2143d250fd0d3bb81a36dcee96777348de55c22de099f",
+      "outputHash": "25394f12e1032dc48ae0ea269f10386266e8bbdf025448978b71712a17d193d6",
       "components": [
         "table"
       ],
@@ -508,12 +558,38 @@
       "assetHashes": {}
     },
     {
+      "page": "merchants/blocks/commerce-cart.mdx",
+      "url": "/merchants/blocks/commerce-cart/",
+      "devsite": "authors/b2c-blocks/cart-and-checkout/commerce-cart.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "1a82209b9fea09e27edf11e8288fc05d5537c13a0cb720df155e19ee2b6051f8",
+      "outputHash": "8f29200527a6ed1fe42cb4ea10106435cf5fedfe41b90d3cebafbe7e9e5622d8",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "merchants/blocks/commerce-checkout-success.mdx",
       "url": "/merchants/blocks/commerce-checkout-success/",
       "devsite": "authors/b2b-blocks/shared-account-and-checkout/commerce-checkout-success.md",
       "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
       "sourceHash": "7e27e486a518d79ac22b27510b5d83589985e7ffe2cc83fc09fed2dfbf57c426",
       "outputHash": "cf88831090a7d7637f1730c5f4c0fdf5aa716209fbf675668cf0ed31741127d6",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-checkout.mdx",
+      "url": "/merchants/blocks/commerce-checkout/",
+      "devsite": "authors/b2c-blocks/cart-and-checkout/commerce-checkout.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "c39c214401bc73784364dceaa92ced7dbd6a1b496c85da232d30dc04da1252a4",
+      "outputHash": "e2f5f43309988f5cf3404a8dabda7867aecab69a2883b33014bfa0588fba57c7",
       "components": [
         "table"
       ],
@@ -612,12 +688,328 @@
       "assetHashes": {}
     },
     {
+      "page": "merchants/blocks/commerce-confirm-account.mdx",
+      "url": "/merchants/blocks/commerce-confirm-account/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-confirm-account.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "af4e2757e473b3ced986a251f42ca244004c9c2fcab83537f774dae081f194cd",
+      "outputHash": "299cefa87b882170b72ac127929087160030999604982106281374480981f1b4",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-create-account.mdx",
+      "url": "/merchants/blocks/commerce-create-account/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-create-account.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "44671a7520d1e1680338226ac12cfe463582d5e1d9aa39cb7b72844c5a12b6e6",
+      "outputHash": "462942b4f8361a7a33f8c798d7ad4e59f775e81a1ed110c938425a8b90b4d478",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-create-password.mdx",
+      "url": "/merchants/blocks/commerce-create-password/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-create-password.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "bd66a9cc112a592cda3d22c0902c9ff4095fecb7249eaa99e17835799e68e999",
+      "outputHash": "9d99faf4816b30cd9353623468b30bcb1832483aede814629f5f5e7a15a22f52",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-create-return.mdx",
+      "url": "/merchants/blocks/commerce-create-return/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-create-return.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "529aaf935c725b25152a8b0c8d52b56e17b7c3dbc24ed4f61a4a67658af2cccd",
+      "outputHash": "5c7a5cba35e81939e93ae393f8e11d2d465c0ceaad9d0dbd0cea4cfcb1f4372b",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "merchants/blocks/commerce-customer-company.mdx",
       "url": "/merchants/blocks/commerce-customer-company/",
       "devsite": "authors/b2b-blocks/company-management/commerce-customer-company.md",
       "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
       "sourceHash": "161a2702d69401af5a3a530e6e91a7f53e13e2d410b1c9b6aa8166ca1dad3cb9",
       "outputHash": "8ae6cdaf8f0b8782101fbe3dce919840cad418e68318e5e04daf7fb46a37e231",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-customer-details.mdx",
+      "url": "/merchants/blocks/commerce-customer-details/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-customer-details.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "1a25327c9b317bd1ab7145e9decea688bf86f53160262f3e90ee2555371fd8dc",
+      "outputHash": "fea83ec7f55df684449103288211aa8b2867bc435eb7a1982630276c3b5d6b87",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-customer-information.mdx",
+      "url": "/merchants/blocks/commerce-customer-information/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-customer-information.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "e231ed6a6b7a3e40e05d1465d1563a2700d3e13bc553183ff73db64094e4405f",
+      "outputHash": "57bc7044d63fee5a77c5d39f3abeac8bf4258d65a915ab27a8f3438ce10d935d",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-forgot-password.mdx",
+      "url": "/merchants/blocks/commerce-forgot-password/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-forgot-password.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "bb4ba78d286aeea2f147e48dd531f6c32bd472ffee01aecc5f6bd984346fd1e4",
+      "outputHash": "82fa2e04c79c5bc60873cf70079e4e2881e5e6205fc4678d7f2a3c87eb168d45",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-gift-options.mdx",
+      "url": "/merchants/blocks/commerce-gift-options/",
+      "devsite": "authors/b2c-blocks/cart-and-checkout/commerce-gift-options.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "44ac31b0acee14c1332ece871ad88d8dcb3625a85bfddf58fea6104bf8d37059",
+      "outputHash": "f7880c69a7d13c1246fa7f5bc88ae135292ede9485f641685cd44b78eabeaf58",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-login.mdx",
+      "url": "/merchants/blocks/commerce-login/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-login.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "6aa8a789feb75fb6a6ce98410f68e58b17bd1c109549ddf365c8c1c81394a19f",
+      "outputHash": "e84f1a79cc7cc685764343353d3fd058dfc51053479165fe5876181e60692b29",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-mini-cart.mdx",
+      "url": "/merchants/blocks/commerce-mini-cart/",
+      "devsite": "authors/b2c-blocks/cart-and-checkout/commerce-mini-cart.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "1b0baa5ffcd04415bb7737ef7421bd7b5c68dad4c316f219419d449d8c1d0820",
+      "outputHash": "5905eccc701445ad5e3eb45ae92b46f7707110b03a45a5f0865d462b85ddb5d2",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-order-comments.mdx",
+      "url": "/merchants/blocks/commerce-order-comments/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-order-comments.md",
+      "sha": "7679ebcbc958b9014873809d84d025ee1049cc67",
+      "sourceHash": "8f5e3b22b945cc3ca46f3396772ead81a8e06252810e66a5b3e5b5680600d17b",
+      "outputHash": "25f9c2b503ff96e76161ed2a590a15048c0db60c712a4533a14dd18424534057",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-order-cost-summary.mdx",
+      "url": "/merchants/blocks/commerce-order-cost-summary/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-order-cost-summary.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "c6b3ef1dc2031bfe550d28f253736bf274c132ea00688e078af6935a7c665b0e",
+      "outputHash": "b53b15a1b755f7c52f8c0f8b9a49a016b5ddd25357d346a03cb6f08ac7f9dfd5",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-order-header.mdx",
+      "url": "/merchants/blocks/commerce-order-header/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-order-header.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "f4d98ed77f4e77615de5904c5acfde0bb4a562efbb43ade08ed5d4cbc464aa70",
+      "outputHash": "6dcdacd06379b63a928f9c2dcfb9db82aa3f00701f7205a85d6a85af08c63539",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-order-product-list.mdx",
+      "url": "/merchants/blocks/commerce-order-product-list/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-order-product-list.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "450e4f7243da7eca765a91bbd61c28c13d63adbc1f7bbb22317e502577a7a9f5",
+      "outputHash": "03f43b623e0593e002eef88ee86c1330de256b31eaf56ec4c7e311108b17ada2",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-order-returns.mdx",
+      "url": "/merchants/blocks/commerce-order-returns/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-order-returns.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "86553945f13e294daeedd4d598330e402d6e53cccde2206ed90418e3f27c6c70",
+      "outputHash": "b0534b6535cf3c0671becb49e65f46da56822116088e2b4cb6d2c5998ffab0fe",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-order-status.mdx",
+      "url": "/merchants/blocks/commerce-order-status/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-order-status.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "3c6138f797f0bf2e3e759b03eb5a2db7ca4beec00340931d21b1f4c63dce1171",
+      "outputHash": "718819016c704ca98f5e1828c2fe75fc586129b8a295723a2f2b61977fb5b333",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-orders-list.mdx",
+      "url": "/merchants/blocks/commerce-orders-list/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-orders-list.md",
+      "sha": "dd919852d24832997ddaf41de06abe3e71c9e078",
+      "sourceHash": "9d860f37d926dd7dcfc09eb9a7c22ed52684df6f24bcdceb0602be151353388a",
+      "outputHash": "335a5f9b51f2d4946534ee5505ad925d3d4fcd40ba264bd33108b87683bee72f",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-return-header.mdx",
+      "url": "/merchants/blocks/commerce-return-header/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-return-header.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "e5434bbe2a2af0d896dd9252d2a37587703fa4faac9aa42db13ed8cce1c67d54",
+      "outputHash": "dd92e0d18ecedce8ec6de11d0a2eab9196184ca56f02716b4f49e04f39ba3124",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-returns-list.mdx",
+      "url": "/merchants/blocks/commerce-returns-list/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-returns-list.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "479357faacaef2fbbe083668a2fb98111fbddde2e48fcfa8609bcdd7121e6eb5",
+      "outputHash": "d0d97ca3a40f8d3a23ee4b6df948dc15af56bd4270063b8c14a13af31b6e20f0",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-search-order.mdx",
+      "url": "/merchants/blocks/commerce-search-order/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-search-order.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "f7a4b9f5c2c4978abfd1db14f810a0f8ce96a347e20c9f8ce04787061380acab",
+      "outputHash": "1107524390e634399128806ae9320f4ebae71383aa0e8f739bb116bdea67f7c6",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-shipping-status.mdx",
+      "url": "/merchants/blocks/commerce-shipping-status/",
+      "devsite": "authors/b2c-blocks/orders-and-returns/commerce-shipping-status.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "f9e2f3b0020d9bd485bb3eb08d0f38d93437aa59fdfe8269eedc8ceb3e62c7d5",
+      "outputHash": "9e61fc70beb9a2b69619a6e247ceef4948135bdb76faa45a940d2a8a0f842a40",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/commerce-wishlist.mdx",
+      "url": "/merchants/blocks/commerce-wishlist/",
+      "devsite": "authors/b2c-blocks/accounts/commerce-wishlist.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "cd5aa134aa4a39fcdc8d0b441db63c7f0d9d8a3510705355ecc6b68268650371",
+      "outputHash": "8b569e901778276438996fc00590b1a69eb0194d764b69be06e9efeb226d3831",
+      "components": [
+        "table"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "merchants/blocks/product-details.mdx",
+      "url": "/merchants/blocks/product-details/",
+      "devsite": "authors/b2c-blocks/product-details-and-lists/product-details.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "88a8187b98c5b3870db21e5bb3b76d0cd454603cd12c8548a29c5714f748c7d0",
+      "outputHash": "29511f9a6b8cfac479cc8bbf28d5c154db23a41cca32b4f3150190849f857dfb",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "authors/images/fbc3e7e96ada-product-details-screenshot-authors.png"
+      ],
+      "assetHashes": {
+        "authors/images/fbc3e7e96ada-product-details-screenshot-authors.png": "fbc3e7e96ada8c63ca758276fab7e351df426c5e3d8e5482c4b26158ea074dde"
+      }
+    },
+    {
+      "page": "merchants/blocks/product-list-page.mdx",
+      "url": "/merchants/blocks/product-list-page/",
+      "devsite": "authors/b2c-blocks/product-details-and-lists/product-list-page.md",
+      "sha": "a36d35fa2bf7e98fff6779d5a7a8e18e16002f29",
+      "sourceHash": "74d848836f79a6880a509cda8abfec7569e43274d34389d9f69a77cc947a8187",
+      "outputHash": "e8fc66b24f693d16b4647006a878e9e73716980e9ec3f5b9976b6684d04bfbd8",
       "components": [
         "table"
       ],
