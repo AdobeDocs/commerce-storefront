@@ -93,6 +93,11 @@
       "errors": []
     },
     {
+      "page": "releases/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "sdk/components/divider.mdx",
       "pass": true,
       "errors": []
