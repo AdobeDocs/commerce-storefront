@@ -320,6 +320,29 @@
       "assetHashes": {}
     },
     {
+      "page": "merchants/quick-start/index.mdx",
+      "url": "/merchants/quick-start/",
+      "devsite": "authors/index.md",
+      "sha": "68db8472b1859eb5740885c4289f47ca76ae9532",
+      "sourceHash": "090375676b76b405568ba91d7d319b873e51dba0e2365f8f833fecd11d8e915d",
+      "outputHash": "201c88b5c04da61bc1896db3834b19ddd90d1439017810d9587fb629b76d449a",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "authors/images/3b90ef64232a-author-life.png",
+        "authors/images/f986dc0f85a9-author-who-makes-which-change.png",
+        "authors/images/78e621e3ffa2-author-page-anatomy.png",
+        "authors/images/9eab8020c1ca-author-table-to-block.png"
+      ],
+      "assetHashes": {
+        "authors/images/3b90ef64232a-author-life.png": "3b90ef64232a68e2847d5ef0e36b8ebe7a1f8aca7e7c1e0c27090b42f017f265",
+        "authors/images/f986dc0f85a9-author-who-makes-which-change.png": "f986dc0f85a943cd0122336dd0b0c23542cad04d3a3faf0fb9cf7253843cc6f1",
+        "authors/images/78e621e3ffa2-author-page-anatomy.png": "78e621e3ffa2be1d313ae21983f45df3b9a9a51a83269a55c8bc3a801af62a51",
+        "authors/images/9eab8020c1ca-author-table-to-block.png": "9eab8020c1ca701487c0350471181b887aa934d0c43b103ea11747cafcad7930"
+      }
+    },
+    {
       "page": "releases/2024-12.mdx",
       "url": "/releases/2024-12/",
       "devsite": "releases/2024-12.md",
