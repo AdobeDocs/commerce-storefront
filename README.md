@@ -22,6 +22,15 @@ contributor records have been removed. Navigation contains only the Storefront
 homepage until real pages are migrated. The local preview, Adobe deployment
 and lint workflows, license, and repository contribution policies are retained.
 
+## Authoring Workflow
+
+Follow the [contributing guide](.github/CONTRIBUTING.md#authoring-devsite-documentation)
+for writing rules, shared agent skills, story-group execution, and PR requirements.
+Release drafts use devsite Markdown and verified code evidence, not Starlight JSX.
+Run `npm run check:docs` before review; use `npm run check:authoring -- <page.md>`
+for strict checks on changed pages. Source verification and review of external-link
+warnings remain required even when automated checks pass.
+
 ## Homepage Layout
 
 The homepage uses the project-owned `StorefrontHome` component to render
