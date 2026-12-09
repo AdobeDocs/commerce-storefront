@@ -1,0 +1,30 @@
+{
+  "$comment": "Ported source catalog. Resolve stable refs and suite package pins before verification; entries without releaseNotesScan: false participate in release scans.",
+  "repos": [
+    { "type": "boilerplate", "folder": "boilerplate", "displayName": "Adobe Commerce boilerplate", "orgRepo": "hlxsites/aem-boilerplate-commerce", "branch": "main", "integrationBranch": "integration" },
+    { "type": "boilerplate", "folder": "boilerplate-b2b", "displayName": "Boilerplate B2B", "orgRepo": "hlxsites/aem-boilerplate-commerce", "branch": "b2b", "integrationBranch": "b2b-integration" },
+    { "type": "aem-tooling", "folder": "aem-commerce-prerender", "displayName": "AEM Commerce Prerender", "orgRepo": "adobe-rnd/aem-commerce-prerender", "branch": "main", "releaseNotesScan": false },
+    { "type": "sdk", "folder": "StorefrontSDK", "displayName": "Drop-in SDK", "orgRepo": "adobe-commerce/StorefrontSDK" },
+    { "type": "b2b-lib", "folder": "b2b-lib", "displayName": "B2B Library", "orgRepo": "adobe-commerce/storefront-b2b-lib" },
+    { "type": "tools", "folder": "storefront-tools", "displayName": "Storefront tools", "orgRepo": "adobe-commerce/storefront-tools", "note": "Confirm the package and branch: main may contain the Helix starter, not @dropins/tools." },
+    { "type": "template", "folder": "dropin-template", "displayName": "Drop-in template", "orgRepo": "adobe-commerce/dropin-template", "branch": "main", "releaseNotesScan": false },
+    { "type": "scp", "folder": "scp", "displayName": "Storefront Compatibility Package", "orgRepo": "magento-commerce/storefront-compatibility", "note": "Resolve version branches from the target consolidation PR's pinned version, not a hardcoded minor line." },
+    { "type": "scp-b2b", "folder": "scp-b2b", "displayName": "Storefront Compatibility B2B Package", "orgRepo": "magento-commerce/storefront-compatibility-b2b" },
+    { "type": "documentation", "folder": "commerce-extensibility", "displayName": "Commerce extensibility", "orgRepo": "AdobeDocs/commerce-extensibility", "branch": "main", "releaseNotesScan": false },
+    { "type": "dropin", "folder": "cart", "displayName": "Cart", "orgRepo": "adobe-commerce/storefront-cart" },
+    { "type": "dropin", "folder": "checkout", "displayName": "Checkout", "orgRepo": "adobe-commerce/storefront-checkout" },
+    { "type": "dropin", "folder": "order", "displayName": "Order", "orgRepo": "adobe-commerce/storefront-order" },
+    { "type": "dropin", "folder": "product-details", "displayName": "Product Details", "orgRepo": "adobe-commerce/storefront-pdp" },
+    { "type": "dropin", "folder": "product-discovery", "displayName": "Product Discovery", "orgRepo": "adobe-commerce/storefront-search-dropin" },
+    { "type": "dropin", "folder": "recommendations", "displayName": "Recommendations", "orgRepo": "adobe-commerce/storefront-recommendations" },
+    { "type": "dropin", "folder": "user-account", "displayName": "User Account", "orgRepo": "adobe-commerce/storefront-account" },
+    { "type": "dropin", "folder": "user-auth", "displayName": "User Auth", "orgRepo": "adobe-commerce/storefront-auth" },
+    { "type": "dropin", "folder": "wishlist", "displayName": "Wishlist", "orgRepo": "adobe-commerce/storefront-wishlist" },
+    { "type": "dropin", "folder": "company-management", "displayName": "Company Management", "orgRepo": "adobe-commerce/storefront-company-management" },
+    { "type": "dropin", "folder": "company-switcher", "displayName": "Company Switcher", "orgRepo": "adobe-commerce/storefront-company-switcher" },
+    { "type": "dropin", "folder": "quote-management", "displayName": "Quote Management", "orgRepo": "adobe-commerce/storefront-quote-management" },
+    { "type": "dropin", "folder": "purchase-order", "displayName": "Purchase Order", "orgRepo": "adobe-commerce/storefront-purchase-order" },
+    { "type": "dropin", "folder": "requisition-list", "displayName": "Requisition List", "orgRepo": "adobe-commerce/storefront-requisition-list" },
+    { "type": "dropin", "folder": "quick-order", "displayName": "Quick Order", "orgRepo": "adobe-commerce/storefront-quick-order" }
+  ]
+}

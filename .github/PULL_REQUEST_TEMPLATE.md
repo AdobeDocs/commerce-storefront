@@ -1,45 +1,42 @@
-<!--- Provide a general summary of your changes in the Title above -->
-
 ## Description
 
-<!--- Describe your changes in detail -->
+Describe the reader outcome, changes, and scope.
 
-## Related Issue
+## Related Story
 
-<!--- This project only accepts pull requests related to open issues -->
-<!--- If suggesting a new feature or change, please discuss it in an issue first -->
-<!--- If fixing a bug, there should be an issue describing it with steps to reproduce -->
-<!--- Please link to the issue here: -->
+Link the Jira story or GitHub issue. For selected story groups, retain the exact IDs.
 
-## Motivation and Context
+| Group ID | Acceptance criterion | Evidence and result |
+| --- | --- | --- |
+| | | |
 
-<!--- Why is this change required? What problem does it solve? -->
+List blocked and unselected groups separately. For an ungrouped story, use the
+acceptance criteria without inventing IDs.
 
-## How Has This Been Tested?
+## Affected Pages
 
-<!--- Please describe in detail how you tested your changes. -->
-<!--- Include details of your testing environment, and the tests you ran to -->
-<!--- see how your change affects other areas of the code, etc. -->
+List changed devsite Markdown pages and navigation changes. Include a preview
+URL or screenshots when the renderer or component structure changes.
 
-## Screenshots (if appropriate):
+## Source Verification
 
-## Types of changes
+List verified source refs, PRs, package versions, and product-documentation deep
+links supporting factual claims. Identify anything that could not be verified.
+Keep internal Jira and private GitHub references out of published pages.
 
-<!--- What types of changes does your code introduce? Put an `x` in all the boxes that apply: -->
+## Validation
 
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to change)
+- `npm run check:authoring -- <changed-page.md>`:
+- `npm run check:docs`:
+- Focused tests and preview, if applicable:
+- External-link warnings and remaining limitations:
 
-## Checklist:
-
-<!--- Go over all the following points, and put an `x` in all the boxes that apply. -->
-<!--- If you're unsure about any of these, don't hesitate to ask. We're here to help! -->
+## Checklist
 
 - [ ] I have signed the [Adobe Open Source CLA](https://opensource.adobe.com/cla.html).
-- [ ] My code follows the code style of this project.
-- [ ] My change requires a change to the documentation.
-- [ ] I have updated the documentation accordingly.
-- [ ] I have read the **CONTRIBUTING** document.
-- [ ] I have added tests to cover my changes.
-- [ ] All new and existing tests passed.
+- [ ] I have read [Contributing](CONTRIBUTING.md) and applied the devsite writing, markup, and Commerce rules.
+- [ ] Published output is `.md`, with no Starlight imports or JSX components.
+- [ ] Local links, anchors, assets, and applicable navigation entries are correct.
+- [ ] Factual claims and release PR references are verified; older suites are unchanged.
+- [ ] Requested group IDs and acceptance criteria have completion evidence.
+- [ ] Required authoring, lint, link, and affected tests pass; warnings are disclosed.
