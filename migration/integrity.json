@@ -158,6 +158,116 @@
       "errors": []
     },
     {
+      "page": "releases/changelog/boilerplate.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/checkout.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/company-management.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/company-switcher.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/drop-in-sdk.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/order.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/payment-services.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/personalization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/product-details-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/product-discovery.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/product-recommendations.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/purchase-order.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/quick-order.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/quote-management.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/requisition-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/storefront-compatibility-b2b-package.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/storefront-compatibility-package.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/user-account.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/user-authentication.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "releases/changelog/wishlist.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "releases/hotfixes/centralized-fetchgraphql.mdx",
       "pass": true,
       "errors": []

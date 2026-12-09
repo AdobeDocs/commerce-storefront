@@ -18,7 +18,7 @@ To receive updates, update your drop-in packages (`@dropins/*` and `@adobe/*`) s
 
 ### Looking for changes to a specific package?
 
-Use the [changelog](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/) to browse every change by drop-in or package and
+Use the [changelog](./changelog.md) to browse every change by drop-in or package and
 version.
 
 ## Documentation updates
