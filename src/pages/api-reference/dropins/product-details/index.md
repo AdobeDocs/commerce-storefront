@@ -84,7 +84,7 @@ block **Add to Cart**. File uploads are not supported, and file controls are dis
 
 ### Virtual products on the PDP
 
-Standard virtual products are supported because Catalog Service maps simple, virtual, downloadable, and gift card product types to `simpleProductViews`. If the PDP loads but add-to-cart fails, check storefront SKU and URL rules first (for example, lowercase product URLs). Read [SEO indexing](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/indexing/) and [AEM prerender](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-prerender/) before you treat the issue as an unsupported product type.
+Standard virtual products are supported because Catalog Service maps simple, virtual, downloadable, and gift card product types to `simpleProductViews`. If the PDP loads but add-to-cart fails, check storefront SKU and URL rules first (for example, lowercase product URLs). Read [SEO indexing](../../../developers/production/seo/indexing.md) and [AEM prerender](../../../developers/production/seo/aem-prerender.md) before you treat the issue as an unsupported product type.
 
 Separately, product types that need extra shopper inputs not included in the default PDP—such as virtual gift cards with recipient fields or complex custom options—remain partially supported until you add custom containers or validation.
 
@@ -105,4 +105,4 @@ The PDP component renders product types configured in your Adobe Commerce instan
 
 Generating product metadata is crucial for optimizing search engine visibility, enhancing user experience, integrating with social media, supporting ecommerce functionality, ensuring compliance, and enabling data-driven decision-making.
 
-The Commerce boilerplate provides a [metadata generation script](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/metadata/#generate-metadata) that fetches product data from the Catalog Service GraphQL API and generates meta tags and structured data in JSON-LD format. The script writes the metadata to an Excel file, which you can upload to Edge Delivery Services.
+The Commerce boilerplate provides a [metadata generation script](../../../developers/production/seo/metadata.md#generate-metadata) that fetches product data from the Catalog Service GraphQL API and generates meta tags and structured data in JSON-LD format. The script writes the metadata to an Excel file, which you can upload to Edge Delivery Services.

@@ -13,7 +13,7 @@ Edge Delivery Services automatically generates a sitemap at `/sitemap.xml` when 
 
 Every page you publish appears in the sitemap, including marketing pages, landing pages, authored category pages, and other document-based content.
 
-Product pages are excluded by default. If your developer has configured [AEM Commerce prerender](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-prerender/), it publishes each product page and updates the sitemap automatically. Otherwise, ask your developer to include them.
+Product pages are excluded by default. If your developer has configured [AEM Commerce prerender](../../developers/production/seo/aem-prerender.md), it publishes each product page and updates the sitemap automatically. Otherwise, ask your developer to include them.
 
 ## Submit your sitemap to Google Search Console
 

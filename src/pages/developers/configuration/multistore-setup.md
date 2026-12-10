@@ -166,14 +166,14 @@ The store view codes in Adobe Commerce Admin must exactly match the folder names
 
 ### Provide product pages for each store view
 
-Product detail pages (PDPs) can come from authored documents or HTML supplied through [Bring Your Own Markup (BYOM)](https://www.aem.live/developer/byom), such as [AEM Commerce Prerender](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-prerender/). Existing storefronts may use folder mapping, but it is discouraged for catalog pages and is not required for multistore. See [folder mapping guidance and alternatives](https://www.aem.live/developer/folder-mapping).
+Product detail pages (PDPs) can come from authored documents or HTML supplied through [Bring Your Own Markup (BYOM)](https://www.aem.live/developer/byom), such as [AEM Commerce Prerender](../production/seo/aem-prerender.md). Existing storefronts may use folder mapping, but it is discouraged for catalog pages and is not required for multistore. See [folder mapping guidance and alternatives](https://www.aem.live/developer/folder-mapping).
 
 #### Authored or generated pages
 
 If you do not use folder mapping, customize your authoring or generation implementation for every store view. A locale folder and Commerce configuration alone do not create product pages.
 
 1. Create a document or generate HTML for each product path under every store view, such as `/en-ca/products/widget/p12345` and `/fr-ca/products/widget/p12345`. Include a Product Details block in authored documents, or its equivalent `product-details` block markup in generated HTML.
-2. Set the `sku` page metadata to the product's catalog SKU, preserving its original case. For example, the page at `/en-ca/products/widget/p12345` can have `sku` metadata of `P12345`. For authored pages, set this in the page metadata. For BYOM HTML, include it as `<meta name="sku" content="P12345">` or in a metadata block. See [SEO metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/metadata/) for metadata guidance.
+2. Set the `sku` page metadata to the product's catalog SKU, preserving its original case. For example, the page at `/en-ca/products/widget/p12345` can have `sku` metadata of `P12345`. For authored pages, set this in the page metadata. For BYOM HTML, include it as `<meta name="sku" content="P12345">` or in a metadata block. See [SEO metadata](../production/seo/metadata.md) for metadata guidance.
 3. Preview and publish each page at its full store view path using your content workflow. For generated pages, confirm that your generation and publishing implementation handles each locale path and its intended catalog context; adapt it if needed.
 
 Open a product page in each locale and confirm that it loads the intended product, language, currency, and price. Inspect the document's `<head>` in browser developer tools to confirm the `sku` metadata.
@@ -281,7 +281,7 @@ The `key` of each overridden object must match the root folder path of the corre
 
 For a Merchandising Services setup, configure each store view with the `AC-*` values listed in [Implementation walkthrough](#implementation-walkthrough).
 
-The `analytics` section contains the Adobe Commerce environment variables for the store view. These variables are used by the Analytics API. For more details, see [Analytics](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation).
+The `analytics` section contains the Adobe Commerce environment variables for the store view. These variables are used by the Analytics API. For more details, see [Analytics](../production/instrumentation.md).
 
 <InlineAlert slots="heading, text1" variant="info" />
 
@@ -454,7 +454,7 @@ Your multistore infrastructure is now ready to support multiple locales with pro
 - [Content localization](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/) — Automated translation using da.live
 - [Storefront Configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration) — Complete config.json reference
 - [Wishlist multistore support](../../api-reference/dropins/wishlist/multistore.md) — Per-store-view wishlist data isolation
-- [Analytics](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation) — Analytics configuration for store views
+- [Analytics](../production/instrumentation.md) — Analytics configuration for store views
 - [Store view configuration](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views) - Adobe Commerce Admin guide
 - [Folder mapping guidance and alternatives](https://www.aem.live/developer/folder-mapping) — For existing folder-mapped implementations only
 - [Config Service Setup](https://www.aem.live/docs/config-service-setup) - Configuration Service documentation

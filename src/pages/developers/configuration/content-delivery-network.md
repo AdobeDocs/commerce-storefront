@@ -430,7 +430,7 @@ Both sites share the same Fastly purge API rate limit, since purge requests for 
 
 ### URL rewrites
 
-Be aware that URLs in Edge Delivery Services can only contain a-z, 0-9, and the dash (`-`) character (see [Document naming restrictions](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/platform-limits/#document-naming-and-url-format)). You might need to create a CDN rule to rewrite or remove these characters.
+Be aware that URLs in Edge Delivery Services can only contain a-z, 0-9, and the dash (`-`) character (see [Document naming restrictions](../production/seo/platform-limits.md#document-naming-and-url-format)). You might need to create a CDN rule to rewrite or remove these characters.
 
 As an example, consider one possible case where this applies with login referrer links. Luma may redirect to a page like `/login/referrer/<base64string>`. If the login page is implemented in Edge Delivery Services (with a Luma Bridge) and the base 64 string contains unsupported characters, this page will 404. Since the base64 part is only needed on the Edge Delivery Services client side to handle redirecting after a successful sign-in, this could be stripped for the request to the Edge Delivery Services backend.
 

@@ -1,0 +1,29 @@
+flowchart LR
+  A["<span style='font-size:80px'>👨‍💼</span><br/><span style='font-size:18px'>Store Admin</span>"]:::actor
+  B["Product"]:::product
+
+  subgraph subGraph0["<strong>Prerender system</strong>"]
+      direction TB
+      C["Product changed"]:::prerender
+      D["Render page"]:::prerender
+      C --> D
+  end
+
+  E["Store HTML in<br/>App Builder blob store"]:::action
+  F["AEM Admin API configures<br/>overlay & updates sitemap"]:::action
+  G["Product Details Page<br/>With embedded JSON-LD<br/>Metadata and Semantic Markup"]:::output
+  H["<span style='font-size:80px'>🛒</span><br/><span style='font-size:18px'>Store Customer</span>"]:::actor
+
+  A --> B
+  B --> subGraph0
+  subGraph0 --> E
+  E -->|AEM Admin API| F
+  F --> G
+  G --> H
+
+  classDef actor fill:none,stroke:none,color:#000000
+  classDef product fill:#e3f2fd,stroke:#1976d2,stroke-width:2px
+  classDef prerender fill:#fff3e0,stroke:#f57c00,stroke-width:2px,stroke-dasharray: 5 5
+  classDef action fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+  classDef output fill:#c8e6c9,stroke:#388e3c,stroke-width:2px
+

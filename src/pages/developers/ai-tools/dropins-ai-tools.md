@@ -13,7 +13,7 @@ The AI tools for drop-ins are distributed as the `@dropins/ai-tools` npm package
 
 ### Related topics
 
-See the [AI tools reference](../../api-reference/dropins-ai-tools.md) for each tool's parameters and usage examples. If the server doesn't connect or your editor can't find it, see the [FAQ](https://experienceleague.adobe.com/en/tools/commerce-storefront/troubleshooting/faq/#dropins-ai-tools).
+See the [AI tools reference](../../api-reference/dropins-ai-tools.md) for each tool's parameters and usage examples. If the server doesn't connect or your editor can't find it, see the [FAQ](../production/troubleshooting/faq.md#dropins-ai-tools).
 
 ## Prerequisites
 

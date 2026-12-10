@@ -1653,7 +1653,72 @@
       "errors": []
     },
     {
+      "page": "launch/adobe-experience-platform.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/aem-prerender.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/browser-compatibility.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/consent.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/indexing.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/instrumentation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "launch/launch-checklist.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/metadata.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/performance.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/platform-limits.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/seo.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/sitemaps.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "launch/ssr-and-crawlability.mdx",
       "pass": true,
       "errors": []
     },
@@ -2674,6 +2739,21 @@
     },
     {
       "page": "styling/styling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "troubleshooting/faq.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "troubleshooting/pagespeed-issues.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "troubleshooting/too-many-requests.mdx",
       "pass": true,
       "errors": []
     },

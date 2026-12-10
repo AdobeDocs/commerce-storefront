@@ -1,0 +1,144 @@
+---
+title: SEO metadata
+description: Learn how to optimize metadata for Adobe Commerce storefronts on
+  Edge Delivery Services.
+---
+
+# SEO metadata
+
+Adobe recommends uploading product metadata into Edge Delivery Services so that it can be rendered server-side on product detail pages. Server-rendered metadata lets Google Merchant Center reliably verify entries from your product sheet. Also, social media sites, which don't usually parse JavaScript, can leverage this metadata to display rich previews of your product page links.
+
+For how metadata fits with Edge Delivery Services crawling behavior and URLs, read [SEO overview](./index.md) and [SEO indexing](./indexing.md).
+
+<InlineAlert slots="heading, text1, text2" variant="warning" />
+
+### Breaking Change
+
+For consistency and canonicalization, mixed-case URLs are not supported. The boilerplate automatically lowercases SKUs in product URLs to comply with Edge Delivery Services, which requires lowercase paths.
+
+Extra attention should be given to sites that use uppercase SKUs. See below for more information.
+
+Verify that all pages, especially catalog pages (PDP and PLP), contain the following metadata:
+
+| Type                      | Properties                                                                                                                                                              |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Document title            | `title`                                                                                                                                                                 |
+| Meta tags                 | `description`, `keywords`, `og:type`, `og:title`, `og:description`, `og:url`, `og:image`, `og:image:secure_url`, `og:product:price:amount`, `og:product:price:currency` |
+| Schema.org data (JSON-LD) | `WebSite`, `Product`, `AggregateRating`, `Rating`, `BreadcrumbList`                                                                                                     |
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### SKU in metadata
+
+Metadata should contain a `SKU` field for each product.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Non-empty metadata fields
+
+When importing pages, ensure that when a metadata block is present on a page, it does not contain any empty fields. This might lead to pages with missing titles, which Google penalizes.
+
+## Schema.org data (JSON-LD)
+
+JavaScript Object Notation for Linked Data (JSON-LD) is a structured data format that helps search engines understand the content of your web pages more explicitly. It is typically added as a script tag in the `<head>` of your HTML document.
+
+Adobe Commerce storefronts on Edge Delivery Services should include [schema.org](https://schema.org/) annotations to expose product data to search engines. This data should be included on all Commerce pages, especially PDPs and PLPs.
+
+To ensure that SKUs for all product variants are included, compare the data available on the site before migrating to Edge Delivery Services. Use the [Rich Results Test](https://search.google.com/test/rich-results) to validate the schema.org annotations. The PDP drop-in component in the boilerplate contains an example for JSON-LD data.
+
+When publishing through Bring Your Own Markup (BYOM) and AEM Commerce Prerender, use plain text for JSON-LD text properties. Keep formatted content in the visible page body. For publishing behavior and security considerations, see [Keep HTML out of JSON-LD](./aem-prerender.md#keep-html-out-of-json-ld).
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Google Shopping and JSON-LD
+
+If you are using Google Shopping features (for example, products available on `shopping.google.com`), consider schema.org annotations with critical priority. If a single JSON-LD annotation on the page is invalid, Google considers all annotations invalid.
+
+## Generate metadata
+
+Use the [PDP Metadata Generator](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/tools/pdp-metadata) tool to generate recommended metadata. The tool fetches product data from the Catalog Service and creates an `.xlsx` spreadsheet for the [bulk metadata](https://www.aem.live/docs/bulk-metadata) feature in Edge Delivery Services.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Prerequisites
+
+- Node.js installed on your machine
+- Access to the Catalog Service with the necessary API keys and configuration
+- Commerce boilerplate repository cloned to your local machine
+
+To generate metadata using the PDP Metadata Generator tool:
+
+1. Navigate to the `tools/pdp-metadata/` directory in your local project.
+
+2. Install dependencies.
+
+   ```bash
+   npm install
+   ```
+
+   ### Configure Catalog Service access
+
+   Before running the tool, you must ensure that the `configFile` variable in the `pdp-metadata.js` file points to the correct configuration JSON file URL. This file contains the required parameters to access the Catalog Service API and should have been set up as part of your [project onboarding](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/).
+
+3. Run the tool and generate metadata files in the project directory.
+
+   ```bash
+   npm start
+   ```
+
+The resulting `metadata.xlsx` and `metadata.json` files contain all recommended metadata for all of your products based on your site's [commerce configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/).
+
+See the [bulk metadata](https://www.aem.live/docs/bulk-metadata) documentation for instructions on how to upload the generated metadata file to Edge Delivery Services.
+
+## SKU Casing
+
+Due to a requirement in Edge Delivery Services, all product URLs must use lowercase SKUs. The boilerplate enforces this by default.
+
+#### Product link generation
+
+A centralized `getProductLink(urlKey, sku)` function has been implemented to ensure consistent URL generation across all commerce components. This function is used to generate product page links at runtime in the correct casing.
+
+#### Metadata generation
+
+Metadata applied through [bulk metadata](https://www.aem.live/docs/bulk-metadata) only applies metadata for lowercase URLs. The PDP Metadata Generation tool has been updated to produce output in the correct format.
+
+### Implementation Requirements
+
+For sites with SKUs containing uppercase letters, you have two options:
+
+#### Option A: Publish Metadata (Recommended)
+
+Upload a `metadata.json` file to Edge Delivery Services that maps your product paths to the correct metadata. This approach ensures optimal SEO performance. See [the tool's README](https://github.com/hlxsites/aem-boilerplate-commerce/blob/main/tools/pdp-metadata/README.md) for more information.
+
+#### Option B: Remove Lowercase Enforcement
+
+To maintain uppercase SKUs in URLs, you can modify the `getProductLink` function in your boilerplate to remove the `.toLowerCase()` call, but metadata will not be applied.
+
+```javascript
+// In scripts/commerce.js
+export function getProductLink(urlKey, sku) {
+  return `/products/${urlKey}/${sku}`; // Remove .toLowerCase()
+}
+```
+
+<InlineAlert slots="heading, text1" variant="warning" />
+
+### SEO Impact
+
+Removing lowercase enforcement may impact SEO performance. Adobe recommends using Option A for optimal results.
+
+### Migration Guide
+
+If you're upgrading from a previous version of the boilerplate:
+
+1. Review your SKUs and identify any products with uppercase SKUs.
+2. Choose an implementation strategy between metadata publishing or removing lowercase enforcement.
+3. Update product links so all commerce components use the centralized `getProductLink` function.
+4. Test thoroughly: Validate metadata generation and URL consistency.
+5. Monitor performance: Track SEO metrics and page load times.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Best Practice
+
+For new implementations, always use lowercase SKUs from the start to avoid migration complexity and ensure optimal SEO performance.

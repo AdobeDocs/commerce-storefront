@@ -19,7 +19,7 @@ This release defers sign-in downloads until they are needed, adds recommendation
 
 ### Previously released update
 
-- **Analytics consent**: Analytics scripts load only after consent is granted. This change was released separately from this suite. See [analytics consent](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/consent/) for configuration details ([#1486](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1486)).
+- **Analytics consent**: Analytics scripts load only after consent is granted. This change was released separately from this suite. See [analytics consent](../../developers/production/consent.md) for configuration details ([#1486](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1486)).
 
 September 23, 2026
 
