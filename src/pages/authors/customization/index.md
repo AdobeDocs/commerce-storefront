@@ -19,15 +19,15 @@ Understand how metadata selects supporting content for products and categories.
 
 Run A/B tests to compare different content versions and optimize your storefront.
 
-[Show targeted content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/)
+[Show targeted content](../../how-tos/show-targeted-content.md)
 
 Show targeted content to customer groups, segments, or cart rules with the targeted block.
 
-[Add product recommendations](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/)
+[Add product recommendations](../../how-tos/add-product-recommendations.md)
 
 Choose a recommendation unit and place it on a storefront page.
 
-[Add terms and conditions](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-terms-and-conditions/)
+[Add terms and conditions](../../how-tos/add-terms-and-conditions.md)
 
 Require shoppers to accept terms and conditions, create agreement pages, and configure the labels they see.
 

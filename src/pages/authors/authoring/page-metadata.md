@@ -22,7 +22,7 @@ Both can be used on the same page but serve different purposes.
 
 ## How to use page metadata
 
-Follow [Add page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-page-metadata/) to create or update a metadata table and check the published result. Use the examples and property lists below to choose its values.
+Follow [Add page metadata](../../how-tos/add-page-metadata.md) to create or update a metadata table and check the published result. Use the examples and property lists below to choose its values.
 
 ## Examples
 

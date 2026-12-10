@@ -15,7 +15,7 @@ During the checkout process, users must check all required agreements before pla
 
 - The `TermsAndConditions` container requires a store configuration to be enabled; so it won't be displayed if the component is not properly configured.
 
-Visit the [Terms & Conditions setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-terms-and-conditions/) documentation for more information on how to enable the Terms and Conditions feature.
+Visit the [Terms & Conditions setup](../../../../how-tos/add-terms-and-conditions.md) documentation for more information on how to enable the Terms and Conditions feature.
 
 <InlineAlert slots="heading, text1" variant="warning" />
 

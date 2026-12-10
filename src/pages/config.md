@@ -204,26 +204,26 @@
       - Author How-tos
         - [Browse All](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/#how-tos-for-authors/)
         - Pages and blocks
-          - [Build a category page manually](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/manual-category-page/)
-          - [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/)
-          - [Add page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-page-metadata/)
-          - [Apply section styling](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/apply-section-styling/)
+          - [Build a category page manually](how-tos/manual-category-page.md)
+          - [Add a block to a page](how-tos/add-block-to-page.md)
+          - [Add page metadata](how-tos/add-page-metadata.md)
+          - [Apply section styling](how-tos/apply-section-styling.md)
         - Products and campaigns
-          - [Preview a product](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/preview-product/)
-          - [Feature a product on a campaign page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/feature-product-on-campaign-page/)
-          - [Add supporting content to product pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-supporting-content-to-product-pages/)
-          - [Show enrichment content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-enrichment-content/)
-          - [Show targeted content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/)
-          - [Add product recommendations](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/)
+          - [Preview a product](how-tos/preview-product.md)
+          - [Feature a product on a campaign page](how-tos/feature-product-on-campaign-page.md)
+          - [Add supporting content to product pages](how-tos/add-supporting-content-to-product-pages.md)
+          - [Show enrichment content](how-tos/show-enrichment-content.md)
+          - [Show targeted content](how-tos/show-targeted-content.md)
+          - [Add product recommendations](how-tos/add-product-recommendations.md)
         - Labels and experiments
-          - [Change labels and placeholders](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/change-labels-and-placeholders/)
-          - [Create a page experiment](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-page-experiment/)
-          - [Test alternate storefront labels](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/test-alternate-storefront-labels/)
+          - [Change labels and placeholders](how-tos/change-labels-and-placeholders.md)
+          - [Create a page experiment](how-tos/create-page-experiment.md)
+          - [Test alternate storefront labels](how-tos/test-alternate-storefront-labels.md)
         - Publishing and translation
-          - [Copy content between projects](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/copy-content-between-projects/)
-          - [Translate storefront content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/)
-          - [Submit a storefront sitemap](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/submit-storefront-sitemap/)
-        - [Add terms and conditions to checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-terms-and-conditions/)
+          - [Copy content between projects](how-tos/copy-content-between-projects.md)
+          - [Translate storefront content](how-tos/translate-storefront-content.md)
+          - [Submit a storefront sitemap](how-tos/submit-storefront-sitemap.md)
+        - [Add terms and conditions to checkout](how-tos/add-terms-and-conditions.md)
       - Developer How-tos
         - [Browse All](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/#how-tos-for-developers/)
         - Product and category pages

@@ -18,11 +18,11 @@ Use the [publishing and translation How-tos](../../how-tos/index.md#publishing-a
 
 Learn about the different ways to schedule content changes, page publishing, and promotions on your storefront.
 
-[Translate storefront content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/)
+[Translate storefront content](../../how-tos/translate-storefront-content.md)
 
 Translate authored content and prepare localized storefront pages.
 
-[Copy content between projects](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/copy-content-between-projects/)
+[Copy content between projects](../../how-tos/copy-content-between-projects.md)
 
 Copy content between DA.live projects, then preview and publish on your storefront.
 

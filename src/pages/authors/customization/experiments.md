@@ -21,7 +21,7 @@ For detailed development information, see [AEM Experimentation plugin documentat
 
 ## Step-by-step
 
-Follow [Create a page experiment](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-page-experiment/) to prepare a variant, add experiment metadata, and compare versions in preview. Ask your developer to confirm the plugin, measurement, consent, and preview configuration before you begin.
+Follow [Create a page experiment](../../how-tos/create-page-experiment.md) to prepare a variant, add experiment metadata, and compare versions in preview. Ask your developer to confirm the plugin, measurement, consent, and preview configuration before you begin.
 
 ***
 
@@ -33,7 +33,7 @@ You can include labels in your experiment by creating a variant update in your p
 
 ## Step-by-step
 
-Follow [Test alternate storefront labels](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/test-alternate-storefront-labels/) to add variant-specific placeholders and check that the original page's labels remain unchanged.
+Follow [Test alternate storefront labels](../../how-tos/test-alternate-storefront-labels.md) to add variant-specific placeholders and check that the original page's labels remain unchanged.
 
 ## Next steps
 

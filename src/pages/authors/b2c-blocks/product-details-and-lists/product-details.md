@@ -18,16 +18,16 @@ A typical product page on a Commerce storefront.
 
 ## Preview a product
 
-The `/products/default` document is shared by product pages. Follow [Preview a product](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/preview-product/) to choose a catalog SKU and view the template in the inline live-preview pane.
+The `/products/default` document is shared by product pages. Follow [Preview a product](../../../how-tos/preview-product.md) to choose a catalog SKU and view the template in the inline live-preview pane.
 
 ## View a real product page
 
-Real product URLs normally identify the product using `/products/<url-key>/<sku>`. Use [Check a real product page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/preview-product/#check-a-real-product-page) to verify the shopper-facing result outside the editor.
+Real product URLs normally identify the product using `/products/<url-key>/<sku>`. Use [Check a real product page](../../../how-tos/preview-product.md#check-a-real-product-page) to verify the shopper-facing result outside the editor.
 
 ## Feature a product on a marketing page
 
-Follow [Feature a product on a campaign page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/feature-product-on-campaign-page/) when you need purchasing controls directly on a campaign page. Prefer linking to the existing product page when that meets your needs.
+Follow [Feature a product on a campaign page](../../../how-tos/feature-product-on-campaign-page.md) when you need purchasing controls directly on a campaign page. Prefer linking to the existing product page when that meets your needs.
 
 ## Add companion blocks to a product page
 
-Follow [Add supporting content to product pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-supporting-content-to-product-pages/) to place headings, images, or companion blocks around the product details. This changes the shared template. For content that should appear only for selected products or categories, use [Show enrichment content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-enrichment-content/).
+Follow [Add supporting content to product pages](../../../how-tos/add-supporting-content-to-product-pages.md) to place headings, images, or companion blocks around the product details. This changes the shared template. For content that should appear only for selected products or categories, use [Show enrichment content](../../../how-tos/show-enrichment-content.md).
