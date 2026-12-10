@@ -268,7 +268,7 @@
       "devsite": "developers/blocks/customize-blocks.md",
       "sha": "85277973883e9d2b6fbe47b8cbfbfda679e4a580",
       "sourceHash": "4be618006953da96ccec9905c7ba9d7260e183a728c9ee9e529a46c61206687c",
-      "outputHash": "655e80f55e5b4ee94f2cc87b577ea2e08db6512ad51e76c91e8d1881377e9771",
+      "outputHash": "5728fb55e332e36a75541974dd059430071bb630eefb2f89dee3a67879f9915e",
       "components": [
         "Diagram",
         "Option",
