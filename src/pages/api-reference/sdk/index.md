@@ -32,7 +32,7 @@ Color, typography, spacing, shape, and grid tokens that keep components on-brand
 
 Core APIs for events, rendering, initialization, slots, GraphQL, and reCAPTCHA.
 
-[Utilities](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/utilities/)
+[Utilities](./utilities/index.md)
 
 Small helpers for forms, cookies, debouncing, and deep merges.
 

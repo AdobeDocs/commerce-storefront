@@ -1,0 +1,41 @@
+---
+title: getFormErrors
+description: Scan an HTMLFormElement for validation errors after browser
+  constraint checks so you can mirror each invalid field with inline messaging
+  in checkout, account, and B2B forms.
+---
+
+# getFormErrors
+
+Returns every form error in an HTML form element.
+
+## Params
+
+`form`
+: An HTMLFormElement
+
+## Returns
+
+A JavaScript object containing the form errors
+
+## Examples
+
+```html
+<form>
+  <input name="foo" required value="Foo" />
+  <input name="bar" required />
+  <input name="age" type="number" value="uno" />
+  <input name="website" type="url" value="url" />
+  <input name="e-mail" type="email" value="email@" />
+</form>
+```
+
+```ts
+import { getFormErrors } from '@adobe-commerce/elsie/lib';
+
+const formElement = container.querySelector('form') as HTMLFormElement;
+
+const errors = getFormErrors(formElement);
+
+console.log(errors); // { bar: 'Constraints not satisfied', website: 'Constraints not satisfied', 'e-mail': 'Constraints not satisfied', }
+```

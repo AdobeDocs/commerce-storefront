@@ -1,0 +1,36 @@
+---
+title: getFormValues
+description: Transforms the data in an HTML form element into a JavaScript object.
+---
+
+# getFormValues
+
+Transforms the data in an HTML form element into a JavaScript object.
+
+## Params
+
+`form`
+: An HTMLFormElement
+
+## Returns
+
+A JavaScript object containing the form data
+
+## Examples
+
+```html
+<form>
+  <input name="foo" required value="Foo" />
+  <input name="bar" required value="Bar" />
+</form>
+```
+
+```ts
+import { getFormValues } from '@adobe-commerce/elsie/lib';
+
+const formElement = container.querySelector('form') as HTMLFormElement;
+
+const values = getFormValues(formElement);
+
+console.log(values); // { bar: 'Bar', foo: 'Foo' }
+```

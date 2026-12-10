@@ -1,0 +1,49 @@
+---
+title: debounce
+description: Wrap a callback so it fires only after input stops for a chosen
+  delay, ideal for Adobe Commerce search boxes, filters, and quantity edits that
+  would otherwise thrash the network or UI thread.
+---
+
+# debounce
+
+This function provides a way to delay callback execution or prevent overcalling a function until certain conditions are met.
+
+## Params
+
+`fn`
+: The callback function to be executed
+
+`ms`
+: Time(in milliseconds) to delay callback execution
+
+## Returns
+
+A debounce version of the original callback function.
+This function can be treated like the original callback, except when called, the delay timer resets.
+
+## Examples
+
+```ts
+import { debounce } from '@adobe-commerce/elsie/lib';
+
+const debouncedLog = debounce(console.log, 500);
+
+debouncedLog('Do not log this string');
+
+// Wait 250ms
+
+debouncedLog('Do not log this string'); // Resets delay timer
+
+// Wait 250ms
+
+debouncedLog('Do not log this string'); // Resets delay timer
+
+// Wait 250ms
+
+debouncedLog('Log this string'); // Resets delay timer
+
+// Wait 500ms
+
+// 'Log this string' is logged to the console and no other messages have been logged
+```
