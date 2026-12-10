@@ -88,6 +88,243 @@
       "assetHashes": {}
     },
     {
+      "page": "dropins-b2b/company-management/company-address-book.mdx",
+      "url": "/dropins-b2b/company-management/company-address-book/",
+      "devsite": "api-reference/dropins-b2b/company-management/company-address-book.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "147b113528015f71fbdf084bc16b6e2df9b58b8d7051d9740d3fd3c1d07b3174",
+      "outputHash": "08ffbcf7ee054737b2dff3702a8abd64be30594c142a120eca33a3429eefc014",
+      "components": [
+        "figure"
+      ],
+      "assets": [
+        "api-reference/images/7cbf2702ce91-account-company-addresses.png",
+        "api-reference/images/940ea1ea6eda-company-address-permission-tree.png",
+        "api-reference/images/9ce071c721bb-company-addresses-list.png",
+        "api-reference/images/a48124293f3d-address-form-type-checkboxes.png",
+        "api-reference/images/b7f491923c98-checkout-company-shipping-selection.png",
+        "api-reference/images/7bd14a784150-admin-enable-company-address-book.png",
+        "api-reference/images/7c1972a1070c-company-profile-address-book-edit.png",
+        "api-reference/images/56c1af74dbbf-company-profile-address-book-card.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/7cbf2702ce91-account-company-addresses.png": "7cbf2702ce91f054e004c8053960406666f38c8749b5dd67a3fbf50a0f22d0a0",
+        "api-reference/images/940ea1ea6eda-company-address-permission-tree.png": "940ea1ea6eda9d6cc18336bfe87dae536b1223be4d34897c822f4eb954bea132",
+        "api-reference/images/9ce071c721bb-company-addresses-list.png": "9ce071c721bbc7c1525a51731e6b5ee7c6b719f9731f789f059f3c7db75f760f",
+        "api-reference/images/a48124293f3d-address-form-type-checkboxes.png": "a48124293f3d01b43156e62228a5ba87ba77d52a17986d3334696a16acaf6cd1",
+        "api-reference/images/b7f491923c98-checkout-company-shipping-selection.png": "b7f491923c9882904f1cc588e3a82624d6717e7922d0dbbab19e9ca6be84276f",
+        "api-reference/images/7bd14a784150-admin-enable-company-address-book.png": "7bd14a7841505ac43cd6d2620382dcda83b9758ab67eb4d47e4480876cb38d1c",
+        "api-reference/images/7c1972a1070c-company-profile-address-book-edit.png": "7c1972a1070c2ab238c290574d10fce4ee90ff4a996cc16c91be4b98bc65f70a",
+        "api-reference/images/56c1af74dbbf-company-profile-address-book-card.png": "56c1af74dbbfd783da2a3f094994bf6e9a3f597b430173652e0564d6343271f1"
+      }
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/accept-invitation.mdx",
+      "url": "/dropins-b2b/company-management/containers/accept-invitation/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/accept-invitation.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "c037063cb6a241967ce0b4e50182c2b6b62f8c56c13b37a649bbe34dc3763f1f",
+      "outputHash": "6684bbac043272ebfff31aedc6c9bec9ecd85637c4488d483874a4259d51258e",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-credit.mdx",
+      "url": "/dropins-b2b/company-management/containers/company-credit/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/company-credit.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "316553c2902ab4ffba9e68aede991f90f50736da40b7593a9f6baaaf36195a9e",
+      "outputHash": "8d7a72acf585db9edc874a992a81842bc0c068bda600e63d64bc68819a0f8480",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-hierarchy.mdx",
+      "url": "/dropins-b2b/company-management/containers/company-hierarchy/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/company-hierarchy.md",
+      "sha": "f3bba5f6fa4fd84d76c6c79026b670013d69b549",
+      "sourceHash": "0a744cf0eb3e08f0ccdd85b976d0ba3e95f251a962052b7f3bc20914381c7eb0",
+      "outputHash": "2edb5b31120fc8cfcc9e94fad12f74350aa0a62f80c46e16676a43777fe92071",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/16f7884454b7-CH.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/16f7884454b7-CH.png": "16f7884454b75775b12169128136d1c4c99baf569cddb7a3eb6fa36dff67f5c6"
+      }
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-profile.mdx",
+      "url": "/dropins-b2b/company-management/containers/company-profile/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/company-profile.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "d7f79413e75b21046c0916497708d86b52e3a6ed1dbbf39e7db765882a848bd2",
+      "outputHash": "53c246e4f6b4782a9f5632312c881120a20ed873d0ca5548a9f89dca49d8f24f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-registration.mdx",
+      "url": "/dropins-b2b/company-management/containers/company-registration/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/company-registration.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "c46d86aec20d36bb1bcc2327ce1deabc47151a7ca7a69a8bff3dfee4b05b6d2c",
+      "outputHash": "42d6776d7569a7db2d0c9dc2e4418dcd8b0ae8ba3907fc75731ec9b9a457ee04",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-structure.mdx",
+      "url": "/dropins-b2b/company-management/containers/company-structure/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/company-structure.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "62b8564c2d7ba767ebe201bed1232756babf107ff29abf6ead78fde47c3c5ffe",
+      "outputHash": "0cb4eacc178f984cde04c309c08540f26eebe7d693bd080287b28ed53c38d70a",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-users.mdx",
+      "url": "/dropins-b2b/company-management/containers/company-users/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/company-users.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "a462185b4b5dce90d8b5fd1fc8ba0cd92636183fdb51edb45e2f7adf991067a9",
+      "outputHash": "067695aa25989f38caedd1ce2265b9f22d51f0a41617e61838d96e0b940397ae",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/customer-company-info.mdx",
+      "url": "/dropins-b2b/company-management/containers/customer-company-info/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/customer-company-info.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "dc5f83559ce817714f95692f66bfdaff77fd8dd99635457860043c36c9609df2",
+      "outputHash": "debc118b086b16a62c107556fa551546b731ef7f6065a56674d203eb229d09a7",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/index.mdx",
+      "url": "/dropins-b2b/company-management/containers/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/index.md",
+      "sha": "eae30e7f09230b843e3f6246f7ebb8c93aa49503",
+      "sourceHash": "265bb27c029b18d38ed6037094f048b9e683ca0ccb0b11b17a5d0c0b058c5b0a",
+      "outputHash": "be7edacbe2e1c91b47946c203c2df93d8280a6da1079fa9bca0c9a91bc9b43c4",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/roles-and-permissions.mdx",
+      "url": "/dropins-b2b/company-management/containers/roles-and-permissions/",
+      "devsite": "api-reference/dropins-b2b/company-management/containers/roles-and-permissions.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "e08d481fdfecd75ea255d377b13531a72fa8edd2d2b2d638c1a2c77c2c4b58cf",
+      "outputHash": "4254272f6fccab0881c0332cc68b5dc1b8ec36e9d90179d223543158d092418b",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/dictionary.mdx",
+      "url": "/dropins-b2b/company-management/dictionary/",
+      "devsite": "api-reference/dropins-b2b/company-management/dictionary.md",
+      "sha": "e09eae5ae9013297eb9f053431dcfd0d63a7509d",
+      "sourceHash": "d43414259131b3ab111760a35966f9fd50f3f005ae5c874538cef9faaf70223a",
+      "outputHash": "2c634d3c34070cb8eae7f2759810688e89440e9dc1dc855343e331af45f8ee7c",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/events.mdx",
+      "url": "/dropins-b2b/company-management/events/",
+      "devsite": "api-reference/dropins-b2b/company-management/events.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "2500dbeb2d1a5edac178a471466bfc2e4ea37fd86194fb4df36004c8dec4be9b",
+      "outputHash": "e313a1fff764e70e46f598054bcf52ea483ae01a56125d02ae41d65477411d4e",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/functions.mdx",
+      "url": "/dropins-b2b/company-management/functions/",
+      "devsite": "api-reference/dropins-b2b/company-management/functions.md",
+      "sha": "139aa28c8fae67be325059498160d311885ac963",
+      "sourceHash": "f8de89acc13c2419000d4985538e531bd1194f977aa7c7981f9af391b4d61c5b",
+      "outputHash": "5ddd6d636afcac434a9990aa6cbe4847e64286bc90c2d42be4c5593bddc8e609",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/index.mdx",
+      "url": "/dropins-b2b/company-management/",
+      "devsite": "api-reference/dropins-b2b/company-management/index.md",
+      "sha": "95b6a1c327ae0926216a37b51796693ba5366aa6",
+      "sourceHash": "125f3cd631773f75c4fcac536bc90d158955f653022d994f997967606584e972",
+      "outputHash": "41d8c0709c6056e3f0e7dd256e37bd6c5755b2f07b65226fed4d21df097bea6b",
+      "components": [
+        "Badge"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/initialization.mdx",
+      "url": "/dropins-b2b/company-management/initialization/",
+      "devsite": "api-reference/dropins-b2b/company-management/initialization.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "1393767a5c367fcc86fb2e23fd8da354f8014278a6ef2cf188859d2c2ce03ad6",
+      "outputHash": "b56319f6b7daa8d1fcf825b6ec32eda2beb812331e36f0342c0414648ab68ce0",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/quick-start.mdx",
+      "url": "/dropins-b2b/company-management/quick-start/",
+      "devsite": "api-reference/dropins-b2b/company-management/quick-start.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "99055c8cc31dde0c7695cbebf27c518a388ed23744e2b20806eaff48e5a3af27",
+      "outputHash": "378a64710ab25d6bc1ba73297d477ff1a012ec59d12ebafde2780c081b0608c0",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/slots.mdx",
+      "url": "/dropins-b2b/company-management/slots/",
+      "devsite": "api-reference/dropins-b2b/company-management/slots.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "79b33ac383758537dff0474ebae4cf44295b52ef1ac9c16a46ec7b09a65681d4",
+      "outputHash": "15e36f9e89182efa9e33815480e211c9f9e498673805997a702d26a9f921a5b3",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-management/styles.mdx",
+      "url": "/dropins-b2b/company-management/styles/",
+      "devsite": "api-reference/dropins-b2b/company-management/styles.md",
+      "sha": "f3bba5f6fa4fd84d76c6c79026b670013d69b549",
+      "sourceHash": "d1fdc3126b6f6114b3dbabe5702100413f6ecdcc46f808c45f62f6b9a43f29f9",
+      "outputHash": "62dfa523cb6c3cc9b8997488bbc854a07e2ddc1cb8b5fde1c622936053651819",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "dropins-b2b/company-switcher/containers/company-switcher.mdx",
       "url": "/dropins-b2b/company-switcher/containers/company-switcher/",
       "devsite": "api-reference/dropins-b2b/company-switcher/containers/company-switcher.md",
@@ -205,7 +442,7 @@
       "devsite": "api-reference/dropins-b2b/index.md",
       "sha": "95b6a1c327ae0926216a37b51796693ba5366aa6",
       "sourceHash": "2ae7834082691a136bf7519eefa989ab3a0b3a694880d5adc044e54eec36b91d",
-      "outputHash": "6e170e6bd05d9d75a00d3d5e0ebda23155df5c407d9f8ba851a9adbcb5f7c1d0",
+      "outputHash": "5d0aee923f8541ca8cd0ffeaafe95b2330b488b6bb1428131fad7f9a37023767",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2082,7 +2319,7 @@
       "devsite": "releases/2026-02.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "c041d376759fb28b9d85f18e6e2e3a1714b39dca6be83438c4d58ea5d0d443d8",
-      "outputHash": "df5c5ece7bb9a833f936c95d0a3c450c31900640bd53186788d0a8259e2fbf23",
+      "outputHash": "dfe6c1507ed8bcb0c36e95833d1eb0d8b970fb6196cd0fb1b12d57708f0f109d",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2093,7 +2330,7 @@
       "devsite": "releases/2026-03.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "2584a319da579ae2b90728d2697ba98d5a49006fc08ab2dabfb774472f7860f1",
-      "outputHash": "d8b01f190fd093395d219762cf169a65de61a5759d47528b7395660c6be6cee4",
+      "outputHash": "b4ccb96bdcbc9a86ec022847bf090d661ae7a7584e6da1fdd40b5a83a3decca6",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2104,7 +2341,7 @@
       "devsite": "releases/2026-04.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "3dd869aad24d47bf09131396eb017e9ab6590c46c23c64042bcc575d7116bd04",
-      "outputHash": "bd356f25385b53eff3384e34f2593133c1035f027872e5c691fa59fd6af8002b",
+      "outputHash": "9b33baadbf5711d582e394e2df037cafcd91ad66d30c083409fdb8aeab497136",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2115,7 +2352,7 @@
       "devsite": "releases/2026-06.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
-      "outputHash": "26fe4237d20a7d81dcf7d006719b34210db8039e8bdae8d2db08c047a7beff5c",
+      "outputHash": "2deb80f9a6d44eea05608e62f5a854668f2acc667a70aac2484df34a1a4fc2e5",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2126,7 +2363,7 @@
       "devsite": "releases/2026-07.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
-      "outputHash": "5cd5d8d9e9dbb004cd95c390b08595492673da32ec69ca761908cbdd3ecc7515",
+      "outputHash": "58110ceeb5759b7167dc82faf1d74d113c8116d4cee1f6006cc495c18722138a",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2137,7 +2374,7 @@
       "devsite": "releases/2026-09.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
-      "outputHash": "2482f93d5321736a8284f1df1c5f0947074c30f358333b51441dee5907c90120",
+      "outputHash": "c1c59e9798e605b090fed2110b34c0cdb4c4b2bc9fb48d0d62d2288f0e92ba91",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2148,7 +2385,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "55a52bc78022a632e08dbd96d90a3e91191958284cc858b58fe1051b54dcddb8",
+      "outputHash": "d01136d7e2c4b3683a84bec4b67e08bd415d29a8e28b00380c7197b5928a8cb5",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2159,7 +2396,7 @@
       "devsite": "releases/changelog/boilerplate.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "e1229153a322e2bc9f9b39563c57bcebbc48a4d74f4afb065e4b96318ef6dd93",
-      "outputHash": "f0fe3090350774999b2a4fd0b6b844b0a776ba13990c162903043f147d7df702",
+      "outputHash": "2c865e1df392455d8db39f87d5599c0837877bd7d0238df1450b4a32c2f56473",
       "components": [],
       "assets": [],
       "assetHashes": {}

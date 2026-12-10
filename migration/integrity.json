@@ -28,6 +28,101 @@
       "errors": []
     },
     {
+      "page": "dropins-b2b/company-management/company-address-book.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/accept-invitation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-credit.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-hierarchy.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-profile.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-registration.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-structure.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/company-users.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/customer-company-info.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/containers/roles-and-permissions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-management/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins-b2b/company-switcher/containers/company-switcher.mdx",
       "pass": true,
       "errors": []

@@ -1,0 +1,36 @@
+---
+title: CustomerCompanyInfo Container
+description: Learn about the CustomerCompanyInfo container in the Company
+  Management drop-in.
+---
+
+# CustomerCompanyInfo Container
+
+Displays basic company information for the currently authenticated customer.
+
+## Configuration
+
+The `CustomerCompanyInfo` container provides the following configuration options:
+
+| Parameter     | Type     | Req? | Description                                                                                                                                                                        |
+| ------------- | -------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `className`   | `string` | No   | Adds custom CSS classes to the container element. Use to override default styles, integrate with existing design systems, or apply conditional styling based on application state. |
+| `initialData` | `object` | No   | Preloaded data for the model before backend data is fetched. Use for testing, SSR, or improving initial load.                                                                      |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `CustomerCompanyInfo` container:
+
+```js
+import { render as provider } from '@dropins/storefront-company-management/render.js';
+import { CustomerCompanyInfo } from '@dropins/storefront-company-management/containers/CustomerCompanyInfo.js';
+
+await provider.render(CustomerCompanyInfo, {
+  className: "Example Name",
+  initialData: {},
+})(block);
+```

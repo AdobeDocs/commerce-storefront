@@ -1,0 +1,1206 @@
+---
+title: Company Management Functions
+description: API functions provided by the Company Management drop-in for
+  programmatic control and customization.
+---
+
+# Company Management Functions
+
+The Company Management drop-in provides **29 API functions** for managing company structures, users, roles, permissions, and credit, enabling complete B2B company administration workflows.
+
+| Function                                                      | Description                                                                                                                         |
+| ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [`acceptCompanyInvitation`](#acceptcompanyinvitation)         | Accepts a company invitation using the invitation code and user details from an email link.                                         |
+| [`allowCompanyRegistration`](#allowcompanyregistration)       | Returns whether the backend allows company self-registration per store configuration.                                               |
+| [`assignChildCompany`](#assignchildcompany)                   | Assigns a child company to a parent company in the company hierarchy.                                                               |
+| [`buildPermissionTree`](#buildpermissiontree)                 | Filters a complete ACL resource tree down to only the resources matching the provided permission IDs.                               |
+| [`checkCompanyCreditEnabled`](#checkcompanycreditenabled)     | Checks whether the Company Credit functionality ("Payment on Account") is enabled for the logged-in customer's company.             |
+| [`companyEnabled`](#companyenabled)                           | Returns whether the Company feature is enabled in store configuration.                                                              |
+| [`createCompany`](#createcompany)                             | Registers a new B2B company with complete business information including company details, legal address, and administrator account. |
+| [`createCompanyRole`](#createcompanyrole)                     | Creates a new company role with specified permissions and assigns it to users.                                                      |
+| [`createCompanyTeam`](#createcompanyteam)                     | Creates a new company team under an optional target structure node.                                                                 |
+| [`createCompanyUser`](#createcompanyuser)                     | Creates a new company user and optionally places them under a target structure node.                                                |
+| [`deleteCompanyRole`](#deletecompanyrole)                     | Deletes a company role by ID and unassigns users from the deleted role.                                                             |
+| [`deleteCompanyTeam`](#deletecompanyteam)                     | Deletes a company team by entity ID.                                                                                                |
+| [`deleteCompanyUser`](#deletecompanyuser)                     | Unassigns the user from the company (the user is not removed from the Company Structure tree).                                      |
+| [`fetchUserPermissions`](#fetchuserpermissions)               | Retrieves the current user's role permissions and returns both the flattened permission IDs and the raw role response.              |
+| [`flattenPermissionIds`](#flattenpermissionids)               | Flattens a nested ACL resource tree into a flat array of permission ID strings.                                                     |
+| [`getCompany`](#getcompany)                                   | Retrieves complete information about the current company including name, structure, settings, and metadata.                         |
+| [`getCompanyAclResources`](#getcompanyaclresources)           | Retrieves the available ACL (Access Control List) resources for company role permissions.                                           |
+| [`getCompanyHierarchy`](#getcompanyhierarchy)                 | Retrieves the hierarchy of companies related to the current company.                                                                |
+| [`getCompanyCredit`](#getcompanycredit)                       | Retrieves the company's credit information including available credit, credit limit, outstanding balance, and currency.             |
+| [`getCompanyCreditHistory`](#getcompanycredithistory)         | Retrieves the company's credit transaction history with pagination support.                                                         |
+| [`getCompanyRole`](#getcompanyrole)                           | Retrieves details for a single company role including permissions and assigned users.                                               |
+| [`getCompanyRoles`](#getcompanyroles)                         | Retrieves all company roles with their permissions and user assignments.                                                            |
+| [`getCompanyStructure`](#getcompanystructure)                 | Retrieves the hierarchical organization structure of the company including all teams, divisions, and reporting relationships.       |
+| [`getCompanyTeam`](#getcompanyteam)                           | Fetches details for a single company team by entity ID.                                                                             |
+| [`getCompanyUser`](#getcompanyuser)                           | Fetches details for a single company user by entity ID.                                                                             |
+| [`getCompanyUsers`](#getcompanyusers)                         | Fetches the list of company users with their roles and team information, supporting pagination and status filtering.                |
+| [`getCountries`](#getcountries)                               | Retrieves available countries and regions for address forms.                                                                        |
+| [`getCustomerCompany`](#getcustomercompany)                   | Fetches simplified customer company information for display on the customer account information page.                               |
+| [`getStoreConfig`](#getstoreconfig)                           | Retrieves store configuration settings relevant to company management.                                                              |
+| `initialize`                                                  | Initializes the Company drop-in with optional language definitions and data model metadata.                                         |
+| [`isCompanyAdmin`](#iscompanyadmin)                           | Checks if the current authenticated customer is a company administrator in any company.                                             |
+| [`isCompanyRoleNameAvailable`](#iscompanyrolenameavailable)   | Checks if a role name is available for use in the company.                                                                          |
+| [`isCompanyUser`](#iscompanyuser)                             | Checks if the current authenticated customer belongs to any company.                                                                |
+| [`isCompanyUserEmailAvailable`](#iscompanyuseremailavailable) | Checks if an email address is available for a new company user.                                                                     |
+| [`unassignChildCompany`](#unassignchildcompany)               | Removes a child company from its parent in the company hierarchy.                                                                   |
+| [`updateCompany`](#updatecompany)                             | Updates company profile information with permission-aware field filtering based on user's edit permissions.                         |
+| [`updateCompanyConfig`](#updatecompanyconfig)                 | Updates the company address book configuration. Available only to Company Administrators.                                           |
+| [`updateCompanyRole`](#updatecompanyrole)                     | Updates an existing company role's name, permissions, or assigned users.                                                            |
+| [`updateCompanyStructure`](#updatecompanystructure)           | Moves a structure node under a new parent in the company structure tree.                                                            |
+| [`updateCompanyTeam`](#updatecompanyteam)                     | Updates a company team's name and/or description.                                                                                   |
+| [`updateCompanyUser`](#updatecompanyuser)                     | Updates company user fields such as name, email, telephone, role, and status.                                                       |
+| [`updateCompanyUserStatus`](#updatecompanyuserstatus)         | Updates a company user's status between Active and Inactive with automatic base64 encoding.                                         |
+| [`validateCompanyEmail`](#validatecompanyemail)               | Validates if a company email is available.                                                                                          |
+
+## acceptCompanyInvitation
+
+Accepts a company invitation using the invitation code and user details from an email link.
+
+```ts
+const acceptCompanyInvitation = async (
+  input: AcceptCompanyInvitationInput
+): Promise<any>
+```
+
+| Parameter | Type                           | Req? | Description                         |
+| --------- | ------------------------------ | ---- | ----------------------------------- |
+| `input`   | `AcceptCompanyInvitationInput` | Yes  | Input parameters for the operation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## allowCompanyRegistration
+
+Returns whether the backend allows company self-registration per store configuration.
+
+```ts
+const allowCompanyRegistration = async (): Promise<boolean>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean`.
+
+## assignChildCompany
+
+Assigns a child company to a parent company in the company hierarchy. Returns the updated hierarchy as a flat array of `Company` objects.
+
+```ts
+const assignChildCompany = async (
+  parentCompanyId: string,
+  childCompanyId: string
+): Promise<Company[]>
+```
+
+| Parameter         | Type     | Req? | Description                                   |
+| ----------------- | -------- | ---- | --------------------------------------------- |
+| `parentCompanyId` | `string` | Yes  | The unique ID of the parent company.          |
+| `childCompanyId`  | `string` | Yes  | The unique ID of the child company to assign. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `Company[]` — the updated company hierarchy after the assignment.
+
+## checkCompanyCreditEnabled
+
+Checks whether the Company Credit functionality ("Payment on Account") is enabled for the logged-in customer's company.
+
+```ts
+const checkCompanyCreditEnabled = async (): Promise<CheckCompanyCreditEnabledResponse>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CheckCompanyCreditEnabledResponse`](#checkcompanycreditenabledresponse).
+
+## companyEnabled
+
+Returns whether the Company feature is enabled in store configuration.
+
+```ts
+const companyEnabled = async (): Promise<boolean>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean`.
+
+## createCompany
+
+Registers a new B2B company with complete business information.
+
+This function handles the entire company registration workflow including:
+
+- Company details validation (name, email, legal name, tax IDs)
+- Legal address validation with `country/region` support
+- Company administrator account creation
+- Email uniqueness validation
+
+```ts
+const createCompany = async (
+  formData: any
+): Promise<{ success: boolean; company?: CompanyRegistrationModel; errors?: string[] }>
+```
+
+| Parameter  | Type  | Req? | Description                                                                                                                                                                                                                                                                                                                                                           |
+| ---------- | ----- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `formData` | `any` | Yes  | Company registration form data containing company info, legal address, and admin details. Includes: `company_name`, `company_email`, `legal_name`, `vat_tax_id`, `reseller_id`, `legal_address` (with street, city, region, postcode, country_id, telephone), and `company_admin` (with email, firstname, lastname, job_title, telephone, gender, custom_attributes). |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+```ts
+{ success: boolean; company?: CompanyRegistrationModel; errors?: string[] }
+```
+
+See [`CompanyRegistrationModel`](#companyregistrationmodel).
+
+## createCompanyRole
+
+Creates a new company role with specified name and permissions.
+
+The role name must be unique within the company. Use `isCompanyRoleNameAvailable` to validate name uniqueness before calling this function.
+
+**Permissions Required:**
+
+- `Magento_Company::roles_edit` - User must have role management permission
+
+```ts
+const createCompanyRole = async (
+  input: CompanyRoleCreateInputModel
+): Promise<CompanyRoleModel>
+```
+
+| Parameter | Type                          | Req? | Description                                           |
+| --------- | ----------------------------- | ---- | ----------------------------------------------------- |
+| `input`   | `CompanyRoleCreateInputModel` | Yes  | Role creation data including name and permission IDs. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyRoleModel`](#companyrolemodel).
+
+## createCompanyTeam
+
+Creates a new company team under an optional target structure node.
+
+```ts
+const createCompanyTeam = async (
+  input: CreateCompanyTeamInput
+): Promise<any>
+```
+
+| Parameter | Type                     | Req? | Description                         |
+| --------- | ------------------------ | ---- | ----------------------------------- |
+| `input`   | `CreateCompanyTeamInput` | Yes  | Input parameters for the operation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## createCompanyUser
+
+Creates a new company user and optionally places them under a target structure node.
+
+```ts
+const createCompanyUser = async (
+  input: CreateCompanyUserInput
+): Promise<any>
+```
+
+| Parameter | Type                     | Req? | Description                         |
+| --------- | ------------------------ | ---- | ----------------------------------- |
+| `input`   | `CreateCompanyUserInput` | Yes  | Input parameters for the operation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## deleteCompanyRole
+
+Permanently deletes a company role.
+
+<InlineAlert slots="heading, text1, text2" variant="warning" />
+
+### Caution
+
+Restrictions:
+
+- Cannot delete roles with assigned users. You must reassign users first
+- Cannot delete default system roles, such as "Default User"
+- This operation cannot be undone
+- Role configuration and permission settings are permanently lost
+
+**Permissions Required:**
+
+- `Magento_Company::roles_edit` - User must have role management permission
+
+```ts
+const deleteCompanyRole = async (
+  variables: DeleteCompanyRoleVariables
+): Promise<boolean>
+```
+
+| Parameter   | Type                         | Req? | Description                                         |
+| ----------- | ---------------------------- | ---- | --------------------------------------------------- |
+| `variables` | `DeleteCompanyRoleVariables` | Yes  | Delete operation parameters containing the role ID. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean`.
+
+## deleteCompanyTeam
+
+Deletes a company team by entity ID.
+
+```ts
+const deleteCompanyTeam = async (
+  id: string
+): Promise<any>
+```
+
+| Parameter | Type     | Req? | Description                                                                                                                                                           |
+| --------- | -------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`      | `string` | Yes  | The unique identifier for the company team (structure node) to delete. This removes the team and may reassign team members depending on your company's configuration. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## deleteCompanyUser
+
+<InlineAlert slots="heading, text1" variant="warning" />
+
+### Caution
+
+This function **unassigns the user from the company** and should **NOT** be used for removing users from the Company Structure tree.
+
+```ts
+const deleteCompanyUser = async (
+  params: DeleteCompanyUserParams
+): Promise<DeleteCompanyUserResponse>
+```
+
+| Parameter | Type                      | Req? | Description                                                                                                                            |
+| --------- | ------------------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `DeleteCompanyUserParams` | Yes  | An object of type `DeleteCompanyUserParams` containing the user ID to delete and any additional parameters required for user deletion. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`DeleteCompanyUserResponse`](#deletecompanyuserresponse).
+
+## fetchUserPermissions
+
+Retrieves the current user's role permissions and returns both the flattened permission IDs and the raw role response. This function is used internally by other API functions to determine what data the user can access.
+
+```ts
+const fetchUserPermissions = async (): Promise<any>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getCompany
+
+Retrieves complete information about the current company including name, structure, settings, and metadata. Returns the full company profile for the authenticated user's company context.
+
+```ts
+const getCompany = async (): Promise<any>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getCompanyAclResources
+
+Retrieves the available ACL (Access Control List) resources for company role permissions.
+
+```ts
+const getCompanyAclResources = async (): Promise<CompanyAclResourceModel[]>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns an array of [`CompanyAclResourceModel`](#companyaclresourcemodel) objects.
+
+## getCompanyHierarchy
+
+Retrieves the hierarchy of companies related to the current company, including parent and child company relationships. Returns the full hierarchy as a flat array of `Company` objects.
+
+```ts
+const getCompanyHierarchy = async (): Promise<Company[]>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `Company[]` — the full company hierarchy for the authenticated user's company context.
+
+## getCompanyCredit
+
+Retrieves the company's credit information including available credit, credit limit, outstanding balance, and currency. This is used to display company credit status and validate purchase limits.
+
+```ts
+const getCompanyCredit = async (): Promise<CompanyCreditInfo | null>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyCreditInfo`](#companycreditinfo) or `null`.
+
+## getCompanyCreditHistory
+
+Retrieves the company's credit transaction history with pagination support.
+
+```ts
+const getCompanyCreditHistory = async (
+  params: GetCompanyCreditHistoryParams = {}
+): Promise<CompanyCreditHistory | null>
+```
+
+| Parameter | Type                            | Req? | Description                                                                                                                                                                                 |
+| --------- | ------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `GetCompanyCreditHistoryParams` | No   | An optional object of type `GetCompanyCreditHistoryParams` containing pagination parameters (currentPage, pageSize) and optional filters. Omit to retrieve history with default pagination. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyCreditHistory`](#companycredithistory) or `null`.
+
+## getCompanyRole
+
+Retrieves complete details for a specific company role by ID.
+
+Returns role name, assigned user count, and the complete permission tree structure with this role's granted permissions. Used when editing an existing role or viewing role details.
+
+**Permissions Required:**
+
+- `Magento_Company::roles_view` (minimum) - To view role details
+- `Magento_Company::roles_edit` - To modify the role (additional permission)
+
+```ts
+const getCompanyRole = async (
+  variables: GetCompanyRoleVariables
+): Promise<CompanyRoleModel>
+```
+
+| Parameter   | Type                      | Req? | Description                              |
+| ----------- | ------------------------- | ---- | ---------------------------------------- |
+| `variables` | `GetCompanyRoleVariables` | Yes  | Query parameters containing the role ID. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyRoleModel`](#companyrolemodel).
+
+## getCompanyRoles
+
+Retrieves a paginated list of all company roles with basic information.
+
+Returns roles with their names, assigned user counts, and IDs. Supports server-side pagination and filtering by role name.
+
+**Permissions Required:**
+
+- `Magento_Company::roles_view` - User must have permission to view company roles
+
+```ts
+const getCompanyRoles = async (
+  variables: GetCompanyRolesVariables = {}
+): Promise<CompanyRolesResponseModel>
+```
+
+| Parameter   | Type                       | Req? | Description                                             |
+| ----------- | -------------------------- | ---- | ------------------------------------------------------- |
+| `variables` | `GetCompanyRolesVariables` | No   | Optional query parameters for pagination and filtering. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyRolesResponseModel`](#companyrolesresponsemodel).
+
+## getCompanyStructure
+
+Retrieves the hierarchical organization structure of the company including all teams, divisions, and reporting relationships. Returns the complete company tree structure.
+
+```ts
+const getCompanyStructure = async (): Promise<any>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getCompanyTeam
+
+Fetches details for a single company team by entity ID.
+
+```ts
+const getCompanyTeam = async (
+  id: string
+): Promise<any>
+```
+
+| Parameter | Type     | Req? | Description                                                                                                                                                             |
+| --------- | -------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`      | `string` | Yes  | The unique identifier for the company team to retrieve. Returns detailed information about the team including its name, members, and position in the company hierarchy. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getCompanyUser
+
+Fetches details for a single company user by entity ID.
+
+```ts
+const getCompanyUser = async (
+  id: string
+): Promise<any>
+```
+
+| Parameter | Type     | Req? | Description                                                                                                                             |
+| --------- | -------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`      | `string` | Yes  | The unique identifier for the company user to retrieve. Returns complete user profile including role, team assignment, and permissions. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getCompanyUsers
+
+Fetches the list of company users with their roles and team information, supporting pagination and status filtering.
+
+```ts
+const getCompanyUsers = async (
+  params: CompanyUsersParams = {}
+): Promise<CompanyUsersResponse>
+```
+
+| Parameter | Type                 | Req? | Description                                                                                                                                                                    |
+| --------- | -------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `params`  | `CompanyUsersParams` | No   | An optional object of type `CompanyUsersParams` containing pagination and filter criteria (currentPage, pageSize, filter). Omit to retrieve all users with default pagination. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyUsersResponse`](#companyusersresponse).
+
+## getCountries
+
+Retrieves available countries and regions for address forms.
+
+```ts
+const getCountries = async (): Promise<{
+  availableCountries: Country[] | [];
+  countriesWithRequiredRegion: string[];
+  optionalZipCountries: string[];
+}>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+```ts
+Promise<{
+  availableCountries: Country[] | [];
+  countriesWithRequiredRegion: string[];
+  optionalZipCountries: string[];
+}>
+```
+
+See [`Country`](#country).
+
+## getCustomerCompany
+
+Fetches simplified customer company information for display on the customer account information page. This is a lightweight API that only returns essential company details without requiring full company management permissions.
+
+```ts
+const getCustomerCompany = async (): Promise<any>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getStoreConfig
+
+Retrieves store configuration settings relevant to company management.
+
+```ts
+const getStoreConfig = async (): Promise<StoreConfigModel>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`StoreConfigModel`](#storeconfigmodel).
+
+## isCompanyAdmin
+
+Checks if the current authenticated customer is a company administrator in any company.
+
+```ts
+const isCompanyAdmin = async (): Promise<boolean>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean`.
+
+## isCompanyRoleNameAvailable
+
+Validates whether a role name is available for use (not already taken).
+
+Used for real-time validation during role creation and editing to prevent duplicate role names within a company. Role names are case-sensitive.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Note
+
+Role names must be unique within a company. Different companies can have roles with the same name.
+
+```ts
+const isCompanyRoleNameAvailable = async (
+  variables: IsCompanyRoleNameAvailableVariables
+): Promise<boolean>
+```
+
+| Parameter   | Type                                  | Req? | Description                                              |
+| ----------- | ------------------------------------- | ---- | -------------------------------------------------------- |
+| `variables` | `IsCompanyRoleNameAvailableVariables` | Yes  | Validation parameters containing the role name to check. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean`.
+
+## isCompanyUser
+
+Checks if the current authenticated customer belongs to any company.
+
+```ts
+const isCompanyUser = async (): Promise<boolean>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean`.
+
+## isCompanyUserEmailAvailable
+
+Checks if an email address is available for a new company user.
+
+```ts
+const isCompanyUserEmailAvailable = async (
+  email: string
+): Promise<any>
+```
+
+| Parameter | Type     | Req? | Description        |
+| --------- | -------- | ---- | ------------------ |
+| `email`   | `string` | Yes  | The email address. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## unassignChildCompany
+
+Removes a child company from its parent in the company hierarchy. Returns the updated hierarchy as a flat array of `Company` objects.
+
+```ts
+const unassignChildCompany = async (
+  childCompanyId: string
+): Promise<Company[]>
+```
+
+| Parameter        | Type     | Req? | Description                                                     |
+| ---------------- | -------- | ---- | --------------------------------------------------------------- |
+| `childCompanyId` | `string` | Yes  | The unique ID of the child company to unassign from its parent. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `Company[]` — the updated company hierarchy after the child company is removed.
+
+## updateCompany
+
+Updates company profile information with permission-aware field filtering.
+
+This function dynamically builds the `GraphQL` mutation based on user permissions:
+
+- Only requests fields the user can view in the response
+- Only sends fields the user can edit in the mutation
+
+**Permissions Required:**
+
+- `Magento_Company::edit_account` - To update name, email, legal name, VAT/Tax ID, Reseller ID
+- `Magento_Company::edit_address` - To update legal address fields
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Tip
+
+The drop-in UI gates which fields are editable. If neither permission is granted, the submit button is disabled and this function should not be called.
+
+```ts
+const updateCompany = async (
+  input: UpdateCompanyDto
+): Promise<CompanyModel>
+```
+
+| Parameter | Type               | Req? | Description                                                                                                                                                                                                  |
+| --------- | ------------------ | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `input`   | `UpdateCompanyDto` | Yes  | Partial company data to update (only changed fields). Can include: `name`, `email`, `legalName`, `vatTaxId`, `resellerId`, and `legalAddress` (with street, city, region, countryCode, postcode, telephone). |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `CompanyModel`.
+
+## updateCompanyConfig
+
+Updates the company address book configuration. Maps to the `updateCompanyConfig` GraphQL mutation. This action is admin-only: the drop-in surfaces it only when the current customer's role is a Company Administrator (`isCompanyAdministrator`). It is independent of the `Magento_Company::edit_account` and `Magento_Company::edit_address` ACL permissions used by [`updateCompany`](#updatecompany).
+
+```ts
+const updateCompanyConfig = async (
+  input: UpdateCompanyConfigDto
+): Promise<CompanyModel>
+```
+
+| Parameter | Type                     | Req? | Description                                                                                                                                                                                                                            |
+| --------- | ------------------------ | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input`   | `UpdateCompanyConfigDto` | Yes  | Partial config data to update. Can include: `addressBookEnabled` (whether the company address book is enabled) and `customShippingAddressEnabled` (whether custom shipping address entry is allowed when the address book is enabled). |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns the updated `CompanyModel`.
+
+## updateCompanyRole
+
+Updates an existing company role's name `and/or` permissions.
+
+The role name must be unique within the company (excluding the current role). Use `isCompanyRoleNameAvailable` to validate name uniqueness if changing the name.
+
+**Permissions Required:**
+
+- `Magento_Company::roles_edit` - User must have role management permission
+
+```ts
+const updateCompanyRole = async (
+  input: CompanyRoleUpdateInputModel
+): Promise<CompanyRoleModel>
+```
+
+| Parameter | Type                          | Req? | Description                                                         |
+| --------- | ----------------------------- | ---- | ------------------------------------------------------------------- |
+| `input`   | `CompanyRoleUpdateInputModel` | Yes  | Role update data including ID, new name, and/or new permission IDs. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`CompanyRoleModel`](#companyrolemodel).
+
+## updateCompanyStructure
+
+Moves a structure node under a new parent in the company structure tree.
+
+```ts
+const updateCompanyStructure = async (
+  input: UpdateCompanyStructureInput
+): Promise<any>
+```
+
+| Parameter | Type                          | Req? | Description                         |
+| --------- | ----------------------------- | ---- | ----------------------------------- |
+| `input`   | `UpdateCompanyStructureInput` | Yes  | Input parameters for the operation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## updateCompanyTeam
+
+Updates a company team's name and description.
+
+```ts
+const updateCompanyTeam = async (
+  input: UpdateCompanyTeamInput
+): Promise<any>
+```
+
+| Parameter | Type                     | Req? | Description                         |
+| --------- | ------------------------ | ---- | ----------------------------------- |
+| `input`   | `UpdateCompanyTeamInput` | Yes  | Input parameters for the operation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## updateCompanyUser
+
+Updates company user fields such as name, email, telephone, role, and status.
+
+```ts
+const updateCompanyUser = async (
+  input: UpdateCompanyUserInput
+): Promise<any>
+```
+
+| Parameter | Type                     | Req? | Description                         |
+| --------- | ------------------------ | ---- | ----------------------------------- |
+| `input`   | `UpdateCompanyUserInput` | Yes  | Input parameters for the operation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## updateCompanyUserStatus
+
+Updates a company user's status between Active and Inactive with automatic base64 encoding.
+
+```ts
+const updateCompanyUserStatus = async (
+  params: UpdateCompanyUserStatusParams
+): Promise<UpdateCompanyUserStatusResponse>
+```
+
+| Parameter | Type                            | Req? | Description                                                                                                                                                                       |
+| --------- | ------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `UpdateCompanyUserStatusParams` | Yes  | An object of type `UpdateCompanyUserStatusParams` containing the user ID and the new status value (active, inactive). Used to enable or disable user access to company resources. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`UpdateCompanyUserStatusResponse`](#updatecompanyuserstatusresponse).
+
+## validateCompanyEmail
+
+Validates if a company email is available.
+
+```ts
+const validateCompanyEmail = async (
+  email: string
+): Promise<ValidateCompanyEmailResponse>
+```
+
+| Parameter | Type     | Req? | Description        |
+| --------- | -------- | ---- | ------------------ |
+| `email`   | `string` | Yes  | The email address. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`ValidateCompanyEmailResponse`](#validatecompanyemailresponse).
+
+## Utility Functions
+
+The following utility functions are exported from the public API and support working with company ACL (Access Control List) data.
+
+## buildPermissionTree
+
+The `buildPermissionTree` function filters a complete ACL resource tree down to only the nodes that match a given set of permission IDs. Nodes without matching descendants are excluded. Used when displaying or saving role permissions.
+
+```ts
+const buildPermissionTree = (
+  allResources: CompanyAclResourceModel[],
+  selectedIds: string[]
+): CompanyAclResourceModel[]
+```
+
+| Parameter      | Type                        | Req? | Description                                                                                                                                      |
+| -------------- | --------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `allResources` | `CompanyAclResourceModel[]` | Yes  | The full, unfiltered tree of ACL resources as returned by `getCompanyAclResources`.                                                              |
+| `selectedIds`  | `string[]`                  | Yes  | An array of permission ID strings to keep. Nodes whose ID is in this array, or that have a descendant in this array, are included in the result. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns a filtered `CompanyAclResourceModel[]` containing only nodes that match the provided permission IDs (or have matching descendants).
+
+## flattenPermissionIds
+
+The `flattenPermissionIds` function traverses a nested ACL resource tree and returns a flat array of all permission ID strings. Useful for initializing checkboxes, validating permission sets, or building the `selectedIds` input for `buildPermissionTree`.
+
+```ts
+const flattenPermissionIds = (
+  resources: CompanyAclResourceModel[]
+): string[]
+```
+
+| Parameter   | Type                        | Req? | Description                              |
+| ----------- | --------------------------- | ---- | ---------------------------------------- |
+| `resources` | `CompanyAclResourceModel[]` | Yes  | The nested ACL resource tree to flatten. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns a `string[]` containing every permission ID found in the tree (including nested children).
+
+### Company
+
+The `Company` object is returned by the following functions: [`assignChildCompany`](#assignchildcompany), [`getCompanyHierarchy`](#getcompanyhierarchy), [`unassignChildCompany`](#unassignchildcompany).
+
+```ts
+interface Company {
+  id: string;
+  name: string;
+  is_admin: boolean;
+  parent_company: { id: string; name: string } | null;
+  child_companies: Company[];
+}
+```
+
+## Data Models
+
+The following data models are used by functions in this drop-in.
+
+### CheckCompanyCreditEnabledResponse
+
+The `CheckCompanyCreditEnabledResponse` object is returned by the following functions: [`checkCompanyCreditEnabled`](#checkcompanycreditenabled).
+
+```ts
+interface CheckCompanyCreditEnabledResponse {
+  creditEnabled: boolean;
+  error?: string;
+}
+```
+
+### CompanyAclResourceModel
+
+The `CompanyAclResourceModel` object is returned by the following functions: [`getCompanyAclResources`](#getcompanyaclresources).
+
+```ts
+interface CompanyAclResourceModel {
+  id: string;
+  text: string;
+  sortOrder: number;
+  children?: CompanyAclResourceModel[];
+}
+```
+
+### CompanyCreditHistory
+
+The `CompanyCreditHistory` object is returned by the following functions: [`getCompanyCreditHistory`](#getcompanycredithistory).
+
+```ts
+interface CompanyCreditHistory {
+  items: CompanyCreditHistoryItem[];
+  pageInfo: CompanyCreditHistoryPageInfo;
+  totalCount: number;
+}
+```
+
+### CompanyCreditInfo
+
+The `CompanyCreditInfo` object is returned by the following functions: [`getCompanyCredit`](#getcompanycredit).
+
+```ts
+interface CompanyCreditInfo {
+    credit: {
+        available_credit: {
+            currency: string;
+            value: number;
+        };
+        credit_limit: {
+            currency: string;
+            value: number;
+        };
+        outstanding_balance: {
+            currency: string;
+            value: number;
+        };
+
+    };
+}
+```
+
+### CompanyRegistrationModel
+
+The `CompanyRegistrationModel` object is returned by the following functions: [`createCompany`](#createcompany).
+
+```ts
+interface CompanyRegistrationModel {
+    id: string;
+    name: string;
+    email: string;
+    legalName?: string;
+    vatTaxId?: string;
+    resellerId?: string;
+    legalAddress: {
+        street: string[];
+        city: string;
+        region: {
+            regionCode: string;
+            region?: string;
+            regionId?: number;
+        };
+        postcode: string;
+        countryCode: string;
+        telephone?: string;
+    };
+    companyAdmin: {
+        id: string;
+        firstname: string;
+        lastname: string;
+        email: string;
+        jobTitle?: string;
+        telephone?: string;
+    };
+}
+```
+
+### CompanyRoleModel
+
+The `CompanyRoleModel` object is returned by the following functions: [`createCompanyRole`](#createcompanyrole), [`getCompanyRole`](#getcompanyrole), [`updateCompanyRole`](#updatecompanyrole).
+
+```ts
+interface CompanyRoleModel {
+  id: string;
+  name: string;
+  usersCount: number;
+  permissions: CompanyAclResourceModel[];
+}
+```
+
+### CompanyRolesResponseModel
+
+The `CompanyRolesResponseModel` object is returned by the following functions: [`getCompanyRoles`](#getcompanyroles).
+
+```ts
+interface CompanyRolesResponseModel {
+  items: CompanyRoleModel[];
+  totalCount: number;
+  pageInfo: PageInfoModel;
+}
+```
+
+### CompanyUsersResponse
+
+The `CompanyUsersResponse` object is returned by the following functions: [`getCompanyUsers`](#getcompanyusers).
+
+```ts
+interface CompanyUsersResponse {
+  users: CompanyUser[];
+  pageInfo: CompanyUsersPageInfo;
+  totalCount?: number;
+}
+```
+
+### Country
+
+The `Country` object is returned by the following functions: [`getCountries`](#getcountries).
+
+```ts
+type Country = {
+  value: string;
+  text: string;
+  availableRegions?: {
+    id: number;
+    code: string;
+    name: string;
+  }[];
+};
+```
+
+### DeleteCompanyUserResponse
+
+The `DeleteCompanyUserResponse` object is returned by the following functions: [`deleteCompanyUser`](#deletecompanyuser).
+
+```ts
+interface DeleteCompanyUserResponse {
+  success: boolean;
+}
+```
+
+### StoreConfigModel
+
+The `StoreConfigModel` object is returned by the following functions: [`getStoreConfig`](#getstoreconfig).
+
+```ts
+interface StoreConfigModel {
+  defaultCountry: string;
+  storeCode: string;
+}
+```
+
+### UpdateCompanyUserStatusResponse
+
+The `UpdateCompanyUserStatusResponse` object is returned by the following functions: [`updateCompanyUserStatus`](#updatecompanyuserstatus).
+
+```ts
+interface UpdateCompanyUserStatusResponse {
+  success: boolean;
+  user?: {
+    id: string;
+    status: CompanyUserStatus;
+  };
+}
+```
+
+### ValidateCompanyEmailResponse
+
+The `ValidateCompanyEmailResponse` object is returned by the following functions: [`validateCompanyEmail`](#validatecompanyemail).
+
+```ts
+interface ValidateCompanyEmailResponse {
+  isValid: boolean;
+  error?: string;
+}
+```

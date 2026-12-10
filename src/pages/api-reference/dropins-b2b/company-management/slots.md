@@ -1,0 +1,116 @@
+---
+title: Company Management Slots
+description: Customize UI sections in the Company Management drop-in using slots.
+---
+
+# Company Management Slots
+
+The Company Management drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. For default properties available to all slots, see [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
+
+| Container                                     | Slots           |
+| --------------------------------------------- | --------------- |
+| [`CompanyHierarchy`](#companyhierarchy-slots) | `Actions`       |
+| [`CompanyProfile`](#companyprofile-slots)     | `CompanyData`   |
+| [`CompanyStructure`](#companystructure-slots) | `StructureData` |
+
+## CompanyHierarchy slots
+
+The slots for the `CompanyHierarchy` container allow you to customize its appearance and behavior.
+
+```typescript
+interface CompanyHierarchyProps {
+  slots?: {
+    Actions?: SlotProps<HierarchyActionsContext>;
+  };
+}
+```
+
+### Actions slot
+
+The `Actions` slot allows you to add custom actions to the `CompanyHierarchy` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-company-management/render.js';
+import { CompanyHierarchy } from '@dropins/storefront-company-management/containers/CompanyHierarchy.js';
+
+await provider.render(CompanyHierarchy, {
+  slots: {
+    Actions: (ctx) => {
+      // Your custom implementation
+      const element = document.createElement('div');
+      element.innerText = 'Custom Actions';
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```
+
+## CompanyProfile slots
+
+The slots for the `CompanyProfile` container allow you to customize its appearance and behavior.
+
+```typescript
+interface CompanyProfileProps {
+  slots?: {
+    CompanyData?: SlotProps<CompanyDataContext & { Default?: any }>;
+  };
+}
+```
+
+### CompanyData slot
+
+The `CompanyData` slot allows you to customize the company data section of the `CompanyProfile` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-company-management/render.js';
+import { CompanyProfile } from '@dropins/storefront-company-management/containers/CompanyProfile.js';
+
+await provider.render(CompanyProfile, {
+  slots: {
+    CompanyData: (ctx) => {
+      // Your custom implementation
+      const element = document.createElement('div');
+      element.innerText = 'Custom CompanyData';
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```
+
+## CompanyStructure slots
+
+The slots for the `CompanyStructure` container allow you to customize its appearance and behavior.
+
+```typescript
+interface CompanyStructureProps {
+  slots?: {
+    StructureData?: SlotProps<CompanyStructureDataContext & { Default?: any }>;
+  };
+}
+```
+
+### StructureData slot
+
+The `StructureData` slot allows you to customize the structure data section of the `CompanyStructure` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-company-management/render.js';
+import { CompanyStructure } from '@dropins/storefront-company-management/containers/CompanyStructure.js';
+
+await provider.render(CompanyStructure, {
+  slots: {
+    StructureData: (ctx) => {
+      // Your custom implementation
+      const element = document.createElement('div');
+      element.innerText = 'Custom StructureData';
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```

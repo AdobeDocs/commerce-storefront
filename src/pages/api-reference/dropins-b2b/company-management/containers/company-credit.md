@@ -1,0 +1,36 @@
+---
+title: CompanyCredit Container
+description: Learn about the CompanyCredit container in the Company Management drop-in.
+---
+
+# CompanyCredit Container
+
+Displays company credit information including credit limit, outstanding balance, and available credit for B2B customers.
+
+## Configuration
+
+The `CompanyCredit` container provides the following configuration options:
+
+| Parameter             | Type                            | Req? | Description                                                                                                                                                                                                        |
+| --------------------- | ------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `creditHistoryParams` | `GetCompanyCreditHistoryParams` | No   | Provides optional parameters for filtering and paginating credit history data. Use to control date ranges, page size, or apply custom filters when displaying company credit transactions.                         |
+| `showCreditHistory`   | `boolean`                       | No   | Controls whether to display the credit history section. Set to false to hide historical transactions and show only current credit information, useful for simplified views or when history is displayed elsewhere. |
+| `initialData`         | `object`                        | No   | Preloaded data for the model before backend data is fetched. Use for testing, SSR, or improving initial load.                                                                                                      |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `CompanyCredit` container:
+
+```js
+import { render as provider } from '@dropins/storefront-company-management/render.js';
+import { CompanyCredit } from '@dropins/storefront-company-management/containers/CompanyCredit.js';
+
+await provider.render(CompanyCredit, {
+  showCreditHistory: shouldShowHistory,
+  creditHistoryParams: shouldShowHistory ? { pageSize: 10, currentPage: 1, } : undefined
+})(block);
+```
