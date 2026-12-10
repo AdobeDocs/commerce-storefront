@@ -13,7 +13,7 @@ If your team already has a configured storefront, [run it locally](./run-locally
 
 Before creating the project, confirm your backend type and access to its required services using the [backend requirements table](#which-backend-do-you-have). If Commerce data or services are missing, return to the backend checklist before treating it as a repository problem.
 
-[Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/) lists the accounts, permissions, and tools needed for project creation. For local tooling, content preview URLs, and verification, use [Run your storefront locally](./run-locally.md).
+[Prerequisites](../project-setup/before-you-start.md) lists the accounts, permissions, and tools needed for project creation. For local tooling, content preview URLs, and verification, use [Run your storefront locally](./run-locally.md).
 
 You can return later for optional steps such as Sidekick and Experience Workspace.
 
@@ -68,13 +68,13 @@ This walkthrough uses Document Authoring on [DA.live](https://da.live/), the def
 
 Confirm which platform handles cart, checkout, and accounts for your project. Using the included drop-ins requires an active Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license. See [Licensing requirements](../dropins/licensing/index.md) if you are unsure.
 
-| Your project's backend                                                                                                                                                                            | What to confirm before continuing                                                                                                                                                                                                                                             |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/#adobe-commerce-as-a-cloud-service)                                      | Confirm access to the intended environment. Adobe manages its platform packages; your team configures the storefront connection.                                                                                                                                              |
-| [Adobe Commerce on Cloud or on-premises with Adobe Commerce Optimizer](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/#commerce-platform-as-a-service-paas) | Complete [PaaS: required packages and services](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/#paas-required-packages-and-services) on the existing Commerce deployment. Optimizer catalog services do not replace those requirements. |
-| [Adobe Commerce Optimizer with a third-party platform](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/#adobe-commerce-optimizer)                            | Confirm the catalog connection and who owns the project-specific cart, checkout, and account integration. Connecting the catalog does not complete that integration.                                                                                                          |
+| Your project's backend                                                                                                                   | What to confirm before continuing                                                                                                                                                                                    |
+| ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Adobe Commerce as a Cloud Service](../project-setup/backends.md#adobe-commerce-as-a-cloud-service)                                      | Confirm access to the intended environment. Adobe manages its platform packages; your team configures the storefront connection.                                                                                     |
+| [Adobe Commerce on Cloud or on-premises with Adobe Commerce Optimizer](../project-setup/backends.md#commerce-platform-as-a-service-paas) | Complete [PaaS: required packages and services](../project-setup/backends.md#paas-required-packages-and-services) on the existing Commerce deployment. Optimizer catalog services do not replace those requirements. |
+| [Adobe Commerce Optimizer with a third-party platform](../project-setup/backends.md#adobe-commerce-optimizer)                            | Confirm the catalog connection and who owns the project-specific cart, checkout, and account integration. Connecting the catalog does not complete that integration.                                                 |
 
-Use [Backend options](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/) for the full requirements. If your team already selected and configured a backend, confirm that setup rather than choosing a different platform for this procedure.
+Use [Backend options](../project-setup/backends.md) for the full requirements. If your team already selected and configured a backend, confirm that setup rather than choosing a different platform for this procedure.
 
 The steps below apply to every backend unless a note says otherwise. Backend-specific detail starts at [Link your repository to Commerce data](#link-your-repository-to-commerce-data).
 
@@ -96,7 +96,7 @@ If your team already has a configured storefront with working content, reuse it 
 
 ## Step-by-step
 
-Set up the repository and Code Sync first, then connect Commerce data, add Document Authoring content, and prepare for local development and security. Follow this order unless a note tells you to wait or skip. If a label or step is unfamiliar, use [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/) or [Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/) for background.
+Set up the repository and Code Sync first, then connect Commerce data, add Document Authoring content, and prepare for local development and security. Follow this order unless a note tells you to wait or skip. If a label or step is unfamiliar, use [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/) or [Prerequisites](../project-setup/before-you-start.md) for background.
 
 ### Create the site repository
 
@@ -196,13 +196,13 @@ has the Code Sync app installed. In such cases, you are redirected to the Code S
 
 ### Link your repository to Commerce data
 
-Follow [Connect your storefront to Commerce](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#connect-your-storefront-to-commerce) to gather connection values, generate the configuration, and save it in the right source for your project. That task covers both shared site configuration and local or feature-branch overrides.
+Follow [Connect your storefront to Commerce](../project-setup/commerce-configuration.md#connect-your-storefront-to-commerce) to gather connection values, generate the configuration, and save it in the right source for your project. That task covers both shared site configuration and local or feature-branch overrides.
 
 If Site Creator already configured the connection, review the existing settings rather than generating a replacement.
 
-For Adobe Commerce as a Cloud Service that use Merchandising Services with CCDM, review the generated catalog headers and add the catalog view ID if it is missing. Use the [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context) to replace any `Magento-*` catalog headers from a storefront services configuration.
+For Adobe Commerce as a Cloud Service that use Merchandising Services with CCDM, review the generated catalog headers and add the catalog view ID if it is missing. Use the [Merchandising Services configuration](../project-setup/commerce-configuration.md#headers) to replace any `Magento-*` catalog headers from a storefront services configuration.
 
-After content is available and the preview is running, use [Confirm the loaded configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#confirm-the-loaded-configuration) to check the settings the browser actually uses.
+After content is available and the preview is running, use [Confirm the loaded configuration](../project-setup/commerce-configuration.md#confirm-the-loaded-configuration) to check the settings the browser actually uses.
 
 ### Add content
 
@@ -245,7 +245,7 @@ Keep the repository URL, content preview URL, and selected Commerce environment 
 
 Continue with [Run your storefront locally](./run-locally.md). It covers cloning or reusing the repository, installing dependencies, preparing drop-in assets, and starting the preview.
 
-For a new or changed Commerce connection, then complete [Verify your storefront setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/verify-setup/) for the shopping features in your project's agreed scope.
+For a new or changed Commerce connection, then complete [Verify your storefront setup](../project-setup/verify-setup.md) for the shopping features in your project's agreed scope.
 
 ## Optional authoring tools
 
@@ -257,7 +257,7 @@ Experience Workspace lets authors edit content directly on the rendered page as 
 
 ### Use Sidekick for content editing
 
-Install the Sidekick browser extension from the Chrome Web Store, or follow the Edge installation steps in [Using AEM Sidekick](https://www.aem.live/docs/sidekick). Once installed, Sidekick detects your project's preview and live URLs automatically. If it doesn't recognize your project, add it manually from Sidekick's menu. For the access and setup you need first, see [Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/#sidekick-browser-extension).
+Install the Sidekick browser extension from the Chrome Web Store, or follow the Edge installation steps in [Using AEM Sidekick](https://www.aem.live/docs/sidekick). Once installed, Sidekick detects your project's preview and live URLs automatically. If it doesn't recognize your project, add it manually from Sidekick's menu. For the access and setup you need first, see [Prerequisites](../project-setup/before-you-start.md#sidekick-browser-extension).
 
 ## Secure your storefront before sharing
 
@@ -274,6 +274,6 @@ To secure your content and site:
 
 ## More help on this topic
 
-- [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/): Look up connection settings and configuration sources.
+- [Storefront configuration](../project-setup/commerce-configuration.md): Look up connection settings and configuration sources.
 - [Drop-ins overview](../dropins/index.md) and [Extending drop-ins](../dropins/extending.md): Understand and customize the included shopping features.
 - [Launch checklist](../launch-checklist.md): Check security, performance, and other requirements before production.

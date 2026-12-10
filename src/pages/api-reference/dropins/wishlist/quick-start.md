@@ -11,7 +11,7 @@ The Wishlist drop-in enables customers to save products for later purchase, mana
 
 The Wishlist drop-in is included in the [Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce).
 
-If your storefront uses the [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), put the `AC-*` catalog headers in `headers.cs` and the store view code in `headers.all`, and set `adobe-commerce-optimizer` to `true`. The storefront adds the shopper's authorization token to core requests.
+If your storefront uses the [Merchandising Services configuration](../../../developers/project-setup/commerce-configuration.md#headers), put the `AC-*` catalog headers in `headers.cs` and the store view code in `headers.all`, and set `adobe-commerce-optimizer` to `true`. The storefront adds the shopper's authorization token to core requests.
 
 This example shows the basic rendering pattern:
 

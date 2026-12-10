@@ -1,0 +1,32 @@
+
+graph TB
+  subgraph Storefronts["Storefronts"]
+      EDS["<b>Edge Delivery Services</b><br/>Drop-ins, storefront code"]
+      Luma["<b>Luma / PHP</b><br/>Cart, checkout, account<br/>PaaS only"]
+  end
+  subgraph Bridge["Session bridge (optional)"]
+      LB["<b>Luma Bridge</b><br/>PHP on Commerce · session only<br/>Same domain"]
+  end
+  subgraph Backends["Backends"]
+      PaaS["<b>Adobe Commerce on Cloud or on-premises</b><br/>Shopping operations<br/>Adobe Commerce Optimizer license required for drop-ins"]
+      CloudService["<b>Adobe Commerce as a Cloud Service</b><br/>Fully managed, license includes Storefront"]
+      Optimizer["<b>Adobe Commerce Optimizer</b><br/>Catalog and merchandising"]
+  end
+  Connector["<b>Adobe Commerce Optimizer Connector</b><br/>Catalog and pricing sync"]
+  EDS -->|"session cookies"| LB
+  LB <--> Luma
+  EDS -->|"Shopping operations"| PaaS
+  EDS -->|"Catalog and shopping operations"| CloudService
+  EDS -->|"Catalog requests"| Optimizer
+  Luma --> PaaS
+  PaaS -->|"Manual install"| Connector
+  Connector --> Optimizer
+  classDef storefront fill:#e8f5e9,stroke:#4caf50
+  classDef bridge fill:#fff3e0,stroke:#ff9800
+  classDef backend fill:#e3f2fd,stroke:#2196f3
+  classDef connector fill:#f3e5f5,stroke:#9c27b0
+  class EDS,Luma storefront
+  class LB bridge
+  class PaaS,CloudService,Optimizer backend
+  class Connector connector
+

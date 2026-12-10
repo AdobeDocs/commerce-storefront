@@ -17,7 +17,7 @@ On AEM prerender storefronts, SKU and path normalization affects shopper actions
 
 The Product Details drop-in is included in the [Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce).
 
-If your storefront uses the [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), use `AC-*` catalog headers instead of the `Magento-*` headers used by Storefront Services, and set `adobe-commerce-optimizer` to `true`.
+If your storefront uses the [Merchandising Services configuration](../../../developers/project-setup/commerce-configuration.md#headers), use `AC-*` catalog headers instead of the `Magento-*` headers used by Storefront Services, and set `adobe-commerce-optimizer` to `true`.
 
 This example shows the basic rendering pattern:
 

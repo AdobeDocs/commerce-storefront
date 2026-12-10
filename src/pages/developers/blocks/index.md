@@ -82,7 +82,7 @@ All drop-ins are loaded via import maps defined in `head.html`:
 
 ### Provider initialization
 
-Every drop-in has one initializer file in `scripts/initializers/` (for example `cart.js`, `auth.js`, `order.js`). See [How blocks connect to drop-ins](./blocks-and-dropins.md#how-blocks-connect-to-drop-ins) for the initializer-to-render sequence, and [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) for endpoint and header setup details.
+Every drop-in has one initializer file in `scripts/initializers/` (for example `cart.js`, `auth.js`, `order.js`). See [How blocks connect to drop-ins](./blocks-and-dropins.md#how-blocks-connect-to-drop-ins) for the initializer-to-render sequence, and [Storefront configuration](../project-setup/commerce-configuration.md) for endpoint and header setup details.
 
 ### Styling
 

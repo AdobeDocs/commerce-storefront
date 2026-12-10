@@ -16,7 +16,7 @@ Each storefront component keeps its own changelog, with one entry per release.
 
 ## Documentation updates
 
-Use the [Merchandising Services with CCDM configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context) to select the correct catalog headers. Related onboarding, drop-in, recommendation, multistore, indexing, and launch topics link to this configuration. This documentation update does not change package versions.
+Use the [Merchandising Services with CCDM configuration](../developers/project-setup/commerce-configuration.md#headers) to select the correct catalog headers. Related onboarding, drop-in, recommendation, multistore, indexing, and launch topics link to this configuration. This documentation update does not change package versions.
 
 ## Boilerplate and Drop-in SDK
 

@@ -10,7 +10,7 @@ The AEM Assets integration displays product images managed in AEM Assets instead
 
 ## Boilerplate update required
 
-Only one update is required: set `"commerce-assets-enabled": true` in your [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/).
+Only one update is required: set `"commerce-assets-enabled": true` in your [Storefront configuration](../project-setup/commerce-configuration.md).
 
 **config.json**
 
@@ -138,7 +138,7 @@ OrderProvider.render(OrderProductList, {
 
 If you use the boilerplate, AEM Assets works out of the box. Without the boilerplate, you need to implement the minimal config and slot usage below. See the [Commerce drop-ins overview](../dropins/index.md) for how slots and initializers work.
 
-To enable AEM Assets with standalone drop-ins, you'll need to implement the configuration system that drop-ins expect. See [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) for full configuration details.
+To enable AEM Assets with standalone drop-ins, you'll need to implement the configuration system that drop-ins expect. See [Storefront configuration](../project-setup/commerce-configuration.md) for full configuration details.
 
 ### Minimal configuration
 
@@ -193,5 +193,5 @@ If product images are not displaying correctly:
 ### Configuration not taking effect
 
 1. **Clear cache:** Ensure your configuration changes are not cached.
-2. **Check config location:** Verify your [storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) is properly formatted.
+2. **Check config location:** Verify your [storefront configuration](../project-setup/commerce-configuration.md) is properly formatted.
 3. **Validate JSON:** Use a JSON validator to ensure your configuration file is valid.

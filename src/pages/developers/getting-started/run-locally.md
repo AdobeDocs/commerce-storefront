@@ -30,7 +30,7 @@ Keep both parts so you can use the origin to start the server and the page paths
 
 Check the content and product pages on that remote preview before setting up locally. If either fails, ask the project owner to resolve it first, since a local server cannot repair missing content or an unavailable catalog.
 
-If a storefront project does not exist yet, [Create a storefront](./create-storefront.md) covers repository, content, and Commerce connection setup. [Project prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/) and [Backend options](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/) explain the required access and services. If someone else manages project setup, share the checklist above with them.
+If a storefront project does not exist yet, [Create a storefront](./create-storefront.md) covers repository, content, and Commerce connection setup. [Project prerequisites](../project-setup/before-you-start.md) and [Backend options](../project-setup/backends.md) explain the required access and services. If someone else manages project setup, share the checklist above with them.
 
 ## Prepare your computer
 
@@ -56,7 +56,7 @@ For those connections to work, you need a reachable content source and a working
 
 Because shopping requests still reach those remote services, signing in, changing a cart, or placing an order can affect shared data. Confirm that you are using an approved development environment before testing those actions. The checks below only require viewing pages.
 
-The storefront reads its connection settings from the `/config.json` URL on the local server. Even if no configuration file exists in your repository, the local server can retrieve it from the remote preview. Before creating or replacing a local file, ask your team how configuration is supplied and check [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) for the supported approaches.
+The storefront reads its connection settings from the `/config.json` URL on the local server. Even if no configuration file exists in your repository, the local server can retrieve it from the remote preview. Before creating or replacing a local file, ask your team how configuration is supplied and check [Storefront configuration](../project-setup/commerce-configuration.md) for the supported approaches.
 
 ## Start the storefront
 
@@ -146,7 +146,7 @@ Once page content and Commerce data both load locally, the preview is ready for 
 | The server cannot use port `3000`                    | Choose a different port, for example, `npm start -- --url https://main--your-storefront--your-org.aem.page --no-stop-other --port 3001`. Open the address it prints. Stop an existing server only if you own it.                                                                                                  |
 | The local page is missing or shows the wrong content | Open the same path on the team's preview site. Confirm the content preview URL passed to the server and ask the content owner to check the page if it is also missing remotely.                                                                                                                                   |
 | Content loads but product data does not              | Open the browser's developer tools and reload the page. In the **Network** panel, check for failed `/config.json`, JavaScript, or Commerce requests. A missing module can indicate incomplete drop-in preparation. Confirm the response and expected environment with the project owner before changing settings. |
-| Configuration changes do not appear                  | The storefront caches configuration in the browser session. Follow [Testing configuration changes](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#testing-configuration-changes) rather than repeatedly replacing the file.                          |
+| Configuration changes do not appear                  | The storefront caches configuration in the browser session. Follow [Testing configuration changes](../project-setup/commerce-configuration.md#testing-configuration-changes) rather than repeatedly replacing the file.                                                                                           |
 
 If the team preview also fails, resolve that shared content or Commerce issue before treating it as a local code problem.
 
@@ -154,7 +154,7 @@ If the team preview also fails, resolve that shared content or Commerce issue be
 
 To stop the local server, press **Ctrl+C** in the terminal where it is running. To resume later, run the same start command from a terminal in the project directory. You only need to reinstall dependencies when the project requires it, not before every preview.
 
-For a new or changed Commerce connection, complete [Verify your storefront setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/verify-setup/) for the required shopping features. A working local preview alone does not confirm cart, checkout, or account integration.
+For a new or changed Commerce connection, complete [Verify your storefront setup](../project-setup/verify-setup.md) for the required shopping features. A working local preview alone does not confirm cart, checkout, or account integration.
 
 On an existing project with an unchanged connection, continue with [Make your first change](./first-change.md). There is no need to repeat every shopping check for the styling exercise.
 

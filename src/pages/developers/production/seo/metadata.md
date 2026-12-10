@@ -78,7 +78,7 @@ To generate metadata using the PDP Metadata Generator tool:
 
    ### Configure Catalog Service access
 
-   Before running the tool, you must ensure that the `configFile` variable in the `pdp-metadata.js` file points to the correct configuration JSON file URL. This file contains the required parameters to access the Catalog Service API and should have been set up as part of your [project onboarding](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/).
+   Before running the tool, you must ensure that the `configFile` variable in the `pdp-metadata.js` file points to the correct configuration JSON file URL. This file contains the required parameters to access the Catalog Service API and should have been set up as part of your [project onboarding](../../project-setup/commerce-configuration.md).
 
 3. Run the tool and generate metadata files in the project directory.
 
@@ -86,7 +86,7 @@ To generate metadata using the PDP Metadata Generator tool:
    npm start
    ```
 
-The resulting `metadata.xlsx` and `metadata.json` files contain all recommended metadata for all of your products based on your site's [commerce configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/).
+The resulting `metadata.xlsx` and `metadata.json` files contain all recommended metadata for all of your products based on your site's [commerce configuration](../../project-setup/commerce-configuration.md).
 
 See the [bulk metadata](https://www.aem.live/docs/bulk-metadata) documentation for instructions on how to upload the generated metadata file to Edge Delivery Services.
 

@@ -129,7 +129,7 @@ Your site will resolve configuration from the following sources, in order of pre
 1. `config.json` file in your repository
 2. Public config from the Configuration Service
 
-See the [Local Development](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#local-development) section in the Storefront Configuration guide for detailed information on:
+See the [Local Development](../../project-setup/commerce-configuration.md#local-development) section in the Storefront Configuration guide for detailed information on:
 
 - Working with `config.json` locally.
 - Testing configuration changes.
@@ -138,7 +138,7 @@ See the [Local Development](https://experienceleague.adobe.com/en/tools/commerce
 
 ## Why don't I see my configuration changes in the browser?
 
-The [storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#configuration-caching) is cached by the Edge CDN with a `max-age=7200` (2 hours) cache control header.
+The [storefront configuration](../../project-setup/commerce-configuration.md#configuration-caching) is cached by the Edge CDN with a `max-age=7200` (2 hours) cache control header.
 
 When the storefront configuration is loaded in the browser, it is stored in [session storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage). This means that the configuration persists until the browser session is cleared, or the page is refreshed after the expiration of the CDN cache. You can verify the current configuration by accessing `<site.com>/config.json` directly in your browser. This will show you the current configuration being served by the CDN.
 

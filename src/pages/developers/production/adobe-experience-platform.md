@@ -46,7 +46,7 @@ To enable data flow from your storefront to the Experience Platform Edge Network
 
 ### Method 1: Configuration File (Recommended)
 
-Add your AEP credentials to the `analytics` section of your [storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/):
+Add your AEP credentials to the `analytics` section of your [storefront configuration](../project-setup/commerce-configuration.md):
 
 **config.json**
 
