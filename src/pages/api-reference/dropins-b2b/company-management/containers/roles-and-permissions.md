@@ -1,0 +1,38 @@
+---
+title: RolesAndPermissions Container
+description: Learn about the RolesAndPermissions container in the Company
+  Management drop-in.
+---
+
+# RolesAndPermissions Container
+
+Manages company roles and permission assignments for role-based access control.
+
+## Configuration
+
+The `RolesAndPermissions` container provides the following configuration options:
+
+| Parameter     | Type      | Req? | Description                                                                                                                                                                                     |
+| ------------- | --------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `className`   | `string`  | No   | Adds custom CSS classes to the container element. Use to override default styles, integrate with existing design systems, or apply conditional styling based on application state.              |
+| `withHeader`  | `boolean` | No   | Controls whether to render the container header section. Set to false when embedding the container within a layout that already provides its own header to avoid duplicate navigation elements. |
+| `initialData` | `object`  | No   | Preloaded data for the model before backend data is fetched. Use for testing, SSR, or improving initial load.                                                                                   |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `RolesAndPermissions` container:
+
+```js
+import { render as provider } from '@dropins/storefront-company-management/render.js';
+import { RolesAndPermissions } from '@dropins/storefront-company-management/containers/RolesAndPermissions.js';
+
+await provider.render(RolesAndPermissions, {
+  className: "Example Name",
+  withHeader: true,
+  initialData: {},
+})(block);
+```
