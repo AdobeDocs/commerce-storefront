@@ -1,0 +1,428 @@
+---
+title: User Account Dictionary
+description: Customize user-facing text and labels in the User Account drop-in
+  for localization and branding.
+---
+
+# User Account Dictionary
+
+The **User Account dictionary** contains all user-facing text, labels, and messages displayed by this drop-in. Customize the dictionary to:
+
+- **Localize** the drop-in for different languages and regions
+- **Customize** labels and messages to match your brand voice
+- **Override** default text without modifying source code for the drop-in
+
+Dictionaries use the **i18n (internationalization)** pattern, where each text string is identified by a unique key path.
+
+## How to customize
+
+Override dictionary values during drop-in initialization. The drop-in deep-merges your custom values with the defaults.
+
+```javascript
+import { initialize } from '@dropins/storefront-account';
+
+await initialize({
+  langDefinitions: {
+    en_US: {
+      "Account": {
+        "minifiedView": {
+          "CustomerInformation": {
+            "containerTitle": "My Custom Title",
+            "genderMale": "Custom value"
+          }
+        }
+      }
+    }
+  }
+});
+```
+
+You only need to include the keys you want to change. For multi-language support and advanced patterns, see the [Dictionary customization guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+
+## Customizing form field labels and placeholders
+
+Address form fields support custom labels and placeholders through the dictionary. Multiline fields like street addresses benefit from clear guidance for each line.
+
+The pattern for customizing form fields:
+
+```text
+Account.AddressForm.fields.{field_code}.label
+Account.AddressForm.fields.{field_code}.placeholder
+```
+
+Where `{field_code}` is the field's code (for example, `street`, `street_multiline_2`, `city`, `postcode`).
+
+### Example: Customizing street address fields
+
+```javascript
+import { initialize } from '@dropins/storefront-account';
+
+await initialize({
+  langDefinitions: {
+    en_US: {
+      "Account": {
+        "AddressForm": {
+          "fields": {
+            "street": {
+              "label": "Street Address",
+              "placeholder": "Enter your street name"
+            },
+            "street_multiline_2": {
+              "label": "Additional Street Information",
+              "placeholder": "Apartment, suite, floor, building"
+            }
+          }
+        }
+      }
+    }
+  }
+});
+```
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Tip
+
+For multiline fields like street address, each line has its own field code. The first line uses the base field code (for example, `street`), and subsequent lines append `_multiline_N` where *N* is the line number (for example, `street_multiline_2` for the second line).
+
+## Stored payment methods (Payments)
+
+The PaymentMethods container and PaymentCard component use keys under Account.Payments for the section title, error messages, and per-card labels. When no saved methods exist, the empty state uses `EmptyList.Payments` in both `Account.minifiedView` and `Account.fullSizeView`, with the same default message in each view.
+
+| Key path                                            | Description                                                                  |
+| --------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `Account.Payments.containerTitle`                   | Section header for the stored payment methods list.                          |
+| `Account.Payments.loadError`                        | Heading shown when the list fails to load from GraphQL.                      |
+| `Account.Payments.removeError`                      | Heading shown when removing a token fails.                                   |
+| `Account.Payments.paymentCard.actionRemove`         | Label for the remove control on a card row.                                  |
+| `Account.Payments.paymentCard.cardEndingIn`         | Prefix before the masked card number (for example, “Credit card ending in”). |
+| `Account.Payments.paymentCard.expiredLabel`         | Text for the expired badge when applicable.                                  |
+| `Account.Payments.removePaymentModal.title`         | Confirmation modal title when removing a stored payment method.              |
+| `Account.Payments.removePaymentModal.description`   | Body text asking the shopper to confirm removal.                             |
+| `Account.Payments.removePaymentModal.actionCancel`  | Label for the control that closes the modal without deleting.                |
+| `Account.Payments.removePaymentModal.actionConfirm` | Label for the control that confirms removal and runs the delete.             |
+| `Account.minifiedView.EmptyList.Payments.message`   | Empty state copy in minified (dashboard) layouts.                            |
+| `Account.fullSizeView.EmptyList.Payments.message`   | Empty state copy on full-page account views.                                 |
+
+## Default keys and values
+
+Below are the default English (`en_US`) strings provided by the **User Account** drop-in:
+
+**en_US.json**
+
+```json
+{
+  "Account": {
+    "minifiedView": {
+      "CustomerInformation": {
+        "containerTitle": "Account settings",
+        "genderMale": "Male",
+        "genderFemale": "Female",
+        "changePassword": {
+          "passwordValidationMessage": {
+            "chartTwoSymbols": "Use characters and numbers or symbols",
+            "chartThreeSymbols": "Use characters, numbers and symbols",
+            "chartFourSymbols": "Use uppercase characters, lowercase characters, numbers and symbols",
+            "messageLengthPassword": "At least {minLength} characters long",
+            "passwordMismatch": "Passwords do not match. Please make sure both password fields are identical",
+            "incorrectCurrentPassword": "The current password you entered is incorrect. Please check and try again.",
+            "passwordUpdateMessage": "Your password has been updated"
+          },
+          "containerTitle": "Change password",
+          "currentPassword": {
+            "placeholder": "Password",
+            "floatingLabel": "Password"
+          },
+          "newPassword": {
+            "placeholder": "New Password",
+            "floatingLabel": "New Password"
+          },
+          "confirmPassword": {
+            "placeholder": "Confirm new password",
+            "floatingLabel": "Confirm new password"
+          },
+          "buttonSecondary": "Cancel",
+          "buttonPrimary": "Save"
+        },
+        "customerInformationCard": {
+          "buttonSecondary": "Change password",
+          "buttonSecondaryAriaLabel": "Change password for account",
+          "buttonPrimary": "Edit",
+          "buttonPrimaryAriaLabel": "Edit account details",
+          "accountCreation": "Account creation date"
+        },
+        "editCustomerInformation": {
+          "containerTitle": "Edit details",
+          "buttonSecondary": "Cancel",
+          "buttonPrimary": "Save",
+          "accountSuccess": "Your account information has been updated.",
+          "accountError": "Your account information has not been updated.",
+          "passwordField": {
+            "placeholder": "Password",
+            "floatingLabel": "Password"
+          }
+        }
+      },
+      "Addresses": {
+        "containerTitle": "Addresses",
+        "editAddressFormTitle": "Edit address",
+        "differentAddressFormTitle": "Deliver to new address",
+        "viewAllAddressesButton": "View address list",
+        "differentAddressButton": "Use a different address",
+        "ariaLabelAddressPicker": "form",
+        "addressCard": {
+          "actionRemove": "Remove",
+          "actionEdit": "Edit",
+          "cardLabelShipping": "Shipping",
+          "cardLabelBilling": "Billing",
+          "cardLabelDefaultShipping": "Default Shipping",
+          "cardLabelDefaultBilling": "Default Billing",
+          "defaultLabelText": "DEFAULT",
+          "ariaLabel": {
+            "editButton": {
+              "default": "Edit address",
+              "shipping": "Edit default shipping address",
+              "billing": "Edit default billing address",
+              "shippingAndBilling": "Edit address set as default for both shipping and billing"
+            },
+            "removeButton": {
+              "default": "Remove address",
+              "shipping": "Remove default shipping address",
+              "billing": "Remove default billing address",
+              "shippingAndBilling": "Remove address set as default for both shipping and billing"
+            }
+          }
+        },
+        "removeAddressModal": {
+          "title": "Remove address",
+          "description": "Are you sure you would like to remove this address?",
+          "actionCancel": "Cancel",
+          "actionConfirm": "Remove"
+        }
+      },
+      "OrdersList": {
+        "containerTitle": "Recent orders",
+        "viewAllOrdersButton": "View all orders",
+        "ariaLabelLink": "Redirect to full order information",
+        "dateOrderPlaced": "Date order placed",
+        "OrdersListCard": {
+          "orderNumber": "Order number:",
+          "itemsAmount": "items",
+          "carrier": "Carrier:",
+          "returns": "Return(s):",
+          "orderDate": "Placed on",
+          "placedByAdministrator": "Placed by an administrator"
+        },
+        "OrdersListSelectDate": {
+          "pastSixMonths": "Past 6 months",
+          "currentYear": "Current year",
+          "viewAll": "View all"
+        }
+      },
+      "EmptyList": {
+        "Addresses": {
+          "message": "No saved addresses"
+        },
+        "OrdersList": {
+          "message": "No orders"
+        },
+        "Payments": {
+          "message": "No saved payments"
+        }
+      }
+    },
+    "fullSizeView": {
+      "Addresses": {
+        "containerTitle": "Addresses",
+        "editAddressFormTitle": "Edit address",
+        "differentAddressFormTitle": "Deliver to new address",
+        "newAddressFormTitle": "Add address",
+        "addNewAddressButton": "Create new",
+        "differentAddressButton": "Use a different address",
+        "ariaLabelAddressPicker": "form",
+        "addressCard": {
+          "actionRemove": "Remove",
+          "actionEdit": "Edit",
+          "cardLabelShipping": "Shipping",
+          "cardLabelBilling": "Billing",
+          "cardLabelDefaultShipping": "Default Shipping",
+          "cardLabelDefaultBilling": "Default Billing",
+          "defaultLabelText": "DEFAULT",
+          "ariaLabel": {
+            "editButton": {
+              "default": "Edit address",
+              "shipping": "Edit default shipping address",
+              "billing": "Edit default billing address",
+              "shippingAndBilling": "Edit address set as default for both shipping and billing"
+            },
+            "removeButton": {
+              "default": "Remove address",
+              "shipping": "Remove default shipping address",
+              "billing": "Remove default billing address",
+              "shippingAndBilling": "Remove address set as default for both shipping and billing"
+            }
+          }
+        },
+        "removeAddressModal": {
+          "title": "Remove address",
+          "description": "Are you sure you would like to remove this address?",
+          "actionCancel": "Cancel",
+          "actionConfirm": "Remove"
+        }
+      },
+      "OrdersList": {
+        "containerTitle": "Your orders",
+        "ariaLabelLink": "Redirect to full order information",
+        "dateOrderPlaced": "Date order placed",
+        "OrdersListCard": {
+          "orderNumber": "Order number:",
+          "itemsAmount": "items",
+          "carrier": "Carrier:",
+          "returns": "Return(s):",
+          "orderDate": "Placed on",
+          "placedByAdministrator": "Placed by an administrator"
+        },
+        "OrdersListSelectDate": {
+          "pastSixMonths": "Past 6 months",
+          "currentYear": "Current year",
+          "viewAll": "View all"
+        },
+        "OrdersListSearch": {
+          "label": "Search by order number, product name, or SKU",
+          "placeholder": "Search orders",
+          "action": "Search orders",
+          "minimumLength": "Enter at least 3 characters.",
+          "error": "We couldn't load your orders. Please try again.",
+          "clear": "Clear search"
+        }
+      },
+      "EmptyList": {
+        "Addresses": {
+          "message": "No saved addresses"
+        },
+        "OrdersList": {
+          "message": "No orders"
+        },
+        "Payments": {
+          "message": "No saved payments"
+        }
+      }
+    },
+    "AddressForm": {
+      "formText": {
+        "secondaryButton": "Cancel",
+        "primaryButton": "Save",
+        "defaultShippingLabel": "Set as default shipping address",
+        "defaultBillingLabel": "Set as default billing address",
+        "b2bShippingTypeLabel": "Shipping Address",
+        "b2bBillingTypeLabel": "Billing Address",
+        "b2bIsDefaultLabel": "Set as default address",
+        "b2bIsDefaultShippingLabel": "Set as default shipping address",
+        "b2bIsDefaultBillingLabel": "Set as default billing address",
+        "saveAddressBook": "Save in address book"
+      },
+      "notifications": {
+        "noPermissionEditAddresses": "You don't have permission to edit addresses",
+        "noPermissionCreateAddresses": "You don't have permission to create addresses",
+        "firstCompanyAddressDefaultRequired": "For the first company address, choose one default type: shipping or billing.",
+        "companyAddressSingleDefaultType": "A company address cannot be default for both billing and shipping at the same time. Please select only one default type."
+      },
+      "fields": {
+        "street": {
+          "label": "Street Address",
+          "placeholder": "Enter your street address"
+        },
+        "street_multiline_2": {
+          "label": "House/Flat Number",
+          "placeholder": "Enter your house/flat number"
+        }
+      }
+    },
+    "FormText": {
+      "requiredFieldError": "This is a required field.",
+      "numericError": "Only numeric values are allowed.",
+      "alphaNumWithSpacesError": "Only alphanumeric characters and spaces are allowed.",
+      "alphaNumericError": "Only alphanumeric characters are allowed.",
+      "alphaError": "Only alphabetic characters are allowed.",
+      "emailError": "Please enter a valid email address.",
+      "dateError": "Please enter a valid date.",
+      "dateLengthError": "Date must be between {min} and {max}.",
+      "urlError": "Please enter a valid URL, e.g., http://www.adobe.com.",
+      "lengthTextError": "Text length must be between {min} and {max} characters."
+    },
+    "AddressValidation": {
+      "title": "Verify your address",
+      "subtitle": "To ensure accurate delivery, we suggest the changes highlighted below. Please choose which address you would like to use. If neither option is correct, edit your address.",
+      "suggestedAddress": "Suggested Address",
+      "originalAddress": "Original Address"
+    },
+    "sellerAssistedBuyingSettings": {
+      "checkboxLabel": "Enable seller assisted purchasing",
+      "checkboxTooltip": "This allows merchants to \"see what you see\" and take actions on your behalf in order to provide better assistance.",
+      "alertMessage": "Seller assisted purchasing is currently disabled. New sessions cannot be started.",
+      "featureDisabledMessage": "Seller assisted purchasing is unavailable. This feature has been disabled by the store administrator."
+    },
+    "sellerAssistedBuyingActivity": {
+      "tableHeaders": {
+        "action": "Action",
+        "date": "Date",
+        "details": "Details"
+      },
+      "actionTypes": {
+        "place_order": "Order Placed",
+        "add_to_cart": "Added to Cart",
+        "remove_from_cart": "Removed from Cart",
+        "remove_cart_item": "Cart Item Removed",
+        "update_qty": "Quantity Updated",
+        "apply_coupon": "Coupon Applied",
+        "remove_coupon": "Coupon Removed",
+        "update_address": "Address Updated",
+        "update_payment": "Payment Method Updated",
+        "update_shipping": "Shipping Method Updated",
+        "add_product_note": "Product Note Added",
+        "update_customer_info": "Customer Info Updated",
+        "save": "Saved"
+      },
+      "emptyStateMessage": "No administrator-assisted actions yet.",
+      "errorMessage": "Couldn't load administrator-assisted actions. Please try again later.",
+      "featureDisabledMessage": "Seller assisted activity log is unavailable. This feature has been disabled by the store administrator."
+    },
+    "Payments": {
+      "containerTitle": "Payments",
+      "loadError": "We couldn’t load your saved payment methods. Try again later.",
+      "removeError": "We couldn’t remove this payment method. Try again.",
+      "paymentCard": {
+        "actionRemove": "Remove",
+        "cardEndingIn": "Credit card ending in",
+        "expiredLabel": "Expired"
+      },
+      "removePaymentModal": {
+        "title": "Remove Payment Method",
+        "description": "Are you sure you would like to remove this payment method?",
+        "actionCancel": "Cancel",
+        "actionConfirm": "Remove"
+      }
+    },
+    "OrdersList": {
+      "loading": "Loading orders",
+      "loaded": "Orders loaded"
+    },
+    "Addresses": {
+      "loading": "Loading addresses",
+      "loaded": "Addresses loaded"
+    }
+  }
+}
+```
+
+## Seller-assisted buying keys
+
+The seller-assisted buying feature stores its text under `Account.sellerAssistedBuyingSettings` and `Account.sellerAssistedBuyingActivity`, shown in the default keys above. The `placedByAdministrator` key under `OrdersList.OrdersListCard` (in both `minifiedView` and `fullSizeView`) sets the order label for administrator-placed orders.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Tip
+
+The checkbox label and tooltip shown in the SignUp form and the `SellerAssistedBuyingSettings` container can also be set from the Admin at **Stores** > **Settings** > **Configuration** > **Customers** > **Login as Customer**. Admin-configured values take precedence over dictionary values for those fields. For the end-to-end flow, see [Seller-assisted buying](./seller-assisted-buying.md).
+
+[//]: # "Verified against adobe-commerce/storefront-account src/i18n/en_US.json (Account.sellerAssistedBuyingSettings, Account.sellerAssistedBuyingActivity, and OrdersListCard.placedByAdministrator under both minifiedView and fullSizeView)."

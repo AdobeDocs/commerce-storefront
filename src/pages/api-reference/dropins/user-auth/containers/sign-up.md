@@ -37,7 +37,7 @@ SignIn standard login container
 
 ## Seller-assisted buying consent
 
-When the seller-assisted buying feature is enabled at the store level, the SignUp form shows a remote shopping assistance consent checkbox. The checkbox label and tooltip come from the Admin configuration, and the form submits the consent value with the create-account mutation. Customize this section with the `RemoteShoppingAssistanceConsent` slot. See [User Auth slots](../slots.md#remoteshoppingassistanceconsent-slot) for the slot and [Seller-assisted buying](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/seller-assisted-buying/) for the end-to-end flow.
+When the seller-assisted buying feature is enabled at the store level, the SignUp form shows a remote shopping assistance consent checkbox. The checkbox label and tooltip come from the Admin configuration, and the form submits the consent value with the create-account mutation. Customize this section with the `RemoteShoppingAssistanceConsent` slot. See [User Auth slots](../slots.md#remoteshoppingassistanceconsent-slot) for the slot and [Seller-assisted buying](../../user-account/seller-assisted-buying.md) for the end-to-end flow.
 
 ![Sign-up form with remote shopping assistance consent checkbox](../../../images/3331b81b9b8c-SAB-SignUp.png)
 

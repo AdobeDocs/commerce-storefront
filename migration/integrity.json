@@ -1138,6 +1138,101 @@
       "errors": []
     },
     {
+      "page": "dropins/user-account/containers/address-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/address-validation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/addresses.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/customer-information.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/orders-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/payment-methods.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/seller-assisted-buying-activity.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/seller-assisted-buying-settings.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/containers/seller-assisted-buying.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/sidebar.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-account/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/user-auth/containers/auth-combine.mdx",
       "pass": true,
       "errors": []

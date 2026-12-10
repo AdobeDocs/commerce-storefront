@@ -93,7 +93,7 @@
       "devsite": "api-reference/dropins-b2b/company-management/company-address-book.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "147b113528015f71fbdf084bc16b6e2df9b58b8d7051d9740d3fd3c1d07b3174",
-      "outputHash": "08ffbcf7ee054737b2dff3702a8abd64be30594c142a120eca33a3429eefc014",
+      "outputHash": "9072f2a016ceb71f7864974915c2deb39112fe796fda3803e9c9d6a5d86bc475",
       "components": [
         "figure"
       ],
@@ -1950,7 +1950,7 @@
       "devsite": "api-reference/dropins/index.md",
       "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
       "sourceHash": "8943410a500dd34307dd1e1ec8b06e4535415416ac0f3845c1ea8e63c8447c0b",
-      "outputHash": "f46d24dc4394108fe4b3b49f20ef41589d61a33c25d04d93d67ed3646fa43e20",
+      "outputHash": "6c8d8b0e18be47998223aebac148197cb4e09315a77673b80707567c13bf7be9",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2787,6 +2787,313 @@
       "assetHashes": {}
     },
     {
+      "page": "dropins/user-account/containers/address-form.mdx",
+      "url": "/dropins/user-account/containers/address-form/",
+      "devsite": "api-reference/dropins/user-account/containers/address-form.md",
+      "sha": "e09eae5ae9013297eb9f053431dcfd0d63a7509d",
+      "sourceHash": "bcd269ea7b90dd793c848e9b2ddccdc661f5e8ea0e4edef81249430f6d2996dd",
+      "outputHash": "1a84c5e45c74e47280947c3da8f11450406d7ba890b8b3db3d34b1481419ba9e",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/ed3521b44fd4-address-form-container.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/ed3521b44fd4-address-form-container.png": "ed3521b44fd43bd92aa137f6ca396ca1ab578162693d1a4bf282bedca6ae7728"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/address-validation.mdx",
+      "url": "/dropins/user-account/containers/address-validation/",
+      "devsite": "api-reference/dropins/user-account/containers/address-validation.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "154613dc37e5d5c43c9e83d726eed87a98db9249aba15b4473dc121e9b63cf5a",
+      "outputHash": "ff71ef084b26914cb4e8eea7ff38bf3603cd918c22da312668b2cbfb40b5bab6",
+      "components": [
+        "OptionsTable"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/containers/addresses.mdx",
+      "url": "/dropins/user-account/containers/addresses/",
+      "devsite": "api-reference/dropins/user-account/containers/addresses.md",
+      "sha": "e09eae5ae9013297eb9f053431dcfd0d63a7509d",
+      "sourceHash": "5380c7c51c686399adb8056903c37f8b9a73435a330be5af9b736a9c698e6402",
+      "outputHash": "bb45c233d14b5b3ae023b672ba98a54d97fb3982e8da25b5f7f7399d47ca8d22",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/3aa34c77ca86-addresses-full-empty.png",
+        "api-reference/images/e4771a666c19-addresses-full-all.png",
+        "api-reference/images/9c591916f575-addresses-full-edit.png",
+        "api-reference/images/4b2a36ad57a6-addresses-minified-multiple.png",
+        "api-reference/images/b274ea1b05b5-addresses-selectable-selected.png",
+        "api-reference/images/2ae927548be7-addresses-selectable-new-address.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/3aa34c77ca86-addresses-full-empty.png": "3aa34c77ca868faa7f22b28aa51482e3833fd4de6227c0273dcd41438b189898",
+        "api-reference/images/e4771a666c19-addresses-full-all.png": "e4771a666c19e8e1c55837d458b7555e77dcef733b5be1b4466de0aa1b0ee7af",
+        "api-reference/images/9c591916f575-addresses-full-edit.png": "9c591916f5756344bdebc5571e6339c244d88f8ed2a78e392d5cfd580f00bfb9",
+        "api-reference/images/4b2a36ad57a6-addresses-minified-multiple.png": "4b2a36ad57a6bbfb34de9cb4a7032e865997d74706148a8dc03e011ea88497bf",
+        "api-reference/images/b274ea1b05b5-addresses-selectable-selected.png": "b274ea1b05b545563f764c9c0e83ca4322364c226d289668ba6d343284b7c6aa",
+        "api-reference/images/2ae927548be7-addresses-selectable-new-address.png": "2ae927548be7a847c056c068c28dac281a7016138ba4257823b6d6896e46db3c"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/customer-information.mdx",
+      "url": "/dropins/user-account/containers/customer-information/",
+      "devsite": "api-reference/dropins/user-account/containers/customer-information.md",
+      "sha": "b4947760618e8aa07404283dc263879e5ee77543",
+      "sourceHash": "3c854801116070bb4cb7a5ea57cd2fed47beb8666af152269a2105a2e9b32f9c",
+      "outputHash": "fc210b68a3f40c375287be29c85a1c7794489bf6c737f6d30d30bda4fe4e5d9d",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/56ca98b980bc-customer-info-default.png",
+        "api-reference/images/54826c0818aa-customer-info-edit.png",
+        "api-reference/images/b3f836f605dd-customer-info-edit-with-password.png",
+        "api-reference/images/7513fa6537c6-customer-info-change-password.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/56ca98b980bc-customer-info-default.png": "56ca98b980bc1a43c6d9292bb2e962300692ca59973434dd80ca9bff8e78be03",
+        "api-reference/images/54826c0818aa-customer-info-edit.png": "54826c0818aa46cdf5cb102ab1574610bd6e7d17649cc9bb5fd5ad87a4293745",
+        "api-reference/images/b3f836f605dd-customer-info-edit-with-password.png": "b3f836f605ddf7d2b01c8a1c3c3bd41aa442280c1e9d1019173c0b18ea8d66af",
+        "api-reference/images/7513fa6537c6-customer-info-change-password.png": "7513fa6537c643bd4d544a0a6004c7deb80ca4a22acf57dfd362032cd58df64a"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/index.mdx",
+      "url": "/dropins/user-account/containers/",
+      "devsite": "api-reference/dropins/user-account/containers/index.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "469893e23d97d6a020eadadc12faf1dc3dbe91ab90b19f8e88acc30690758182",
+      "outputHash": "17c75b90995b71b263318d437fbccdf8e27d9fa549e160fabcfabd7f3e76f625",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/containers/orders-list.mdx",
+      "url": "/dropins/user-account/containers/orders-list/",
+      "devsite": "api-reference/dropins/user-account/containers/orders-list.md",
+      "sha": "dd919852d24832997ddaf41de06abe3e71c9e078",
+      "sourceHash": "9e59dc06acde1fb23a71f36c3b4a24d18d457a7f20c6614cca19038f523551ec",
+      "outputHash": "b01cbb4454b9b5dd6c2899859957fb5b2f369168cdfcde4fb5f8ecf9c44fcfe0",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/e7038a20da34-orders-full-no-orders.png",
+        "api-reference/images/54826c0818aa-customer-info-edit.png",
+        "api-reference/images/9afe4674e75a-orders-minified-none.png",
+        "api-reference/images/3430fd455e14-orders-minified-multiple.png",
+        "api-reference/images/4276f824e4e2-SAB-OrdersList.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/e7038a20da34-orders-full-no-orders.png": "e7038a20da34943afb5fe2e6f923e2a1c681ca35bb39d012aebd9fba584a8f5a",
+        "api-reference/images/54826c0818aa-customer-info-edit.png": "54826c0818aa46cdf5cb102ab1574610bd6e7d17649cc9bb5fd5ad87a4293745",
+        "api-reference/images/9afe4674e75a-orders-minified-none.png": "9afe4674e75afb0f2b2b23d474c785ff84ee95bc3099fd2e2622cd508b7d85e8",
+        "api-reference/images/3430fd455e14-orders-minified-multiple.png": "3430fd455e1483e7bb2cea5505cc70d67c2363817fe34d7e6930896aa5203f33",
+        "api-reference/images/4276f824e4e2-SAB-OrdersList.png": "4276f824e4e29aaa6b0f1047d581cceb82fe2a2066273045ca61c80971f90427"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/payment-methods.mdx",
+      "url": "/dropins/user-account/containers/payment-methods/",
+      "devsite": "api-reference/dropins/user-account/containers/payment-methods.md",
+      "sha": "bf30e7730f35c8d1ae9d6a2a0e37d0383a5b5e26",
+      "sourceHash": "d43f4aa16262af8facdcb1d56a2b860f63581830dbc185a80cf292fa32d7b82f",
+      "outputHash": "08d90a68ab1903d170357d956bf8d5b0cb341ea41085bac21ee4c091215a71ac",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/d360c77ff48b-payment-methods-full.png",
+        "api-reference/images/4c3427bba0c6-payment-methods-minified.png",
+        "api-reference/images/7826f15602d6-remove-payment-confirmation-modal.png",
+        "api-reference/images/73e19608746c-remove-payment-confirmation-modal-minified.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/d360c77ff48b-payment-methods-full.png": "d360c77ff48bf6724d3e510d6aa9f984044d0e0e3224bcd39c3e17713ef88353",
+        "api-reference/images/4c3427bba0c6-payment-methods-minified.png": "4c3427bba0c6a3aab977e8498747f25ffaf62a6ba8cc781ca85ab116269c736d",
+        "api-reference/images/7826f15602d6-remove-payment-confirmation-modal.png": "7826f15602d69db4b29ae49364e2bed6ee6ef3736a4618d7df82a8ac76b599c2",
+        "api-reference/images/73e19608746c-remove-payment-confirmation-modal-minified.png": "73e19608746c250f6cef261a0e75c08832cc481e8628fa20d3007f2570b85a8f"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/seller-assisted-buying-activity.mdx",
+      "url": "/dropins/user-account/containers/seller-assisted-buying-activity/",
+      "devsite": "api-reference/dropins/user-account/containers/seller-assisted-buying-activity.md",
+      "sha": "148d797507db9c98e703d00dc5985e4d54f6f647",
+      "sourceHash": "2b504acac96b7e007b77813a09c0159715e5310baa119c6ea939aa753b3f38a3",
+      "outputHash": "c4f41612cd655a6983be3cfbb95fd14f0bf930f8848eab9211ebbc8b46e4abb3",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/c267710a85b4-SAB-log.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/c267710a85b4-SAB-log.png": "c267710a85b422321437d86dcfb0c24990fb7463e1b6429201d52db435c44dbe"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/seller-assisted-buying-settings.mdx",
+      "url": "/dropins/user-account/containers/seller-assisted-buying-settings/",
+      "devsite": "api-reference/dropins/user-account/containers/seller-assisted-buying-settings.md",
+      "sha": "148d797507db9c98e703d00dc5985e4d54f6f647",
+      "sourceHash": "1f40e9fc612eba3950c033ac60eeba25e7daa3cc8c65e26bba33fcde6c8c2269",
+      "outputHash": "ef6c6c69baaee91fcde62aedaa06328ce0d84d27e4e8b79a7e7878e733371c19",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/cfa4e41cc7dc-SAB-Settings.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/cfa4e41cc7dc-SAB-Settings.png": "cfa4e41cc7dc9a2443827e29d7e44ccea254a79533fde75200511f0cc887ced1"
+      }
+    },
+    {
+      "page": "dropins/user-account/containers/seller-assisted-buying.mdx",
+      "url": "/dropins/user-account/containers/seller-assisted-buying/",
+      "devsite": "api-reference/dropins/user-account/seller-assisted-buying.md",
+      "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
+      "sourceHash": "56557efc61f49040acb43f77c5f89fda1266e884a9ac947aa646cdc4a39dc77b",
+      "outputHash": "1224caf7f4d2407aea1f725ca403b0b158a6f5d0c846c4b4160fd0975d26056a",
+      "components": [
+        "Diagram",
+        "Term"
+      ],
+      "assets": [
+        "api-reference/images/2fad77ef2cb3-SAB-Boilerplate.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/2fad77ef2cb3-SAB-Boilerplate.png": "2fad77ef2cb3f99ce30ded005e43fc94392c9d9af7929845fd391393c2d94e3c"
+      }
+    },
+    {
+      "page": "dropins/user-account/dictionary.mdx",
+      "url": "/dropins/user-account/dictionary/",
+      "devsite": "api-reference/dropins/user-account/dictionary.md",
+      "sha": "e09eae5ae9013297eb9f053431dcfd0d63a7509d",
+      "sourceHash": "fe6cc023860d81b1ab3b2d84157078822dfbcd37ac086774fcb73690a1710715",
+      "outputHash": "894634afb68818e3d4199b0b9cdae9d753a56afb1c15dccc4419626dff4f56e7",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/events.mdx",
+      "url": "/dropins/user-account/events/",
+      "devsite": "api-reference/dropins/user-account/events.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "789397d705038c905f66e4dcc9420d981bd759177740dfee292e12ddb3729239",
+      "outputHash": "dbc765fedf07b38e8daccdd4fa50d8f67280e298d25a9125d00d463d9d5e559c",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/functions.mdx",
+      "url": "/dropins/user-account/functions/",
+      "devsite": "api-reference/dropins/user-account/functions.md",
+      "sha": "139aa28c8fae67be325059498160d311885ac963",
+      "sourceHash": "1c72f899dbd8535320c5c9f0af3ac729f1dc42afb69dcf9fdd3e7cfb29c74186",
+      "outputHash": "36e7571a73bf88caef1907dbd7a49f20345c047bba29ee8306d358fde83fdd95",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/index.mdx",
+      "url": "/dropins/user-account/",
+      "devsite": "api-reference/dropins/user-account/index.md",
+      "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
+      "sourceHash": "ab625c6065bf38cdb07710c9b0b47ad066ed9dfe22b55996be199c0a07fcd587",
+      "outputHash": "5aeb89c2a09b71d71aee05f1c377d4532461ff82bba254682d894095da6cf8e0",
+      "components": [
+        "Badge"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/initialization.mdx",
+      "url": "/dropins/user-account/initialization/",
+      "devsite": "api-reference/dropins/user-account/initialization.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "52d8fb8dc31d329a5d09d873feadc69d29516bea7886bc7932eacd6589f823f8",
+      "outputHash": "21076252984a7b68bc2344fd54cdafabd47b3c0291b3740217f7c1de37af8a1e",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/quick-start.mdx",
+      "url": "/dropins/user-account/quick-start/",
+      "devsite": "api-reference/dropins/user-account/quick-start.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "7322dca917147e2b93b892b562b72bf53550601d56f3861a2842c1b124acd780",
+      "outputHash": "a37ad2fda2c4cc5897c647e5b222a53ea6f95e53fee353722ba7f8930fdaa47e",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/sidebar.mdx",
+      "url": "/dropins/user-account/sidebar/",
+      "devsite": "api-reference/dropins/user-account/sidebar.md",
+      "sha": "710d918c47f3a8c9d017326af59817d07d9baf1e",
+      "sourceHash": "98193d5097683efc1e4225a7fdbde95b34e63db140f83ce671b13e2a1e41faad",
+      "outputHash": "fc8bf57037babf0c63dece3350be960b1070ce1f145bf2e1c7c0a4ba58539cbd",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/507ece09eb9b-sidebar-overview.png",
+        "api-reference/images/79ee6f2e287a-sidebar1.png",
+        "api-reference/images/9fc711a8be02-sidebar2.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/507ece09eb9b-sidebar-overview.png": "507ece09eb9b1362fbc822116432fe1c8781ec9e62c6624566f6383d9414d696",
+        "api-reference/images/79ee6f2e287a-sidebar1.png": "79ee6f2e287a9c1cfeb6aff64b0f1fddb6370b8d64ac07a2f23305917f97f096",
+        "api-reference/images/9fc711a8be02-sidebar2.png": "9fc711a8be024ed6e9005a1043eee72b0726a269baf027ad7dd90fa9d747d5d1"
+      }
+    },
+    {
+      "page": "dropins/user-account/slots.mdx",
+      "url": "/dropins/user-account/slots/",
+      "devsite": "api-reference/dropins/user-account/slots.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "3c807520b5b70ecbdb1239d50f9edfa35a58da319c4dc19b87d73454eb8e5e8e",
+      "outputHash": "dfc710b7e9e5c7d6f58df06955fc6f83a629e3c4188e9f5ac9121e0d94e97de6",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-account/styles.mdx",
+      "url": "/dropins/user-account/styles/",
+      "devsite": "api-reference/dropins/user-account/styles.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "86500624203af4dfb4b936260b652d51e5580ca962ed00a326feda67322c20d5",
+      "outputHash": "f7283809f3154886b21abb2d928cd9e566fc6908fe88d3bc156fcac463208073",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "dropins/user-auth/containers/auth-combine.mdx",
       "url": "/dropins/user-auth/containers/auth-combine/",
       "devsite": "api-reference/dropins/user-auth/containers/auth-combine.md",
@@ -2863,7 +3170,7 @@
       "devsite": "api-reference/dropins/user-auth/containers/sign-up.md",
       "sha": "ff16b24d7e4b7e22508acd5bbdea99163aad9406",
       "sourceHash": "8698143836e8e2483c45e873fbc31c91746df8ec668f62f245895b17f0ec1d9e",
-      "outputHash": "aded211c6e4713eef95fed3a405ece3c2367b918e939e2c5ccb390f5e0d8f8d7",
+      "outputHash": "5e59d9cf54e09c423fdcc0ec560ec2323f6c5e6206ea2b17f54270938d3c6107",
       "components": [
         "Diagram",
         "OptionsTable"
@@ -2954,7 +3261,7 @@
       "devsite": "api-reference/dropins/user-auth/index.md",
       "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
       "sourceHash": "6048df27afd400174a3125e7d947428735ba90f9f66e4a6ebd827f1034175b7f",
-      "outputHash": "ea6506c2db26ee76ad34a1020018246d6ee3764429d9bfcee3105eadd8b80c04",
+      "outputHash": "fe2d1bd1a52014c8ec9c8c5c891e44e545522950808bf6dfa165d2bcbd614ae0",
       "components": [
         "Badge"
       ],
@@ -3002,7 +3309,7 @@
       "devsite": "api-reference/dropins/user-auth/slots.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "cb588f7e01e365d65d87fec0f30f24c99d3cd0a4ce9efa7ca76c8c3b394f4520",
-      "outputHash": "eed7b7cf3945485018494594ce479dfb704e862a6087b70cbc07d08b169626d9",
+      "outputHash": "62efba8917bb64da4620fd02aac78781dae01ef48b5f0a7074df6864b2552cbf",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4473,7 +4780,7 @@
       "devsite": "releases/2025-08.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "1ff3b6ae8f69a2b065b1d810ae624a6be83362f10c328f7d8edb6c5531c5e334",
-      "outputHash": "ae2b91d5661f94dac0e456be845d6879efba63c95399d215cce0117fac21e37a",
+      "outputHash": "ca9b1f2a9822ca26e62680a7cf4d468832b4fe73e15ed6331229bb6347187879",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4484,7 +4791,7 @@
       "devsite": "releases/2025-10.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "4c03b932c95326eacd4ef01b523165dd0ba0331f08b3d9ef239933eaa8f15ef5",
-      "outputHash": "ee044f546426329fe4503c45096d5525a0c3f7378973800e13267698fd719e88",
+      "outputHash": "919a2e30fed80b761354e83f26448b24a2ddde1df4d005581f79822312ceddc0",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4495,7 +4802,7 @@
       "devsite": "releases/2026-01.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "f8c93300f85fd41517189db49dbe3e817feb800f6d90067ee0c48f428901f993",
-      "outputHash": "e6686c306b829db5c29a927653a8a3e5082c600bb916fb4e5c3edf7289a431d5",
+      "outputHash": "1c74092f43ab0facbd0acb50a4f6fcb29052d5a926a741a10ac6772852d9badd",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4506,7 +4813,7 @@
       "devsite": "releases/2026-02.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "c041d376759fb28b9d85f18e6e2e3a1714b39dca6be83438c4d58ea5d0d443d8",
-      "outputHash": "52699336b4885171172a31c5a18ecac9e67a716695615906ce8b2dca729ea16d",
+      "outputHash": "43982e039d2cce782e3edbb77a3ac997609ad7d520f7d611d1d205711ecd2afd",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4517,7 +4824,7 @@
       "devsite": "releases/2026-03.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "2584a319da579ae2b90728d2697ba98d5a49006fc08ab2dabfb774472f7860f1",
-      "outputHash": "8776da057f47033170254c624ada7b4f9cce9a1d1d0edcef3a8629659a75c800",
+      "outputHash": "9eeb659d2edbfdb4eaa461c7d5d557c9df0b0d25555fb862d051b6bbe1a45813",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4528,7 +4835,7 @@
       "devsite": "releases/2026-04.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "3dd869aad24d47bf09131396eb017e9ab6590c46c23c64042bcc575d7116bd04",
-      "outputHash": "57ab180c2e628f11db2865fec2f297775f6dacb321a502afe521d700a148c87c",
+      "outputHash": "8f23eeb8e9ab75814fcb6a2fc3d056a1b391378c466fd0657b4899a9a3daae0f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4539,7 +4846,7 @@
       "devsite": "releases/2026-06.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
-      "outputHash": "77fcee87a0ea1b6fd08ff0c6f21cda28be68cb550110b982011257a9c829c23a",
+      "outputHash": "a5b6c044c45ded5692a8071629777071ed2a3cca9bab58e3f89df8b3e02692ac",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4550,7 +4857,7 @@
       "devsite": "releases/2026-07.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
-      "outputHash": "f212e4aee00f5a50b3200ef7e698be6068b5998495d0ef30b4cc37640dd416e5",
+      "outputHash": "bc898a10e88448bbb484d2527d3eca0d2285a07db62f61c6e95bc113ae33ba37",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4561,7 +4868,7 @@
       "devsite": "releases/2026-09.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
-      "outputHash": "5ef8186edc29627480e90436834ceffc9aaba7cfc106c5879cce6ee17ecd1425",
+      "outputHash": "e7f97747cb04ec72dc0125576c2cfa6c2c65e4ff1810d1e8afe3fe44b61356c0",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4572,7 +4879,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "873a3bddb87220ae1e34e66b302770840ce2ed7e0dc8783affbe39067318db72",
+      "outputHash": "ef017ae66f90da28b082501985bf4deeabefdde17e278342ed5f4605f9c9a667",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4792,7 +5099,7 @@
       "devsite": "releases/changelog/user-account.md",
       "sha": "02d6d873731640ecd39a5bd7c75fd7f48e8ad69b",
       "sourceHash": "f8452e198f3c327e29b8968606bb42008e382e0a07fc516ae3bf0b8d50c26cc2",
-      "outputHash": "cd7a2c59bce19cda17bceab638c98b1837d103a3906f31770d35fbe2fde70bb7",
+      "outputHash": "e9a37dcbb0ff4a853456a6df85413c00eda4c6caab6bec869f5baf3c257f0280",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5127,7 +5434,7 @@
       "devsite": "developers/dropins/styling/index.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "92e5851048548715cdb8731623761d81678c3d0bf417d5618136045af6907b9c",
-      "outputHash": "21bd8ea4764a5dc4c0f85567fa387712bca838b7450655fc43879a6937e148a2",
+      "outputHash": "61e6a2c22bf5fca03b4cec65a5318b765b0391f7d1aa0e720ca484b656920e80",
       "components": [
         "Callouts",
         "ColorTokenList",

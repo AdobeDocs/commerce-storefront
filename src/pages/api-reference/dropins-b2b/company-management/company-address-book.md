@@ -24,7 +24,7 @@ The feature spans multiple components:
 | Area               | Component                                                                                                                         | What it controls                                                                                   |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | Company Management | [CompanyProfile container](./containers/company-profile.md)                                                                       | Company-level settings that enable shared addresses and optional one-time shipping addresses.      |
-| User Account       | [Addresses container](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/addresses/) | Buyer view and management of addresses when company address book is enabled.                       |
+| User Account       | [Addresses container](../../dropins/user-account/containers/addresses.md)                                                         | Buyer view and management of addresses when company address book is enabled.                       |
 | Checkout           | [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/) | Checkout address behavior when buyers choose a saved address or enter a one-time shipping address. |
 
 The Company Address Book feature is intended for organizations where addresses belong to the business rather than to individual buyers, such as warehouses, branch offices, and legal billing addresses.
@@ -188,7 +188,7 @@ The feature adds no new slot family. It reuses existing `Addresses` and `Company
 
 The sections above describe the feature as a whole. The rest of this page documents the two containers it changes, starting with the buyer-facing one.
 
-The `Addresses` container from the Account drop-in (`@dropins/storefront-account`) is the buyer-facing surface for the feature. Only the behavior that the company address book changes is described here. Everything else behaves as documented on the [Addresses container](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/addresses/) page.
+The `Addresses` container from the Account drop-in (`@dropins/storefront-account`) is the buyer-facing surface for the feature. Only the behavior that the company address book changes is described here. Everything else behaves as documented on the [Addresses container](../../dropins/user-account/containers/addresses.md) page.
 
 ![Addresses container rendering the company address book with company shipping and billing cards](../../images/9ce071c721bb-company-addresses-list.png)
 
@@ -293,7 +293,7 @@ accountProvider.render(Addresses, {
 
 ### Properties changed by the feature
 
-Only the properties whose behavior the company address book changes are listed here. The container's remaining properties are unaffected by the feature and are documented on the [Addresses container](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/addresses/) page.
+Only the properties whose behavior the company address book changes are listed here. The container's remaining properties are unaffected by the feature and are documented on the [Addresses container](../../dropins/user-account/containers/addresses.md) page.
 
 | Prop                     | Type                          | Default | Behavior with the feature                                                                                                                                                                                                                                                                                                                                                                                              |
 | ------------------------ | ----------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -390,5 +390,5 @@ Use this checklist before release:
 
 - [Company Management overview](./index.md)
 - [CompanyProfile container](./containers/company-profile.md)
-- [Addresses container](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/addresses/)
+- [Addresses container](../../dropins/user-account/containers/addresses.md)
 - [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/)

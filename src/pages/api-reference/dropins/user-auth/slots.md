@@ -201,7 +201,7 @@ await provider.render(SignUp, {
 
 ### RemoteShoppingAssistanceConsent slot
 
-The `RemoteShoppingAssistanceConsent` slot lets you customize the remote shopping assistance consent checkbox shown in the `SignUp` form. This slot belongs to the seller-assisted buying feature and renders only when seller-assisted buying is enabled at the store level. When the feature is disabled, the slot does not render. For the end-to-end flow and Admin setup, see [Seller-assisted buying](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/seller-assisted-buying/).
+The `RemoteShoppingAssistanceConsent` slot lets you customize the remote shopping assistance consent checkbox shown in the `SignUp` form. This slot belongs to the seller-assisted buying feature and renders only when seller-assisted buying is enabled at the store level. When the feature is disabled, the slot does not render. For the end-to-end flow and Admin setup, see [Seller-assisted buying](../user-account/seller-assisted-buying.md).
 
 #### Example
 
