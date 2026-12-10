@@ -15,7 +15,7 @@ See the [Instrument analytics events](https://experienceleague.adobe.com/en/tool
 
 ### Tip
 
-This page covers ACDL analytics events, a different system from the event bus used for drop-in-to-drop-in communication. For that system, see [Events](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) and [Common events reference](./common-events.md). For ACDL configuration and AEP forwarding, see [Analytics instrumentation](../production/instrumentation.md) and [Adobe Experience Platform](../production/adobe-experience-platform.md).
+This page covers ACDL analytics events, a different system from the event bus used for drop-in-to-drop-in communication. For that system, see [Events](../architecture/events.md) and [Common events reference](./common-events.md). For ACDL configuration and AEP forwarding, see [Analytics instrumentation](../production/instrumentation.md) and [Adobe Experience Platform](../production/adobe-experience-platform.md).
 
 ## How analytics events work
 
@@ -284,4 +284,4 @@ Trigger: Page load, when category results finish rendering
 
 - The contexts listed for each event are set in addition to the initial context from [Scripts](#scripts), which is required by every event.
 - `channelContext` is only required when instrumenting events for AEP collection.
-- These events are pushed to the ACDL (`window.adobeDataLayer`), not the drop-in event bus (`@dropins/tools/event-bus.js`). See [Events](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) for the distinction between the two systems.
+- These events are pushed to the ACDL (`window.adobeDataLayer`), not the drop-in event bus (`@dropins/tools/event-bus.js`). See [Events](../architecture/events.md) for the distinction between the two systems.

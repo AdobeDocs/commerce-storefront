@@ -12,7 +12,7 @@ The Event Bus provides a communication system for different parts of your applic
 
 ### Tip
 
-**New to event-driven architecture?** Learn about the [event system architecture and patterns](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) including the publish-subscribe pattern, event declarations, and best practices before diving into the API.
+**New to event-driven architecture?** Learn about the [event system architecture and patterns](../../../developers/architecture/events.md) including the publish-subscribe pattern, event declarations, and best practices before diving into the API.
 
 ## Import
 

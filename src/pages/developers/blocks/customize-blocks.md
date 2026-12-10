@@ -141,7 +141,7 @@ await provider.render(CartSummaryList, {
 
 #### Events
 
-Listen to and respond to drop-in events using the event bus. See [How drop-ins coordinate](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/drop-ins-on-a-page/) if you're not yet familiar with how the event bus works:
+Listen to and respond to drop-in events using the event bus. See [How drop-ins coordinate](../architecture/drop-ins-on-a-page.md) if you're not yet familiar with how the event bus works:
 
 ```javascript
 // Inside the decorate function for your block or at the module level

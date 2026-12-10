@@ -162,7 +162,7 @@ import { events } from '@dropins/tools/event-bus.js';
 events.emit('compare/products', { sku: 'MH01-XS-Black' });
 ```
 
-Choose your own event name for a block-to-block signal that no drop-in emits yet. See [Events](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) for the shared naming conventions.
+Choose your own event name for a block-to-block signal that no drop-in emits yet. See [Events](../architecture/events.md) for the shared naming conventions.
 
 ## Walkthrough: Product comparison
 

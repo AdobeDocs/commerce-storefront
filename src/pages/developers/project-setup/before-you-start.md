@@ -82,4 +82,4 @@ Choose the reference that matches your task:
 - [Create a storefront](../getting-started/create-storefront.md): Create a repository and starter content.
 - [Run your storefront locally](../getting-started/run-locally.md): Prepare local tools and start a preview.
 - [Make your first change](../getting-started/first-change.md): Practice editing and checking local code.
-- [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/): Trace page loading, drop-in communication, and Commerce services.
+- [Architecture](../architecture/index.md): Trace page loading, drop-in communication, and Commerce services.

@@ -96,7 +96,7 @@ If your team already has a configured storefront with working content, reuse it 
 
 ## Step-by-step
 
-Set up the repository and Code Sync first, then connect Commerce data, add Document Authoring content, and prepare for local development and security. Follow this order unless a note tells you to wait or skip. If a label or step is unfamiliar, use [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/) or [Prerequisites](../project-setup/before-you-start.md) for background.
+Set up the repository and Code Sync first, then connect Commerce data, add Document Authoring content, and prepare for local development and security. Follow this order unless a note tells you to wait or skip. If a label or step is unfamiliar, use [Architecture](../architecture/index.md) or [Prerequisites](../project-setup/before-you-start.md) for background.
 
 ### Create the site repository
 

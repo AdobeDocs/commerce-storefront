@@ -505,7 +505,7 @@ When drop-in updates introduce breaking changes:
 ## Resources
 
 - [Storefront Developer How-to](../getting-started/create-storefront.md): Comprehensive storefront setup page
-- [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/): Understanding the technical foundation
+- [Architecture](../architecture/index.md): Understanding the technical foundation
 - [Drop-in Components Documentation](../dropins/index.md): Detailed component reference pages
 - [B2B Drop-Ins](../../api-reference/dropins-b2b/index.md): B2B packages, containers, and initialization
 - [AEM Edge Delivery Services](https://www.aem.live/docs/): Core platform documentation

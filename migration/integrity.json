@@ -33,7 +33,27 @@
       "errors": []
     },
     {
+      "page": "architecture/commerce-services-and-backends.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "architecture/drop-ins-at-a-glance.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "architecture/drop-ins-on-a-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "architecture/how-a-page-loads.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "architecture/index.mdx",
       "pass": true,
       "errors": []
     },
@@ -1659,6 +1679,11 @@
     },
     {
       "page": "events/common-events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "events/events.mdx",
       "pass": true,
       "errors": []
     },
