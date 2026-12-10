@@ -38,6 +38,111 @@
       "errors": []
     },
     {
+      "page": "dropins-b2b/purchase-order/containers/approval-rule-details.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/approval-rule-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/approval-rules-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/company-purchase-orders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/customer-purchase-orders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/purchase-order-approval-flow.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/purchase-order-comment-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/purchase-order-comments-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/purchase-order-confirmation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/purchase-order-history-log.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/purchase-order-status.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/containers/require-approval-purchase-orders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/purchase-order/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/cart/containers/cart-summary-grid.mdx",
       "pass": true,
       "errors": []

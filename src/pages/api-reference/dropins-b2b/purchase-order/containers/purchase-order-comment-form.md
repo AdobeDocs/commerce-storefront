@@ -1,0 +1,38 @@
+---
+title: PurchaseOrderCommentForm Container
+description: Learn about the PurchaseOrderCommentForm container in the Purchase
+  Order drop-in.
+---
+
+# PurchaseOrderCommentForm Container
+
+Provides a form for adding comments to a purchase order with validation and submission handling.
+
+## Configuration
+
+The `PurchaseOrderCommentForm` container provides the following configuration options:
+
+| Parameter     | Type      | Req? | Description                                                                                                                                            |
+| ------------- | --------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `withHeader`  | `boolean` | No   | When true, displays the header section. Set to false when embedding the container within a layout that provides its own header.                        |
+| `withWrapper` | `boolean` | No   | When true, wraps the container in a styled wrapper. Set to false for custom styling or when the container is embedded within another styled component. |
+| `className`   | `string`  | No   | Additional CSS classes to apply to the container for custom styling.                                                                                   |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `PurchaseOrderCommentForm` container:
+
+```js
+import { render as provider } from '@dropins/storefront-purchase-order/render.js';
+import { PurchaseOrderCommentForm } from '@dropins/storefront-purchase-order/containers/PurchaseOrderCommentForm.js';
+
+await provider.render(PurchaseOrderCommentForm, {
+  withHeader: true,
+  withWrapper: true,
+  className: "Example Name",
+})(block);
+```

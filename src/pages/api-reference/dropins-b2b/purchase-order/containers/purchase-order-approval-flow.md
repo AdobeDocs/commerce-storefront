@@ -1,0 +1,38 @@
+---
+title: PurchaseOrderApprovalFlow Container
+description: Learn about the PurchaseOrderApprovalFlow container in the Purchase
+  Order drop-in.
+---
+
+# PurchaseOrderApprovalFlow Container
+
+Manages the approval workflow for a purchase order including approval actions and status updates.
+
+## Configuration
+
+The `PurchaseOrderApprovalFlow` container provides the following configuration options:
+
+| Parameter     | Type      | Req? | Description                                                                                                                                            |
+| ------------- | --------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `className`   | `string`  | No   | Additional CSS classes to apply to the container for custom styling.                                                                                   |
+| `withHeader`  | `boolean` | No   | When true, displays the header section. Set to false when embedding the container within a layout that provides its own header.                        |
+| `withWrapper` | `boolean` | No   | When true, wraps the container in a styled wrapper. Set to false for custom styling or when the container is embedded within another styled component. |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `PurchaseOrderApprovalFlow` container:
+
+```js
+import { render as provider } from '@dropins/storefront-purchase-order/render.js';
+import { PurchaseOrderApprovalFlow } from '@dropins/storefront-purchase-order/containers/PurchaseOrderApprovalFlow.js';
+
+await provider.render(PurchaseOrderApprovalFlow, {
+  className: "Example Name",
+  withHeader: true,
+  withWrapper: true,
+})(block);
+```
