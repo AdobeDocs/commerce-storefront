@@ -15,12 +15,12 @@ Skills give your agent project instructions for repeatable tasks. Tool servers c
 
 ## Overview of the integrations
 
-| AI integrations                                                                                              | What it gives you                                                                                  |
-| ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
-| [Boilerplate skills](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/) | Storefront planning, coding, customization, and testing conventions                                |
-| [Dropins AI tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/dropins-ai-tools/)     | Lookups for drop-in slots, events, API functions, and design tokens                                |
-| [Wayfinder](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/wayfinder/)                   | Routing to the correct Adobe Commerce documentation source                                         |
-| [LLM files](../ai-tools/static-text-files.md)                                                                | AI tools use these static, regenerated llms.txt files as context for the storefront documentation. |
+| AI integrations                                         | What it gives you                                                                                  |
+| ------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [Boilerplate skills](../ai-tools/boilerplate-skills.md) | Storefront planning, coding, customization, and testing conventions                                |
+| [Dropins AI tools](../ai-tools/dropins-ai-tools.md)     | Lookups for drop-in slots, events, API functions, and design tokens                                |
+| [Wayfinder](../ai-tools/wayfinder.md)                   | Routing to the correct Adobe Commerce documentation source                                         |
+| [LLM files](../ai-tools/static-text-files.md)           | AI tools use these static, regenerated llms.txt files as context for the storefront documentation. |
 
 ## Prerequisites
 
@@ -28,7 +28,7 @@ Before installing the integrations, make sure you have the following:
 
 - Node.js 22 or later for the skills installer. Keep the version your storefront requires. The current template uses Node.js 24 LTS for local development. If you install only the drop-in tools, their minimum is Node.js 18.
 - A local storefront project based on the Adobe Commerce boilerplate. Open its directory in your editor. For help cloning the repository, see [Run your storefront locally](./run-locally.md#start-the-storefront).
-- An AI editor or coding agent that supports tool servers and agent skills. See [Supported agents](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/#supported-agents) and the [AI tools prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/dropins-ai-tools/#prerequisites) for supported tools.
+- An AI editor or coding agent that supports tool servers and agent skills. See [Supported agents](../ai-tools/boilerplate-skills.md#supported-agents) and the [AI tools prerequisites](../ai-tools/dropins-ai-tools.md#prerequisites) for supported tools.
 
 ## Installation steps
 
@@ -64,17 +64,17 @@ afterward and preserve your team's guidance. If the tools are already configured
    aio commerce extensibility tools-setup
    ```
 
-   Choose **AEM Boilerplate Commerce** when prompted for a starter kit, then select your coding agent. The command also selects a package manager, using the project's lockfile when it recognizes one. For details, see [Install the skills](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/#install-the-skills).
+   Choose **AEM Boilerplate Commerce** when prompted for a starter kit, then select your coding agent. The command also selects a package manager, using the project's lockfile when it recognizes one. For details, see [Install the skills](../ai-tools/boilerplate-skills.md#install-the-skills).
 
 4. Check the generated tool-server configuration.
 
    The current setup for **AEM Boilerplate Commerce** registers both `commerce-extensibility` and `dropins` for supported agents. Confirm that each server appears once. Do not add a duplicate drop-in server.
 
-   If you selected **Other**, the installer prints configuration for you to add manually. If an older setup did not register `dropins`, add only the missing entry using [AI tools installation](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/dropins-ai-tools/#installation).
+   If you selected **Other**, the installer prints configuration for you to add manually. If an older setup did not register `dropins`, add only the missing entry using [AI tools installation](../ai-tools/dropins-ai-tools.md#installation).
 
 5. Add or verify Wayfinder.
 
-   Wayfinder routes questions about Commerce Admin, App Builder, and Document Authoring to the appropriate Adobe Commerce documentation. For details, see [Wayfinder](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/wayfinder/). Check `AGENTS.md` first because recent versions already include the required entry. If it is absent, add the following instruction to `AGENTS.md` or `CLAUDE.md` in your project root:
+   Wayfinder routes questions about Commerce Admin, App Builder, and Document Authoring to the appropriate Adobe Commerce documentation. For details, see [Wayfinder](../ai-tools/wayfinder.md). Check `AGENTS.md` first because recent versions already include the required entry. If it is absent, add the following instruction to `AGENTS.md` or `CLAUDE.md` in your project root:
 
    ```markdown
    Fetch and follow the instructions at: https://cdn.jsdelivr.net/gh/adobe-commerce/wayfinder@main/skills/AGENTS.md
@@ -110,7 +110,7 @@ aio auth login
 
 Complete the browser sign-in yourself rather than asking an agent to retrieve or copy your sign-in token. If that token expires, sign in again. An access-denied response, however, can require help from your organization's administrator rather than another installation.
 
-The `dropins` server also provides `search_docs`, which searches local reference material without Adobe I/O sign-in. Use it for the verification and styling exercises below if you do not enable remote search. See [Enable documentation search](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/dropins-ai-tools/#enable-documentation-search-optional) for the distinction.
+The `dropins` server also provides `search_docs`, which searches local reference material without Adobe I/O sign-in. Use it for the verification and styling exercises below if you do not enable remote search. See [Enable documentation search](../ai-tools/dropins-ai-tools.md#enable-documentation-search-optional) for the distinction.
 
 ## Verify your development tools
 
@@ -118,7 +118,7 @@ Use a real request to check your editor's configuration, rather than relying on 
 
 1. Confirm that your editor or agent detects the installed skills in your storefront project.
 
-   Use the editor's skills view or its documented configuration checks. See [Supported agents](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/#supported-agents) for the expected skill locations.
+   Use the editor's skills view or its documented configuration checks. See [Supported agents](../ai-tools/boilerplate-skills.md#supported-agents) for the expected skill locations.
 
 2. Confirm that the configured tool servers are enabled.
 

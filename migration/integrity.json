@@ -3,7 +3,17 @@
   "live": false,
   "pages": [
     {
+      "page": "ai/boilerplate-skills.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "ai/develop-with-ai.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "ai/dropins-ai-tools.mdx",
       "pass": true,
       "errors": []
     },
@@ -14,6 +24,11 @@
     },
     {
       "page": "ai/static-text-files.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "ai/wayfinder.mdx",
       "pass": true,
       "errors": []
     },

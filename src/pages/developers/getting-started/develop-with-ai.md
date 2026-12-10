@@ -145,7 +145,7 @@ allowing actions that change shared services.
 
 ## More help on this topic
 
-- [Boilerplate skills](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/) describes the project workflows available to your agent.
-- [AI tools for drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/dropins-ai-tools/) connects the agent to drop-in source information.
+- [Boilerplate skills](../ai-tools/boilerplate-skills.md) describes the project workflows available to your agent.
+- [AI tools for drop-ins](../ai-tools/dropins-ai-tools.md) connects the agent to drop-in source information.
 - [Default storefront stylesheet](https://github.com/hlxsites/aem-boilerplate-commerce/blob/main/styles/styles.css)
   shows the shared tokens and link and button rules.

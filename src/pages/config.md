@@ -19,9 +19,9 @@
         - [Install the AI tools](developers/getting-started/ai.md)
         - [Make a change with AI](developers/getting-started/develop-with-ai.md)
       - AI tools
-        - [Boilerplate skills](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/)
-        - [Dropins AI tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/dropins-ai-tools/)
-        - [Wayfinder](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/wayfinder/)
+        - [Boilerplate skills](developers/ai-tools/boilerplate-skills.md)
+        - [Dropins AI tools](developers/ai-tools/dropins-ai-tools.md)
+        - [Wayfinder](developers/ai-tools/wayfinder.md)
         - [LLM files](developers/ai-tools/static-text-files.md)
       - [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/)
         - [How a page loads](developers/architecture/how-a-page-loads.md)
