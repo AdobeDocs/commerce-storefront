@@ -174,4 +174,4 @@ analytics configuration. Do not remove the consent gate to restore
 pre-consent tracking.
 
 See the [launch checklist](../launch-checklist.md#consent-and-privacy) and
-[consent-gating migration guidance](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/#consent-gating-migration).
+[consent-gating migration guidance](../boilerplate/updates.md#consent-gating-migration).

@@ -45,7 +45,7 @@ Adding the AI tools for drop-ins or [Wayfinder](./wayfinder.md) does not automat
 Before installing the skills, make sure you have the following:
 
 - **Node.js 22 or later** — Required by the Commerce plugin installed in the next step.
-- **An Adobe Commerce boilerplate project** — The skills are designed for projects based on the [Adobe Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce). If you don't already have a boilerplate storefront, see [Boilerplate overview](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/) to create one.
+- **An Adobe Commerce boilerplate project** — The skills are designed for projects based on the [Adobe Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce). If you don't already have a boilerplate storefront, see [Boilerplate overview](../boilerplate/index.md) to create one.
 - **The Adobe I/O CLI and Commerce plugin** — Install both before continuing:
 
   ```bash

@@ -11,7 +11,7 @@ description: Learn about the deprecated monolithic ProductDetails container for
 
 ### Deprecated
 
-The monolithic `ProductDetails` container is deprecated. It is not used in the Commerce boilerplate. Do not use it for new work. Compose the smaller containers from the [containers overview](./index.md) instead. For slot-by-slot examples, see [ProductDetails (deprecated) slots](../slots.md#productdetails-deprecated-slots). For migration context, see [Product details page architectural evolution](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/#product-details-page-architectural-evolution).
+The monolithic `ProductDetails` container is deprecated. It is not used in the Commerce boilerplate. Do not use it for new work. Compose the smaller containers from the [containers overview](./index.md) instead. For slot-by-slot examples, see [ProductDetails (deprecated) slots](../slots.md#productdetails-deprecated-slots). For migration context, see [Product details page architectural evolution](../../../../developers/boilerplate/updates.md#product-details-page-architectural-evolution).
 
 The legacy `ProductDetails` container (deprecated) renders a full product details experience from one component. This topic lists configuration parameters and slot names for older integrations.
 

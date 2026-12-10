@@ -38,6 +38,21 @@
       "errors": []
     },
     {
+      "page": "boilerplate/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "boilerplate/universal-editor.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "boilerplate/updates.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "commerce-backend/aem-assets-configuration.mdx",
       "pass": true,
       "errors": []

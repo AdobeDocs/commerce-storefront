@@ -50,6 +50,6 @@ For current features and setup instructions, see [About Experience Workspace](ht
 
 - [Experience Workspace](./experience-workspace.md) — Enable the editor and find instructions for editing, previewing, and publishing.
 - [Universal Editor (deprecated)](./universal-editor.md) — Edit content in an existing Universal Editor project.
-- [Universal Editor for developers (deprecated)](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/universal-editor/) — Maintain block definitions in an existing Universal Editor project.
+- [Universal Editor for developers (deprecated)](../../../developers/boilerplate/universal-editor.md) — Maintain block definitions in an existing Universal Editor project.
 - [DA.live documentation](https://docs.da.live/) — Create and manage content in Document Authoring.
 - [How a page comes together](../content-model.md) — Understand which parts of a page authors and developers control.

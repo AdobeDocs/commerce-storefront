@@ -71,7 +71,7 @@ await provider.render(ProductAttributes, {
 
 ### Deprecated
 
-The monolithic `ProductDetails` container is deprecated. It is not used in the Commerce boilerplate. Do not use it for new work. Compose the smaller containers from the [containers overview](./containers/index.md) instead. This section is for legacy code only. For migration context, see [Product details page architectural evolution](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/#product-details-page-architectural-evolution).
+The monolithic `ProductDetails` container is deprecated. It is not used in the Commerce boilerplate. Do not use it for new work. Compose the smaller containers from the [containers overview](./containers/index.md) instead. This section is for legacy code only. For migration context, see [Product details page architectural evolution](../../../developers/boilerplate/updates.md#product-details-page-architectural-evolution).
 
 The slots for the `ProductDetails` container (deprecated) allow you to customize its appearance and behavior.
 
