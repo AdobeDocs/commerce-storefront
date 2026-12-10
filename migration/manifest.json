@@ -442,7 +442,7 @@
       "devsite": "api-reference/dropins-b2b/index.md",
       "sha": "95b6a1c327ae0926216a37b51796693ba5366aa6",
       "sourceHash": "2ae7834082691a136bf7519eefa989ab3a0b3a694880d5adc044e54eec36b91d",
-      "outputHash": "c94096f890e6f8b8c4e3ec6f23e1d72de5a550f71c0eec03a104c88f7d7db1e2",
+      "outputHash": "033aba02be46889d98e55a0d53a6143eea0fffc1012455deff3c5b1a1661ff3a",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -676,6 +676,180 @@
       "sha": "f3bba5f6fa4fd84d76c6c79026b670013d69b549",
       "sourceHash": "550f198e9a5005bda8d6d02ed912899319bd3e9f8db9ff9f8cca5b72f2777487",
       "outputHash": "8ff2af65e9a85481dc47ca246d1b81a73e097e8265f2ae4149f53215bb6f294a",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/containers/index.mdx",
+      "url": "/dropins-b2b/quick-order/containers/",
+      "devsite": "api-reference/dropins-b2b/quick-order/containers/index.md",
+      "sha": "e5f8f94a9814b3ed55c42cf606ba37780b479bd6",
+      "sourceHash": "c56cfe79b71d462b6ba0d511874a52650f485f091adb16481e57fb8009f52811",
+      "outputHash": "b5803f43134366035a59ba63e4dc8a0e2a0e60310ae6503b8e5e3b769d9a17b2",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/containers/quick-order-csv-upload.mdx",
+      "url": "/dropins-b2b/quick-order/containers/quick-order-csv-upload/",
+      "devsite": "api-reference/dropins-b2b/quick-order/containers/quick-order-csv-upload.md",
+      "sha": "c2e3a8c98c647ced02024886f5a91eb2bcec3722",
+      "sourceHash": "3bafce6bcb405a63e4bc39c76627f0ac9e183dedcf2c101a2611dc949027f40a",
+      "outputHash": "08bdc9df9460e5f6d69e88cfadfa80326f8886c0433a6a198f2f8301c0b7a8a1",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/e705cdd4c3de-quick-order-csv-upload.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/e705cdd4c3de-quick-order-csv-upload.png": "e705cdd4c3de262892e6f5fd6772fe1c7743109f87df04dc05d72b6f75d71579"
+      }
+    },
+    {
+      "page": "dropins-b2b/quick-order/containers/quick-order-items.mdx",
+      "url": "/dropins-b2b/quick-order/containers/quick-order-items/",
+      "devsite": "api-reference/dropins-b2b/quick-order/containers/quick-order-items.md",
+      "sha": "c2e3a8c98c647ced02024886f5a91eb2bcec3722",
+      "sourceHash": "c4b1dd6f7527b83382b08bbdfe3f83b59a658335b96b9de4b7672692dc5f136d",
+      "outputHash": "fe7ed4073600a6d3ec05a8e20bbe06c3541e2871fa7bf169ea2d914274cff9d7",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/de34309aa681-quick-order-items.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/de34309aa681-quick-order-items.png": "de34309aa681eef5821059353e25f36f13969571e75ce70aff227554fed712c0"
+      }
+    },
+    {
+      "page": "dropins-b2b/quick-order/containers/quick-order-multiple-sku.mdx",
+      "url": "/dropins-b2b/quick-order/containers/quick-order-multiple-sku/",
+      "devsite": "api-reference/dropins-b2b/quick-order/containers/quick-order-multiple-sku.md",
+      "sha": "e5f8f94a9814b3ed55c42cf606ba37780b479bd6",
+      "sourceHash": "07a7e7983717994d22e235f67578f8ec72e5c7148fb4221401fb9cfadcbbf47c",
+      "outputHash": "b5592a9f227c228fba1aab5afafa978c0453dfda0b72b7857f64ecfc31296c8e",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/0aabc49ff0f4-quick-order-multiple-sku.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/0aabc49ff0f4-quick-order-multiple-sku.png": "0aabc49ff0f4a14b4b1fb89a37810de1d6caafd699cef046dcf17ca40f77252c"
+      }
+    },
+    {
+      "page": "dropins-b2b/quick-order/containers/quick-order-variants-grid.mdx",
+      "url": "/dropins-b2b/quick-order/containers/quick-order-variants-grid/",
+      "devsite": "api-reference/dropins-b2b/quick-order/containers/quick-order-variants-grid.md",
+      "sha": "6c83a90bb33111ed2a2421424efb726bebcb24fa",
+      "sourceHash": "b1a909e5c49daf112907533ee48f79c04b32cbab76a44dacd9e37cd3c3958e9d",
+      "outputHash": "958db00b64db304c5de75cc03050f6d4e5418e8644cf3ef908223de0ae9b12c9",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/2a2901bf231f-quick-order-variants-grid.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/2a2901bf231f-quick-order-variants-grid.png": "2a2901bf231fdd3c74b5c6b751bda43c72a7da8ec7f9df106f89d673a9d46e83"
+      }
+    },
+    {
+      "page": "dropins-b2b/quick-order/dictionary.mdx",
+      "url": "/dropins-b2b/quick-order/dictionary/",
+      "devsite": "api-reference/dropins-b2b/quick-order/dictionary.md",
+      "sha": "c4c7aa462741c3e39b54b49b8376e4e5519b0c5a",
+      "sourceHash": "0a960cde5c0b83459701d0478eb504eff1f912541d87ec3dd762701b7f02a6c9",
+      "outputHash": "9eb930dde23aaaf64fecd41b5444cd191262fb76038974075117aab2e2f7abca",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/events.mdx",
+      "url": "/dropins-b2b/quick-order/events/",
+      "devsite": "api-reference/dropins-b2b/quick-order/events.md",
+      "sha": "8abac9326e4bf3510b85fbcecd5c7d22711f98fe",
+      "sourceHash": "402eb1223699349cdd032d47f79d1c91438406233d18b5d89df0e976bd943406",
+      "outputHash": "565a805c13f21ca4188fe0cd78deb1b970f32ccac8183950a93c05cd78e4b4bc",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/functions.mdx",
+      "url": "/dropins-b2b/quick-order/functions/",
+      "devsite": "api-reference/dropins-b2b/quick-order/functions.md",
+      "sha": "e0a63fffda793e8c968a4e37689c94116b169ca0",
+      "sourceHash": "e0eeab33e914f6abc73fd02fbc5b330800ec90c307330e5f6bc7c26ea511e3a0",
+      "outputHash": "14e37c53991bc2d85b43517c747b59a0955a80cb483ff4851a38d2801813fefc",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/index.mdx",
+      "url": "/dropins-b2b/quick-order/",
+      "devsite": "api-reference/dropins-b2b/quick-order/index.md",
+      "sha": "f102cfa2417c5133b1a8809332b28f22d058c8b7",
+      "sourceHash": "18e361da4d14939844207c40e3f44b933149e65c93b1e50310a880ba094130a9",
+      "outputHash": "bee3cbcdacffd204361daec2b21e553ede487aa5960c7d46a40d8e435c149b3b",
+      "components": [
+        "Badge",
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/67aa71b92528-quick-order-index.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/67aa71b92528-quick-order-index.png": "67aa71b92528bbda2304080d976ccea796031b0795b8259a122fdf7396d388ea"
+      }
+    },
+    {
+      "page": "dropins-b2b/quick-order/initialization.mdx",
+      "url": "/dropins-b2b/quick-order/initialization/",
+      "devsite": "api-reference/dropins-b2b/quick-order/initialization.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "5a6c9fd5fdd20df320f821b15e970bf89afb5b5ce6bfe948607cd0218b929acd",
+      "outputHash": "991330527644885d85699b8344fd1cf764d54e0f5c36e408ce3f4ea9708c27ed",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/quick-start.mdx",
+      "url": "/dropins-b2b/quick-order/quick-start/",
+      "devsite": "api-reference/dropins-b2b/quick-order/quick-start.md",
+      "sha": "f102cfa2417c5133b1a8809332b28f22d058c8b7",
+      "sourceHash": "cd8746beb9825a0a7db56d11fac0a5bf467f7172ec512c17c22a6fb78fff106c",
+      "outputHash": "fe753b546db3c5611317d0a457cd454628f87fa0d9969582e604bdf733ef51d9",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/slots.mdx",
+      "url": "/dropins-b2b/quick-order/slots/",
+      "devsite": "api-reference/dropins-b2b/quick-order/slots.md",
+      "sha": "241b7c78051e2500f029d61c43fffaa9487e6f33",
+      "sourceHash": "3613e4dca39458d91ee94fd18a118c1e8a33661ccfd908f81e104c22f7886bdf",
+      "outputHash": "51b29e3041d93b1eb957c7e79f137b5d93d710c5b16e26b5f6c6dbace07cd1a2",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/quick-order/styles.mdx",
+      "url": "/dropins-b2b/quick-order/styles/",
+      "devsite": "api-reference/dropins-b2b/quick-order/styles.md",
+      "sha": "f3bba5f6fa4fd84d76c6c79026b670013d69b549",
+      "sourceHash": "88f3853df9f2c5e5e9ed33ed721d0997ced1b4e746651aa9dc207fd1da4bb23d",
+      "outputHash": "4b6c2d08e273a0b7a39d06514ff7b01493f0b696de9ec2034f92806ab11504b8",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2514,7 +2688,7 @@
       "devsite": "releases/2026-03.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "2584a319da579ae2b90728d2697ba98d5a49006fc08ab2dabfb774472f7860f1",
-      "outputHash": "65e083dcf92da0c2fe6ea13970e40ad6a5a7cc8f85af1b3a62a3522401522c1f",
+      "outputHash": "2dad64f63432384fe5c70db532bca89bba7444177ca51185b38bbccee30797e1",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2525,7 +2699,7 @@
       "devsite": "releases/2026-04.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "3dd869aad24d47bf09131396eb017e9ab6590c46c23c64042bcc575d7116bd04",
-      "outputHash": "e9e7d737fa887db94a3fcea22ad90e27df459e046e48379d47b8e8431bbf80fc",
+      "outputHash": "98cb7045d2e8ca9b5aae35c1069738e9efbe1a61658d47d9d921f6340ae58b4d",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2536,7 +2710,7 @@
       "devsite": "releases/2026-06.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
-      "outputHash": "84a88deefe435c375ce9610eed644aaf95eb87aba505107f018a8ea5032ba9c1",
+      "outputHash": "211ccfc0279dde2b79b5416c448b874b3216630268c4cbe5666515e0d63cc973",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2547,7 +2721,7 @@
       "devsite": "releases/2026-07.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
-      "outputHash": "13db6e9050450e171125b5ff533add74a00a86d3c5db89481f106d2d941f3faa",
+      "outputHash": "cf6f41bc04decaf8a758f7ea58790000754e7f7a31e518e54c947c6743c50da7",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2558,7 +2732,7 @@
       "devsite": "releases/2026-09.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
-      "outputHash": "ee4c391c80fa1c67a1837d048b3c3783340d33d6e85019af025eb480cc994051",
+      "outputHash": "527be48b355195619bb027ab42bbe793c940b39d77394e7c76c18239e5e758f8",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2569,7 +2743,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "6beecaeedf52bde96083e45c4b00437054507fb885575a1564e8ee59e5f703a3",
+      "outputHash": "0eb56083c00824b98a86705bf633a729d68e52c1c945bd12aa5308b810f3904f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2734,7 +2908,7 @@
       "devsite": "releases/changelog/quick-order.md",
       "sha": "02d6d873731640ecd39a5bd7c75fd7f48e8ad69b",
       "sourceHash": "f7ec3dfe5deffdf772902bdaace214f89154d644ac8248342f2967a956a72243",
-      "outputHash": "567ed9eeaa4f7054d7e9157db7c0abacd55515b5aa9029891be8d8ed59d31e4c",
+      "outputHash": "8e923bb0d9c1c4bbdb712ade503b75fa93e93acb8dcb6cd61fddd50f809b1b21",
       "components": [],
       "assets": [],
       "assetHashes": {}

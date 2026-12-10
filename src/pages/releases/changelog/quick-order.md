@@ -53,7 +53,7 @@ March 24, 2026
 
 ## Quick Order v1.0.0
 
-**New Quick Order drop-in** for B2B bulk ordering. The [Quick Order](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/quick-order/) drop-in has been integrated into the boilerplate, enabling B2B users to add products in bulk to the cart by SKU or product name. It has feature parity with Luma Quick Order and Grid Ordering for configurable products ([#1125](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1125), [#1156](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1156)).
+**New Quick Order drop-in** for B2B bulk ordering. The [Quick Order](../../api-reference/dropins-b2b/quick-order/index.md) drop-in has been integrated into the boilerplate, enabling B2B users to add products in bulk to the cart by SKU or product name. It has feature parity with Luma Quick Order and Grid Ordering for configurable products ([#1125](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1125), [#1156](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1156)).
 
 - **Language definition merge fix** - User-provided `langDefinitions` passed to the initializer are now correctly merged with the drop-in's bundled defaults. Label and placeholder overrides take effect as expected.
 
