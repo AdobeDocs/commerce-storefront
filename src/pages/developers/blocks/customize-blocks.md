@@ -275,11 +275,11 @@ export default async function decorate(block) {
 
 Merchants can then configure the block in their documents:
 
-| Commerce Cart  |         |
-| -------------- | ------- |
-| custom-option  | premium |
-| max-items      | 5       |
-| enable-feature | true    |
+| Commerce Cart  |
+| -------------- |
+| custom-option  |
+| max-items      |
+| enable-feature |
 
 ### Customizing empty states
 
