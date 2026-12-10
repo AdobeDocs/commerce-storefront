@@ -1,0 +1,123 @@
+---
+title: Personalization Functions
+description: API functions provided by the Personalization drop-in for
+  programmatic control and customization.
+---
+
+# Personalization Functions
+
+The Personalization drop-in provides API functions that enable you to programmatically control behavior, fetch data, and integrate with Adobe Commerce backend services.
+
+| Function                                                | Description                                                                                                   |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| [`fetchPersonalizationData`](#fetchpersonalizationdata) | Request the customer groups, applied segments, and cart price rules from Adobe Commerce based on the cart ID. |
+| [`getPersonalizationData`](#getpersonalizationdata)     | Retrieves the saved personalization data from a cookie.                                                       |
+| [`getStoreConfig`](#getstoreconfig)                     | Returns information about the store configuration related to personalization.                                 |
+| [`savePersonalizationData`](#savepersonalizationdata)   | Saves the personalization data to a cookie for later retrieval.                                               |
+
+## fetchPersonalizationData
+
+The `fetchPersonalizationData` function can be used to request the customer groups, applied segments, and cart price rules from Adobe Commerce based on the cart ID.
+
+```ts
+const fetchPersonalizationData = async (
+  cartId: string
+): Promise<PersonalizationData | null>
+```
+
+| Parameter | Type     | Req? | Description                  |
+| --------- | -------- | ---- | ---------------------------- |
+| `cartId`  | `string` | Yes  | The ID of the shopping cart. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`PersonalizationData`](#personalizationdata) or `null`.
+
+## getPersonalizationData
+
+The `getPersonalizationData` function retrieves the saved personalization data from a cookie.
+
+```ts
+const getPersonalizationData = async (): PersonalizationData
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`PersonalizationData`](#personalizationdata).
+
+## getStoreConfig
+
+The `getStoreConfig` function returns information about the store configuration related to personalization.
+
+```ts
+const getStoreConfig = async (): Promise<StoreConfigModel | null>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`StoreConfigModel`](#storeconfigmodel) or `null`.
+
+## savePersonalizationData
+
+The `savePersonalizationData` function saves the personalization data to a cookie for later retrieval.
+
+```ts
+const savePersonalizationData = async (
+  data: PersonalizationData
+): Promise<void>
+```
+
+| Parameter | Type                  | Req? | Description                                                             |
+| --------- | --------------------- | ---- | ----------------------------------------------------------------------- |
+| `data`    | `PersonalizationData` | Yes  | Personalization data containing groups, segments, and cart price rules. |
+
+### Events
+
+Emits the `personalization/updated` event.
+
+Emits the **personalization-updated** event with the saved personalization data, including customer segments, groups, and cart price rules.
+
+### Returns
+
+Returns `void`.
+
+## Data Models
+
+The following data models are used by functions in this drop-in.
+
+### PersonalizationData
+
+The `PersonalizationData` object is returned by the following functions: [`fetchPersonalizationData`](#fetchpersonalizationdata), [`getPersonalizationData`](#getpersonalizationdata).
+
+```ts
+interface PersonalizationData {
+    segments: string[],
+    groups: string[],
+    cartRules: string[]
+}
+```
+
+### StoreConfigModel
+
+The `StoreConfigModel` object is returned by the following functions: [`getStoreConfig`](#getstoreconfig).
+
+```ts
+interface StoreConfigModel {
+  shareActiveSegments: boolean;
+  shareCustomerGroup: boolean;
+  shareAppliedCartRule: boolean;
+  customerAccessTokenLifetime: number;
+}
+```
