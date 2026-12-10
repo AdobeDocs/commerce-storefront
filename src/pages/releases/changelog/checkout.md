@@ -60,7 +60,7 @@ June 10, 2026
 
 **New features**
 
-- **`checkout/layout` extension hook**: Customize the checkout page structure — reorder, hide, move, group, or inject sections — without modifying the base block code. See [Extending the checkout drop-in](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/extending/) for usage details and the `custom-layout` example extension.
+- **`checkout/layout` extension hook**: Customize the checkout page structure — reorder, hide, move, group, or inject sections — without modifying the base block code. See [Extending the checkout drop-in](../../api-reference/dropins/checkout/extending.md) for usage details and the `custom-layout` example extension.
 
 [//]: # "checkout/layout extension hook: ([#318](https://github.com/adobe-commerce/storefront-checkout/pull/318))"
 
@@ -84,9 +84,9 @@ March 24, 2026
 
 The Checkout drop-in has been updated with the following changes:
 
-- **ShippingMethods** - A new `ShippingMethodItem` slot replaces the default radio/toggle UI per method while keeping selection wired to the API (`replaceWith`, `onSelect`, `onRender`). The slot context is `ShippingMethodItemContext` (`method`, `isSelected`, `onSelect`). The `busy` flag applies to the internal shipping-methods UI when updates or an estimate are pending, not to the slot context. See [Shipping methods](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/shipping-methods/) and [ShippingMethods slots](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/slots/#shippingmethods-slots).
+- **ShippingMethods** - A new `ShippingMethodItem` slot replaces the default radio/toggle UI per method while keeping selection wired to the API (`replaceWith`, `onSelect`, `onRender`). The slot context is `ShippingMethodItemContext` (`method`, `isSelected`, `onSelect`). The `busy` flag applies to the internal shipping-methods UI when updates or an estimate are pending, not to the slot context. See [Shipping methods](../../api-reference/dropins/checkout/containers/shipping-methods.md) and [ShippingMethods slots](../../api-reference/dropins/checkout/slots.md#shippingmethods-slots).
 
-- **estimateShippingMethods** - Extend the shipping estimate payload at build time using `ESTIMATE_SHIPPING_METHOD_FRAGMENT` and the `EstimateShippingModel` initializer. See [Extending the checkout drop-in](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/extending/).
+- **estimateShippingMethods** - Extend the shipping estimate payload at build time using `ESTIMATE_SHIPPING_METHOD_FRAGMENT` and the `EstimateShippingModel` initializer. See [Extending the checkout drop-in](../../api-reference/dropins/checkout/extending.md).
 
 [//]: # "ShippingMethods: (<Link href={\"https://github.com/adobe-commerce/storefront-checkout/pull/300\"} text={\"#300\"} />)"
 
@@ -219,14 +219,14 @@ June 25, 2025
 
 ## Checkout v2.0.0
 
-The **[`checkout drop-in component GraphQL API`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/extending/) has been extended** exposing new fragments:
+The **[`checkout drop-in component GraphQL API`](../../api-reference/dropins/checkout/extending.md) has been extended** exposing new fragments:
 
 - **`BILLING_CART_ADDRESS_FRAGMENT`**
 - **`SHIPPING_CART_ADDRESS_FRAGMENT`**
 - **`AVAILABLE_PAYMENT_METHOD_FRAGMENT`**
 - **`SELECTED_PAYMENT_METHOD_FRAGMENT`**
 
-The **[`Error Handling`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/error-handling/) has been implemented** in some containers (still work in progress):
+The **[`Error Handling`](../../api-reference/dropins/checkout/error-handling.md) has been implemented** in some containers (still work in progress):
 
 - **`BillToShippingAddress`**
 - **`LoginForm`**
@@ -235,13 +235,13 @@ The **[`Error Handling`](https://experienceleague.adobe.com/en/tools/commerce-st
 
 The **[`Event Handling`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) has been documented** within the list of events emitted and subscribed by the checkout drop-in component containers.
 
-A new **[`Active`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/) property has been added** for all containers: This property activates/deactivates the container.
+A new **[`Active`](../../api-reference/dropins/checkout/containers/index.md) property has been added** for all containers: This property activates/deactivates the container.
 
-A new **[`AutoSync`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/) property has been added** for some containers: This property allows the container to automatically synchronize its state changes with the backend.
+A new **[`AutoSync`](../../api-reference/dropins/checkout/containers/index.md) property has been added** for some containers: This property allows the container to automatically synchronize its state changes with the backend.
 
-A new **[`TitleProps`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/) interface has been created** to customize the title and header of some containers.
+A new **[`TitleProps`](../../api-reference/dropins/checkout/containers/index.md) interface has been created** to customize the title and header of some containers.
 
-The **[`BillToShippingAddress`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/bill-to-shipping-address/) container configuration structure has been modified.** A new property has been added to the `BillToShippingAddressProps` interface:
+The **[`BillToShippingAddress`](../../api-reference/dropins/checkout/containers/bill-to-shipping-address.md) container configuration structure has been modified.** A new property has been added to the `BillToShippingAddressProps` interface:
 
 - **`BillToShippingAddressProps.onCartSyncError` property added**: This property allows performing some actions if an error is thrown when the bill to shipping checkbox is checked.
 
@@ -253,7 +253,7 @@ Implemented an **error handling mechanism** for the `BillToShippingAddress` cont
 
 - In case the callback is not implemented, a fallback will be used, which consists of displaying an inline alert message.
 
-The **[`LoginForm`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/login-form/) container configuration structure has been modified.** New properties have been added to the `LoginFormProps` interface:
+The **[`LoginForm`](../../api-reference/dropins/checkout/containers/login-form.md) container configuration structure has been modified.** New properties have been added to the `LoginFormProps` interface:
 
 - **`LoginFormProps.displayHeadingContent` property added**: This property allows displaying the container heading content.
 
@@ -265,7 +265,7 @@ Additionally, the following properties have been added, extending the `TitleProp
 
 - **`LoginFormProps.slots.Title` property inherited**: This property allows customizing the container title.
 
-The **[`PaymentMethods`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/payment-methods/) container configuration structure has been modified.** Deprecated properties have been removed from the `PaymentMethodsProps` interface:
+The **[`PaymentMethods`](../../api-reference/dropins/checkout/containers/payment-methods.md) container configuration structure has been modified.** Deprecated properties have been removed from the `PaymentMethodsProps` interface:
 
 - **`PaymentMethodsProps.setOnChange` *deprecated* property removed**.
 
@@ -297,7 +297,7 @@ Implemented an **error handling mechanism** for the `PaymentMethods` container b
 
 - In case the callback is not implemented, a fallback will be used, which consists of displaying an inline alert message.
 
-The **[`ShippingMethods`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/shipping-methods/) container configuration structure has been modified.** A property has been removed from the `ShippingMethodsProps` interface:
+The **[`ShippingMethods`](../../api-reference/dropins/checkout/containers/shipping-methods.md) container configuration structure has been modified.** A property has been removed from the `ShippingMethodsProps` interface:
 
 - **`ShippingMethodsProps.preSelectedMethod` property removed**: This was an obsolete and unused property without business logic behind.
 
@@ -325,19 +325,19 @@ Implemented an **error handling mechanism** for the `ShippingMethods` container 
 
 - In case the callback is not implemented, a fallback will be used, which consists of displaying an inline alert message.
 
-The **[`TermsAndConditions`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/terms-and-conditions/) container is now visible** for both the anonymous and authenticated checkout processes.
+The **[`TermsAndConditions`](../../api-reference/dropins/checkout/containers/terms-and-conditions.md) container is now visible** for both the anonymous and authenticated checkout processes.
 
 March 6, 2025
 
 ## Checkout v1.3.0
 
-A new **[`TermsAndConditions`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/terms-and-conditions/) container has been added.**
+A new **[`TermsAndConditions`](../../api-reference/dropins/checkout/containers/terms-and-conditions.md) container has been added.**
 
 February 11, 2025
 
 ## Checkout v1.2.0
 
-The **[`PlaceOrder`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/place-order/) container configuration structure has been modified.** A new property has been added to the `PlaceOrderProps` interface:
+The **[`PlaceOrder`](../../api-reference/dropins/checkout/containers/place-order.md) container configuration structure has been modified.** A new property has been added to the `PlaceOrderProps` interface:
 
 - **`PlaceOrderProps.slots.Content` property added**: This property allows setting the container content based on the selected payment method. This addresses how to set the container content dynamically based on the selected payment method, instead of having to modify the text of the container by manipulating the DOM directly and detecting payment method selection by handling the PaymentMethods slot, which is not ideal for maintainability.
 
@@ -345,7 +345,7 @@ February 3, 2025
 
 ## Checkout v1.1.0
 
-The **[`PaymentMethods`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/containers/payment-methods/) container configuration structure has been modified.** The `PaymentMethodsProps` interface has been changed and some properties have been *deprecated* and replaced:
+The **[`PaymentMethods`](../../api-reference/dropins/checkout/containers/payment-methods.md) container configuration structure has been modified.** The `PaymentMethodsProps` interface has been changed and some properties have been *deprecated* and replaced:
 
 - **`PaymentMethodsProps.setOnChange` property _@deprecated_**: This property is *deprecated* and will be removed in future versions. It has been replaced by the following: `PaymentMethodsProps.slots.Methods.<payment-method-code>.setOnChange`.
 - **`PaymentMethodsProps.slots.Handlers` property _@deprecated_**: This property is *deprecated* and will be removed in future versions. It has been replaced by the following one: `PaymentMethodsProps.slots.Methods.<payment-method-code>.render`.
