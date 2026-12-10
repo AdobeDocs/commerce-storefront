@@ -10,14 +10,14 @@ The Payment Services drop-in uses the [event bus](https://experienceleague.adobe
 
 ## Events reference
 
-| Event                                                                                           | Direction | Description                                                                                                                                                                                                                                      |
-| ----------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [authenticated](#authenticated-listens)                                                         | Listens   | Fired by the [User Auth](../user-auth/events.md) drop-in when the user's authentication state changes. Used to determine whether the shopper is a guest customer.                                                                                |
-| [cart/data](#cartdata-listens)                                                                  | Listens   | Fired by the [Cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/events/) drop-in when cart data is available or changes. Used by various payment method containers to retrieve the cart ID and other cart data. |
-| [checkout/initialized](#checkoutinitialized-listens)                                            | Listens   | Fired by the [Checkout](../checkout/events.md) drop-in when the checkout page is first loaded. Used as a fallback by the `GooglePay` container when `checkout/updated` has not yet been received.                                                |
-| [checkout/updated](#checkoutupdated-listens)                                                    | Listens   | Fired by the [Checkout](../checkout/events.md) drop-in when the checkout state is updated. Read by the `GooglePay` container at button click time to determine the selected shipping method and billing address.                                 |
-| [payment-services/initialized/checkout](#payment-servicesinitializedcheckout-emits)             | Emits     | Emitted when the drop-in finishes initializing for the `CHECKOUT` location.                                                                                                                                                                      |
-| [payment-services/initialized/product-detail](#payment-servicesinitializedproduct-detail-emits) | Emits     | Emitted when the drop-in finishes initializing for the `PRODUCT_DETAIL` location.                                                                                                                                                                |
+| Event                                                                                           | Direction | Description                                                                                                                                                                                                      |
+| ----------------------------------------------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [authenticated](#authenticated-listens)                                                         | Listens   | Fired by the [User Auth](../user-auth/events.md) drop-in when the user's authentication state changes. Used to determine whether the shopper is a guest customer.                                                |
+| [cart/data](#cartdata-listens)                                                                  | Listens   | Fired by the [Cart](../cart/events.md) drop-in when cart data is available or changes. Used by various payment method containers to retrieve the cart ID and other cart data.                                    |
+| [checkout/initialized](#checkoutinitialized-listens)                                            | Listens   | Fired by the [Checkout](../checkout/events.md) drop-in when the checkout page is first loaded. Used as a fallback by the `GooglePay` container when `checkout/updated` has not yet been received.                |
+| [checkout/updated](#checkoutupdated-listens)                                                    | Listens   | Fired by the [Checkout](../checkout/events.md) drop-in when the checkout state is updated. Read by the `GooglePay` container at button click time to determine the selected shipping method and billing address. |
+| [payment-services/initialized/checkout](#payment-servicesinitializedcheckout-emits)             | Emits     | Emitted when the drop-in finishes initializing for the `CHECKOUT` location.                                                                                                                                      |
+| [payment-services/initialized/product-detail](#payment-servicesinitializedproduct-detail-emits) | Emits     | Emitted when the drop-in finishes initializing for the `PRODUCT_DETAIL` location.                                                                                                                                |
 
 ## Event details
 
@@ -49,7 +49,7 @@ events.on('authenticated', (isAuthenticated) => {
 
 ### `cart/data` (listens)
 
-Fired by the [Cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/events/#cartdata-emits-and-listens) drop-in when cart data is available or changes. Used by various payment method containers to retrieve the cart ID and other cart data at checkout. The event must have fired at least once with a non-null payload before the shopper initiates payment (for example, clicks a payment button).
+Fired by the [Cart](../cart/events.md#cartdata-emits-and-listens) drop-in when cart data is available or changes. Used by various payment method containers to retrieve the cart ID and other cart data at checkout. The event must have fired at least once with a non-null payload before the shopper initiates payment (for example, clicks a payment button).
 
 #### Event payload
 
@@ -57,7 +57,7 @@ Fired by the [Cart](https://experienceleague.adobe.com/en/tools/commerce-storefr
 CartModel | null
 ```
 
-See [`CartModel`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/events/#cartmodel) for the full type definition.
+See [`CartModel`](../cart/events.md#cartmodel) for the full type definition.
 
 #### Example
 

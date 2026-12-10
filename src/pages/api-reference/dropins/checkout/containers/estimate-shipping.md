@@ -8,7 +8,7 @@ description: Learn how the EstimateShipping container displays shipping costs
 
 The `EstimateShipping` container is designed to estimate and display shipping costs during the checkout process.
 
-This container is read-only, unlike the editable [`EstimateShipping`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/containers/estimate-shipping/) container in the cart drop-in component. Initially, it displays estimated shipping costs. After a customer provides a shipping address and selects a shipping method, it shows the actual shipping cost. This container is designed to be used as a slot within the `OrderSummary` container from the cart, where the estimated shipping information is displayed.
+This container is read-only, unlike the editable [`EstimateShipping`](../../cart/containers/estimate-shipping.md) container in the cart drop-in component. Initially, it displays estimated shipping costs. After a customer provides a shipping address and selects a shipping method, it shows the actual shipping cost. This container is designed to be used as a slot within the `OrderSummary` container from the cart, where the estimated shipping information is displayed.
 
 ## EstimateShipping configurations
 

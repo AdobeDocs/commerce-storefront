@@ -12,7 +12,7 @@ Customize drop-in components and your own custom blocks using the design token s
 
 Each drop-in has a dedicated styles page with practical customization examples. See the individual drop-in documentation:
 
-- [Cart styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/styles/)
+- [Cart styles](../../../api-reference/dropins/cart/styles.md)
 - [Checkout styles](../../../api-reference/dropins/checkout/styles.md)
 - [Order styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/order/styles/)
 - [Payment Services styles](../../../api-reference/dropins/payment-services/styles.md)

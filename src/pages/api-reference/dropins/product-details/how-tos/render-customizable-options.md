@@ -73,7 +73,7 @@ The container renders when either `selectable` or `shopperInput` contains option
 
 ## Next steps
 
-When a shopper selects a value, the container adds its encoded `custom-option/<optionId>/<valueId>` UID to the PDP configuration's `optionsUIDs`. Deselecting the value removes its UID. Read this configuration with [`getProductConfigurationValues`](../functions.md#getproductconfigurationvalues). The cart drop-in uses the same `optionsUIDs`, so no extra mapping is needed before calling [`addProductsToCart`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/functions/#addproductstocart).
+When a shopper selects a value, the container adds its encoded `custom-option/<optionId>/<valueId>` UID to the PDP configuration's `optionsUIDs`. Deselecting the value removes its UID. Read this configuration with [`getProductConfigurationValues`](../functions.md#getproductconfigurationvalues). The cart drop-in uses the same `optionsUIDs`, so no extra mapping is needed before calling [`addProductsToCart`](../../cart/functions.md#addproductstocart).
 
 Text, date, and time inputs update `enteredOptions` instead of `optionsUIDs`:
 
