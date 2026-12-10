@@ -568,6 +568,56 @@
       "errors": []
     },
     {
+      "page": "dropins/personalization/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/containers/targeted-block.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/personalization/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/product-details/containers/product-description.mdx",
       "pass": true,
       "errors": []

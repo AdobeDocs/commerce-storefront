@@ -1,0 +1,156 @@
+---
+title: Personalization Data & Events
+description: Learn about the events used by the Personalization and the data
+  available within the events.
+---
+
+# Personalization Data & Events
+
+The **Personalization** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+
+## Events reference
+
+[//]: # "EVENTS_TABLE_START"
+
+| Event                                                                | Direction         | Description                                                         |
+| -------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------- |
+| [cart/initialized](#cartinitialized-listens)                         | Listens           | Fired by Cart (`cart`) when the component completes initialization. |
+| [cart/updated](#cartupdated-listens)                                 | Listens           | Fired by Cart (`cart`) when the component state is updated.         |
+| [order/placed](#orderplaced-listens)                                 | Listens           | Fired by Order (`order`) when an order is placed.                   |
+| [personalization/updated](#personalizationupdated-emits-and-listens) | Emits and listens | Triggered when the component state is updated.                      |
+
+[//]: # "EVENTS_TABLE_END"
+
+## Event details
+
+The following sections provide detailed information about each event, including its direction, event payload, and usage examples.
+
+### `cart/initialized` (listens)
+
+Fired by Cart (`cart`) when the component completes initialization.
+
+#### Event payload
+
+```typescript
+CartModel | null
+```
+
+See [`CartModel`](#cartmodel) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('cart/initialized', (payload) => {
+  console.log('cart/initialized event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `cart/updated` (listens)
+
+Fired by Cart (`cart`) when the component state is updated.
+
+#### Event payload
+
+```typescript
+CartModel | null
+```
+
+See [`CartModel`](#cartmodel) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('cart/updated', (payload) => {
+  console.log('cart/updated event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `order/placed` (listens)
+
+Fired by Order (`order`) when an order is placed.
+
+#### Event payload
+
+```typescript
+OrderDataModel
+```
+
+See [`OrderDataModel`](#orderdatamodel) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('order/placed', (payload) => {
+  console.log('order/placed event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `personalization/updated` (emits and listens)
+
+Triggered when the component state is updated.
+
+#### Event payload
+
+```typescript
+PersonalizationData,
+'personalization/type-matched': string,
+'cart/initialized': CartModel | null
+```
+
+See [`PersonalizationData`](#personalizationdata), [`CartModel`](#cartmodel) for full type definitions.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('personalization/updated', (payload) => {
+  console.log('personalization/updated event received:', payload);
+  // Add your custom logic here
+});
+```
+
+## Data Models
+
+The following data models are used in event payloads for this drop-in.
+
+### CartModel
+
+Used in: [`cart/initialized`](#cartinitialized-listens), [`cart/updated`](#cartupdated-listens), [`personalization/updated`](#personalizationupdated-emits-and-listens).
+
+```ts
+interface CartModel {
+  id: string;
+}
+```
+
+### OrderDataModel
+
+Used in: [`order/placed`](#orderplaced-listens).
+
+```ts
+interface OrderDataModel {
+  id: string;
+}
+```
+
+### PersonalizationData
+
+Used in: [`personalization/updated`](#personalizationupdated-emits-and-listens).
+
+```ts
+interface PersonalizationData {
+    segments: string[],
+    groups: string[],
+    cartRules: string[]
+}
+```
