@@ -2,12 +2,34 @@
   "version": 1,
   "pages": [
     {
+      "page": "ai/develop-with-ai.mdx",
+      "url": "/ai/develop-with-ai/",
+      "devsite": "developers/getting-started/develop-with-ai.md",
+      "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
+      "sourceHash": "cef523a48365afb8949854a1d88ecc3ca02c763d7e8385c1bdc2ffd63c668a68",
+      "outputHash": "70759490d054a01cea7cf6729298af8403dadb747e4b26363b86491f794f39c8",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "ai/index.mdx",
+      "url": "/ai/",
+      "devsite": "developers/getting-started/ai.md",
+      "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
+      "sourceHash": "0a476a72f062454f613639c1c786b4e97faf7a8bca96f9b5175a8a1a2e22e234",
+      "outputHash": "2dcf18bd293768c73a4fe344f35655f2893249a2c10da992d66381aa1338053f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "ai/static-text-files.mdx",
       "url": "/ai/static-text-files/",
       "devsite": "developers/ai-tools/static-text-files.md",
       "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
       "sourceHash": "ab4320c7a2499de5dff4b9ee94249b99b6712308ecaf7f1bd867409d01c3aaef",
-      "outputHash": "378b6a05c7285daf1d17ada77e565bcb6870743a6a289de55703a0779c837bb4",
+      "outputHash": "934167982a360cbc5dd5c1a8070f7bb2afa9b42efbecd32e980fd74b4762d1d0",
       "components": [
         "TabItem",
         "Tabs"
@@ -3830,7 +3852,7 @@
       "devsite": "developers/getting-started/create-storefront.md",
       "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
       "sourceHash": "75f1d6b787ec7ac193a88722f3da5133b7efbd195518b5b4062c32bf271bc080",
-      "outputHash": "3107a83b3c1dd30df3627c5143fcdef98b130d217fbf85e0c02cd83dd48e3363",
+      "outputHash": "69a4e0eed2aa0afcf5c7e4d2d0226e8cb39e6338e6184a02a4572381b60d6dd2",
       "components": [
         "Callouts",
         "Diagram",
@@ -3856,12 +3878,23 @@
       }
     },
     {
+      "page": "get-started/first-change.mdx",
+      "url": "/get-started/first-change/",
+      "devsite": "developers/getting-started/first-change.md",
+      "sha": "269a19383709a45bc5cd322ad6459ca062bb1294",
+      "sourceHash": "6fd65c3ad2fa71e4b9d8fedc9bf95658c15872f36bdd865286c52cd63b7cedf5",
+      "outputHash": "4f524a654c01ff08015a985aab1d282ab0359ab627902e322fd87cae78172f23",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "get-started/index.mdx",
       "url": "/get-started/",
       "devsite": "developers/index.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "b01329f38f5bd0b13e613f4c0a04f6e4cd090dd8b408035e0a3ca7a73a2e6985",
-      "outputHash": "a595192d427a5cf0b07c371c5cd0e61e93499745cff51f91f35eeb9d49fa07df",
+      "outputHash": "9cd55fd5418b647229f94ec93a3c1cd91ad78f62cfb3a32c705f7d2f0f4bfe05",
       "components": [
         "Diagram"
       ],
@@ -3875,6 +3908,17 @@
         "developers/images/a0866a84bdfc-developer-page-anatomy.png": "a0866a84bdfc4ad8528c4e22c43b5c84b8c2754785a28708b9bfd5d0eac41d3d",
         "developers/images/6bcbbe4cda56-developer-what-you-own.png": "6bcbbe4cda5697cab448977fbab57f0996eb0e0d5eac58a75f65c85bf0549d20"
       }
+    },
+    {
+      "page": "get-started/run-locally.mdx",
+      "url": "/get-started/run-locally/",
+      "devsite": "developers/getting-started/run-locally.md",
+      "sha": "269a19383709a45bc5cd322ad6459ca062bb1294",
+      "sourceHash": "27c88384db116b2f4c670834000ffe268c4541b550a2a407368078b72912d1f2",
+      "outputHash": "591b5b90376174845113f768207843c99c8e6943309cfa3074753e7d30e984ef",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
     },
     {
       "page": "how-tos/create-commerce-page.mdx",

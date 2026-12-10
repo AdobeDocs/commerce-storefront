@@ -13,7 +13,7 @@ Static llms.txt files are regenerated on every new build of this site to give AI
 
 ### Already using the boilerplate with a capable agent?
 
-If your AI editor or coding agent supports MCP servers and agent skills, use [Install the AI tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/#installation-steps) instead. That setup provides source-backed drop-in information, documentation routing, and storefront development conventions. Adding this page's `llms.txt` link is unnecessary.
+If your AI editor or coding agent supports MCP servers and agent skills, use [Install the AI tools](../getting-started/ai.md#installation-steps) instead. That setup provides source-backed drop-in information, documentation routing, and storefront development conventions. Adding this page's `llms.txt` link is unnecessary.
 
 ## Available files
 

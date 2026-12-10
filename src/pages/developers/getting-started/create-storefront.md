@@ -9,11 +9,11 @@ description: Learn how to create an Adobe Commerce storefront project, connect
 
 Create a new storefront project with its own GitHub repository, Commerce connection, and starter content in Document Authoring on DA.live. Connect these parts so the project is ready for local development.
 
-If your team already has a configured storefront, [run it locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/) instead of repeating project setup. Use this procedure only to create or complete a storefront environment.
+If your team already has a configured storefront, [run it locally](./run-locally.md) instead of repeating project setup. Use this procedure only to create or complete a storefront environment.
 
 Before creating the project, confirm your backend type and access to its required services using the [backend requirements table](#which-backend-do-you-have). If Commerce data or services are missing, return to the backend checklist before treating it as a repository problem.
 
-[Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/) lists the accounts, permissions, and tools needed for project creation. For local tooling, content preview URLs, and verification, use [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/).
+[Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/) lists the accounts, permissions, and tools needed for project creation. For local tooling, content preview URLs, and verification, use [Run your storefront locally](./run-locally.md).
 
 You can return later for optional steps such as Sidekick and Experience Workspace.
 
@@ -80,7 +80,7 @@ The steps below apply to every backend unless a note says otherwise. Backend-spe
 
 Use a known product to confirm catalog synchronization. For Adobe Commerce Optimizer, check [Data Sync](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/data-sync). If the project uses Adobe Commerce Optimizer Connector, also review [Connector troubleshooting](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/troubleshooting/troubleshooting-scenarios). For Catalog Service or Live Search configurations, use [Data export validation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/discovery/data-export-validation/).
 
-If this Commerce project already has a working Edge Delivery storefront, reuse its repository and content source. Continue with [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/) rather than importing or recreating the project.
+If this Commerce project already has a working Edge Delivery storefront, reuse its repository and content source. Continue with [Run your storefront locally](./run-locally.md) rather than importing or recreating the project.
 
 ## Example site
 
@@ -92,7 +92,7 @@ To see what you can build from the same boilerplate, explore the CitiSignal demo
 
 Create the repository from the [Commerce boilerplate template](https://github.com/hlxsites/aem-boilerplate-commerce) and install the [AEM Code Sync app](https://github.com/apps/aem-code-sync) through your approved GitHub process. Then use Site Creator's **Use existing code repo (content only)** option in [Add content](#add-content).
 
-If your team already has a configured storefront with working content, reuse it and continue with [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/).
+If your team already has a configured storefront with working content, reuse it and continue with [Run your storefront locally](./run-locally.md).
 
 ## Step-by-step
 
@@ -243,7 +243,7 @@ Keep the repository URL, content preview URL, and selected Commerce environment 
 
 ## What's next
 
-Continue with [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/). It covers cloning or reusing the repository, installing dependencies, preparing drop-in assets, and starting the preview.
+Continue with [Run your storefront locally](./run-locally.md). It covers cloning or reusing the repository, installing dependencies, preparing drop-in assets, and starting the preview.
 
 For a new or changed Commerce connection, then complete [Verify your storefront setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/verify-setup/) for the shopping features in your project's agreed scope.
 
