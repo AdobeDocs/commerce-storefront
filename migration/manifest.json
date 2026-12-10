@@ -5057,6 +5057,39 @@
       }
     },
     {
+      "page": "package-archive/index.mdx",
+      "url": "/reference/storefront-compatibility/",
+      "devsite": "api-reference/package-archive/index.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "c0011817165dbb0cace6eb8f153fbf6debc14b87553acdeef73514a75da12ccc",
+      "outputHash": "73f7c900405a3b0e89b2b21d141f4c33ffd5b8d92b2223110a5fe8295b7a4b71",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "package-archive/v247.mdx",
+      "url": "/reference/storefront-compatibility/v247/",
+      "devsite": "api-reference/package-archive/v247.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "6caf9b4eb5d7c3c1a2fbd69689cea32cfdd2cd3d0271f7a0591d90d552b3c342",
+      "outputHash": "dd6721453a292159c6e7fca571c81b648087a8cedd5d1478c36c9042aa2f700a",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "package-archive/v248.mdx",
+      "url": "/reference/storefront-compatibility/v248/",
+      "devsite": "api-reference/package-archive/v248.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "00041de8f98849672d85796fe7a7fa227d9cb7abfeb9e8d5875f11ca313efb55",
+      "outputHash": "c6147478f7cdecb20a94683a6a2229a44e731c21dcf9a1d9dd170737fee18242",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "reference/dropins-ai-tools/index.mdx",
       "url": "/reference/dropins-ai-tools/",
       "devsite": "api-reference/dropins-ai-tools.md",
@@ -5073,7 +5106,7 @@
       "devsite": "api-reference/index.md",
       "sha": "bd65cbea963ed55a70990861e98b9102e36af96c",
       "sourceHash": "5347bd38e2d25df657a73b3a0823c3f1f1ac83230095db2519a857190dc5e901",
-      "outputHash": "1b62fae4b1479839c901c902095ae42e1a0e080a45c2633e14a9230f64051742",
+      "outputHash": "4b8fcde363df7b0638ace3586edcc31d38b7f067e2ef33df350b427d960eea10",
       "frontmatter": {
         "projectBlocks": "blocks/project-blocks.js"
       },
