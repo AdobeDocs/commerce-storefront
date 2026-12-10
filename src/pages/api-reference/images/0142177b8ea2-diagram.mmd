@@ -1,0 +1,17 @@
+sequenceDiagram
+  participant U as User
+  participant API as search() API
+  participant EB as Event Bus
+  participant SR as SearchResults<br/>(scope: "popover")
+  participant GQL as GraphQL API
+  %% Quick search
+  U->>API: search({phrase: "shirt"}, {scope: "popover"})
+  API->>GQL: request data from Catalog Services
+  GQL-->>API: return results
+  API->>EB: emit('search/loading', true, {scope: "popover"})
+  API->>EB: emit('search/result', { request, result }, {scope: "popover"})
+  API->>EB: emit('search/loading', false, {scope: "popover"})
+  
+  %% Only SearchResults receives events (scoped)
+  EB->>SR: search/loading<br/>search/result (scope: "popover")
+

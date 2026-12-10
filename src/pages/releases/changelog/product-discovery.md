@@ -152,6 +152,6 @@ June 25, 2025
 
 ## Product Discovery v1.1.0
 
-Initial release of the Product Discovery drop-in component, including accompanying [developer](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-discovery/) documentation.
+Initial release of the Product Discovery drop-in component, including accompanying [developer](../../api-reference/dropins/product-discovery/index.md) documentation.
 
 This component provides a variety of fully-customizable controls to showcase your products (according to your brand's aesthetics) and build interactive experiences that engage customers.

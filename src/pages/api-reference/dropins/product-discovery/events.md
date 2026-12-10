@@ -1,0 +1,136 @@
+---
+title: Product Discovery Data & Events
+description: Learn about the events used by the Product Discovery drop-in and
+  the data available within those events.
+---
+
+# Product Discovery Data & Events
+
+The **Product Discovery** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+
+## Events reference
+
+[//]: # "EVENTS_TABLE_START"
+
+| Event                                              | Direction         | Description                           |
+| -------------------------------------------------- | ----------------- | ------------------------------------- |
+| [search/error](#searcherror-emits-and-listens)     | Emits and listens | Triggered when an error occurs.       |
+| [search/loading](#searchloading-emits-and-listens) | Emits and listens | Triggered when loading state changes. |
+| [search/result](#searchresult-emits-and-listens)   | Emits and listens | Triggered when results are available. |
+
+[//]: # "EVENTS_TABLE_END"
+
+## Event details
+
+The following sections provide detailed information about each event, including its direction, event payload, and usage examples.
+
+### `search/error` (emits and listens)
+
+Emitted when an error occurs during search operations such as query execution or facet loading.
+
+#### Event payload
+
+```typescript
+string
+```
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('search/error', (payload) => {
+  console.log('search/error event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `search/loading` (emits and listens)
+
+Triggered when loading state changes.
+
+#### Event payload
+
+```typescript
+boolean
+```
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('search/loading', (payload) => {
+  console.log('search/loading event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `search/result` (emits and listens)
+
+Triggered when results are available.
+
+#### Event payload
+
+```typescript
+{
+  result: ProductSearchResult;
+  request: SearchVariables;
+}
+```
+
+See [`ProductSearchResult`](#productsearchresult) and [`SearchVariables`](#searchvariables) for full type definitions.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('search/result', (payload) => {
+  console.log('search/result event received:', payload);
+  // Add your custom logic here
+});
+```
+
+## Data Models
+
+The following data models are used in event payloads for this drop-in.
+
+### ProductSearchResult
+
+Used in: [`search/result`](#searchresult-emits-and-listens).
+
+```ts
+interface ProductSearchResult {
+  facets: SearchFacet[];
+  items: Product[];
+  pageInfo: {
+    currentPage: number;
+    totalPages: number;
+    totalItems: number;
+    pageSize: number;
+  };
+  suggestions?: string[];
+  totalCount: number;
+  metadata?: {
+    filterableAttributes: RefineOption[];
+    sortableAttributes: RefineOption[];
+  };
+}
+```
+
+### SearchVariables
+
+Used in: [`search/result`](#searchresult-emits-and-listens).
+
+```ts
+interface SearchVariables {
+  scope?: Scope;
+  phrase?: string;
+  filter?: SearchFilter[];
+  sort?: SortOrder[];
+  currentPage?: number;
+  pageSize?: number;
+  context?: SearchContext;
+}
+```
