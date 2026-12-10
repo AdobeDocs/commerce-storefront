@@ -623,6 +623,56 @@
       "errors": []
     },
     {
+      "page": "dropins/recommendations/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/containers/product-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/recommendations/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "get-started/create-storefront.mdx",
       "pass": true,
       "errors": []
