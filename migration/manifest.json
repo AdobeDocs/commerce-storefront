@@ -57,7 +57,7 @@
       "devsite": "developers/dropins/creating.md",
       "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
       "sourceHash": "11ab67abbc7f2b6261f6dc729eac687ca0dff64d48181c9e4490415ed202b710",
-      "outputHash": "2f1a67f2c91e54bc6ddb65f1c1be73a648da06b9f7204f219e2a363898ba58b6",
+      "outputHash": "f2852910701fefee6d55621d560ac5c5b70967803e9722a7b195eff9d1b27fe0",
       "components": [
         "Diagram",
         "ExternalLink",
@@ -5057,6 +5057,31 @@
       }
     },
     {
+      "page": "reference/dropins-ai-tools/index.mdx",
+      "url": "/reference/dropins-ai-tools/",
+      "devsite": "api-reference/dropins-ai-tools.md",
+      "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
+      "sourceHash": "3c720c207b187ac12ac8d85ad68042d523304021633df0a09995c3d718568d7d",
+      "outputHash": "4eb60f84e77d5a761dc6359924fd0aa845030621f6526166097453f2df921bb3",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "reference/index.mdx",
+      "url": "/reference/",
+      "devsite": "api-reference/index.md",
+      "sha": "bd65cbea963ed55a70990861e98b9102e36af96c",
+      "sourceHash": "5347bd38e2d25df657a73b3a0823c3f1f1ac83230095db2519a857190dc5e901",
+      "outputHash": "1b62fae4b1479839c901c902095ae42e1a0e080a45c2633e14a9230f64051742",
+      "frontmatter": {
+        "projectBlocks": "blocks/project-blocks.js"
+      },
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "releases/2024-12.mdx",
       "url": "/releases/2024-12/",
       "devsite": "releases/2024-12.md",
@@ -5464,6 +5489,17 @@
       "assetHashes": {}
     },
     {
+      "page": "sdk/cli.mdx",
+      "url": "/sdk/cli/",
+      "devsite": "api-reference/sdk/cli.md",
+      "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
+      "sourceHash": "c828b4f6b3f10246a84e90fdd041ad730139cfc0e5f6976ccc08d131327d3b3d",
+      "outputHash": "0ba6693a1640aaf2a9362c9c6059b55234540580185d6ab329bb986e733d9a3f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "sdk/components/divider.mdx",
       "url": "/sdk/components/divider/",
       "devsite": "api-reference/sdk/components/divider.md",
@@ -5703,6 +5739,20 @@
       "outputHash": "250201285012db82e3df70678264546172522b3990f79a62e514da056af527c1",
       "components": [
         "IFrame"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/index.mdx",
+      "url": "/sdk/",
+      "devsite": "api-reference/sdk/index.md",
+      "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
+      "sourceHash": "2c7c1acf24b0e3ea57e455d129e950d4e345ae193a9fc1b37d8127a46125f8b9",
+      "outputHash": "e2cfeb0a94a04a1c7abb89197865ed7c8d52b77fe84d0247d72e835d29245347",
+      "components": [
+        "CardGrid",
+        "LinkCard"
       ],
       "assets": [],
       "assetHashes": {}
