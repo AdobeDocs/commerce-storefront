@@ -8,7 +8,7 @@ description: Configure the ProductDescription container for the product details
 
 The `ProductDescription` container displays the detailed description of a product on the product details page.
 
-The container receives initial product data during [initialization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-details/initialization/) to preload the component and, being event-driven, updates with data emitted to `pdp/data` within the event scope.
+The container receives initial product data during [initialization](../initialization.md) to preload the component and, being event-driven, updates with data emitted to `pdp/data` within the event scope.
 
 ## ProductDescription configurations
 

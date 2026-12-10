@@ -1,0 +1,333 @@
+---
+title: Product Details Functions
+description: API functions provided by the Product Details drop-in for
+  programmatic control and customization.
+---
+
+# Product Details Functions
+
+The Product Details drop-in provides API functions that enable you to programmatically control behavior, fetch data, and integrate with Adobe Commerce backend services.
+
+| Function                                                          | Description                                                                       |
+| ----------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| [`fetchProductData`](#fetchproductdata)                           | Fetches product data for a given SKU.                                             |
+| [`getFetchedProductData`](#getfetchedproductdata)                 | Returns previously fetched product data from cache.                               |
+| [`getProductConfigurationValues`](#getproductconfigurationvalues) | Returns the current product configuration values.                                 |
+| [`getProductData`](#getproductdata)                               | Returns the product data for a given product SKU.                                 |
+| [`getProductsData`](#getproductsdata)                             | Fetches multiple products by SKUs with optional per-product option configuration. |
+| [`getRefinedProduct`](#getrefinedproduct)                         | Returns refined product data with specific options selected.                      |
+| [`isCustomOptionUID`](#iscustomoptionuid)                         | Checks whether an encoded option UID identifies a custom product option.          |
+| [`isProductConfigurationValid`](#isproductconfigurationvalid)     | Checks if the current product configuration is valid.                             |
+| [`setProductConfigurationValid`](#setproductconfigurationvalid)   | Sets a callback to be called when product configuration validity changes.         |
+| [`setProductConfigurationValues`](#setproductconfigurationvalues) | Sets a callback to be called when product configuration values change.            |
+
+## fetchProductData
+
+The `fetchProductData` function fetches product data for a given SKU. It can fetch either simple product data or refined product data with selected options.
+
+```ts
+const fetchProductData = async (
+  sku: string,
+  options?: Options
+): Promise<any>
+```
+
+| Parameter | Type      | Req? | Description                                                                                                                                                                                                                                                                  |
+| --------- | --------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `sku`     | `string`  | Yes  | The SKU (Stock Keeping Unit) of the product to fetch.                                                                                                                                                                                                                        |
+| `options` | `Options` | No   | Optional configuration including \`anchors\` (anchor options), \`optionsUIDs\` (selected option IDs), \`preselectFirstOption\` (whether to preselect first option), \`isBundle\` (whether product is a bundle), and \`skipTransform\` (whether to skip data transformation). |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getFetchedProductData
+
+The `getFetchedProductData` function returns previously fetched product data from cache.
+
+```ts
+const getFetchedProductData = async (
+  { scope, }: { scope?: string } = {}
+): Promise<ProductModel | null>
+```
+
+| Parameter | Type                 | Req? | Description                                                                                  |
+| --------- | -------------------- | ---- | -------------------------------------------------------------------------------------------- |
+| `options` | `{ scope?: string }` | No   | Optional configuration. Use `scope` to identify the PDP instance when using scoped contexts. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`ProductModel`](#productmodel) or `null`.
+
+## getProductConfigurationValues
+
+The `getProductConfigurationValues` function returns the current product configuration values.
+
+```ts
+const getProductConfigurationValues = (
+  { scope, }: { scope?: string } = {}
+): ValuesModel | null
+```
+
+| Parameter | Type                 | Req? | Description                                                                                  |
+| --------- | -------------------- | ---- | -------------------------------------------------------------------------------------------- |
+| `options` | `{ scope?: string }` | No   | Optional configuration. Use `scope` to identify the PDP instance when using scoped contexts. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`ValuesModel`](#valuesmodel) or `null`.
+
+## getProductData
+
+The `getProductData` function returns the product data for a given product SKU. It fetches data from Adobe Commerce and optionally preselects the first available option. The function calls the [products](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/products/) query.
+
+```ts
+const getProductData = async (
+  sku: string,
+  options?: { preselectFirstOption?: boolean; optionsUIDs?: string[]; },
+  raw?: boolean
+): Promise<ProductModel | null>
+```
+
+| Parameter              | Type       | Req? | Description                                                                              |
+| ---------------------- | ---------- | ---- | ---------------------------------------------------------------------------------------- |
+| `sku`                  | `string`   | Yes  | The SKU (Stock Keeping Unit) of the product to fetch.                                    |
+| `preselectFirstOption` | `boolean`  | No   | Whether to automatically preselect the first available option for configurable products. |
+| `optionsUIDs`          | `string[]` | No   | An array of option UIDs to preselect for the product.                                    |
+| `raw`                  | `boolean`  | No   | Whether to return raw GraphQL data without transformation.                               |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`ProductModel`](#productmodel) or `null`.
+
+## getProductsData
+
+The `getProductsData` function fetches multiple products by their SKUs in a single request. Each item can include optional configuration such as selected option UIDs and a flag to pre-select the first available option. Useful for bulk product data retrieval, such as in Quick Order or product list pages.
+
+```ts
+const getProductsData = async (
+  items: ProductDataItem[],
+  raw?: boolean
+): Promise<ProductModel[] | null>
+```
+
+| Parameter | Type                | Req? | Description                                                                                                                                                                                                                        |
+| --------- | ------------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `items`   | `ProductDataItem[]` | Yes  | An array of product request objects. Each object must include a `sku` and optionally `optionsUIDs` (array of selected option UIDs) and `preselectFirstOption` (boolean to auto-select the first available option for each swatch). |
+| `raw`     | `boolean`           | No   | When `true`, returns the raw GraphQL response without transformation. Defaults to `false`.                                                                                                                                         |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns an array of [`ProductModel`](#productmodel) objects or `null` when no products are found or the input is empty.
+
+## getRefinedProduct
+
+The `getRefinedProduct` function returns refined product data with specific options selected. This is used for configurable products where options have been chosen. The function calls the [refineProduct](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/refine-product) query.
+
+For configurable products, the returned [`ProductModel`](#productmodel) always keeps the parent product’s `name` and `sku`. When refinement resolves to a simple variant (`SimpleProductView`), the model also includes `variantSku` and `variantName` for that variant so you can display or forward the child SKU and title (for example from the [`ProductHeader`](./containers/product-header.md) container).
+
+```ts
+const getRefinedProduct = async (
+  sku: string,
+  optionUIDs: string[],
+  anchorOptions?: string[],
+  raw?: boolean
+): Promise<ProductModel | null>
+```
+
+| Parameter       | Type       | Req? | Description                                                |
+| --------------- | ---------- | ---- | ---------------------------------------------------------- |
+| `sku`           | `string`   | Yes  | The SKU (Stock Keeping Unit) of the product to fetch.      |
+| `optionUIDs`    | `string[]` | Yes  | An array of option UIDs representing the selected variant. |
+| `anchorOptions` | `string[]` | No   | Anchor options for the product selection.                  |
+| `raw`           | `boolean`  | No   | Whether to return raw GraphQL data without transformation. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`ProductModel`](#productmodel) or `null`.
+
+## isCustomOptionUID
+
+Checks whether a base64-encoded option UID identifies a custom product option. Use this function to distinguish custom option selections from configurable product selections.
+
+```ts
+function isCustomOptionUID(uid: string): boolean
+```
+
+| Parameter | Type     | Req? | Description                               |
+| --------- | -------- | ---- | ----------------------------------------- |
+| `uid`     | `string` | Yes  | Base64-encoded product option identifier. |
+
+Returns `true` when the decoded value starts with `custom-option/`. Returns `false` for other prefixes or values that cannot be decoded. This function does not make a network request or emit drop-in events.
+
+### Example
+
+```js
+import { isCustomOptionUID } from '@dropins/storefront-pdp/api.js';
+
+const customOptionUid = btoa('custom-option/2/5');
+const configurableOptionUid = btoa('configurable/193/23');
+
+console.log(isCustomOptionUID(customOptionUid));
+console.log(isCustomOptionUID(configurableOptionUid));
+```
+
+The first call returns `true`; the second returns `false`. The example encodes two option identifiers to show how the function distinguishes their prefixes.
+
+## isProductConfigurationValid
+
+The `isProductConfigurationValid` function checks if the current product configuration is valid.
+
+```ts
+const isProductConfigurationValid = async (
+  { scope, }: { scope?: string } = {}
+): boolean | null
+```
+
+| Parameter | Type                 | Req? | Description                                                                                  |
+| --------- | -------------------- | ---- | -------------------------------------------------------------------------------------------- |
+| `options` | `{ scope?: string }` | No   | Optional configuration. Use `scope` to identify the PDP instance when using scoped contexts. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `boolean | null`.
+
+## setProductConfigurationValid
+
+The `setProductConfigurationValid` function sets a callback to be called when product configuration validity changes.
+
+```ts
+const setProductConfigurationValid = async (
+  callback: (prev: boolean) => boolean,
+  options?: { scope?: string }
+): any
+```
+
+| Parameter  | Type            | Req? | Description                                                                         |
+| ---------- | --------------- | ---- | ----------------------------------------------------------------------------------- |
+| `callback` | `prev: boolean` | No   | A callback function that receives the validity status of the product configuration. |
+
+### Events
+
+Emits the [`pdp/valid`](./events.md#pdpvalid-emits) event.
+
+### Returns
+
+Returns `void`.
+
+## setProductConfigurationValues
+
+The `setProductConfigurationValues` function sets a callback to be called when product configuration values change.
+
+```ts
+const setProductConfigurationValues = async (
+  callback: (prev: ValuesModel) => ValuesModel,
+  options?: { scope?: string }
+): any
+```
+
+| Parameter  | Type                | Req? | Description                                                                 |
+| ---------- | ------------------- | ---- | --------------------------------------------------------------------------- |
+| `callback` | `prev: ValuesModel` | No   | A callback function that receives the updated product configuration values. |
+
+### Events
+
+Emits the [`pdp/values`](./events.md#pdpvalues-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## Data Models
+
+The following data models are used by functions in this drop-in.
+
+### ProductModel
+
+The `ProductModel` object is returned by the following functions: [`getFetchedProductData`](#getfetchedproductdata), [`getProductData`](#getproductdata), [`getRefinedProduct`](#getrefinedproduct).
+
+```ts
+interface ProductModel {
+  name: string;
+  sku: string;
+  isBundle: boolean;
+  addToCartAllowed: boolean;
+  inStock: boolean | null;
+  shortDescription?: string;
+  metaDescription?: string;
+  metaKeyword?: string;
+  metaTitle?: string;
+  description?: string;
+  images?: Image[];
+  videos?: Video[];
+  prices: Prices;
+  attributes?: Attribute[];
+  options?: Option[];
+  optionUIDs?: string[];
+  url?: string;
+  urlKey?: string;
+  externalId?: string;
+  externalParentId?: string;
+  variantSku?: string;
+  variantName?: string;
+  productType?: ProductType | undefined;
+}
+```
+
+### Video
+
+The `Video` interface defines the shape of a product video object returned as part of the `ProductModel`.
+
+```ts
+interface Video {
+  url: string;
+  title?: string;
+  description?: string;
+  preview?: {
+    url: string;
+    label?: string;
+    roles?: string[];
+  };
+}
+```
+
+### ValuesModel
+
+The `ValuesModel` object is returned by the following functions: [`getProductConfigurationValues`](#getproductconfigurationvalues).
+
+```ts
+interface ValuesModel {
+  sku: string;
+  quantity: number;
+  optionsUIDs?: string[];
+  enteredOptions?: Array<{ uid: string; value: string }>;
+}
+```
