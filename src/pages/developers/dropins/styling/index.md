@@ -19,7 +19,7 @@ Each drop-in has a dedicated styles page with practical customization examples. 
 - [Personalization styles](../../../api-reference/dropins/personalization/styles.md)
 - [Product Details styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-details/styles/)
 - [Product Discovery styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-discovery/styles/)
-- [Recommendations styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/recommendations/styles/)
+- [Recommendations styles](../../../api-reference/dropins/recommendations/styles.md)
 - [User Account styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/styles/)
 - [User Auth styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-auth/styles/)
 - [Wishlist styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/styles/)

@@ -48,7 +48,7 @@ June 10, 2026
 
 **New features**
 
-- **`currentProduct` prop on `ProductList`**: The [`ProductList`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/recommendations/containers/product-list/) container now accepts a `currentProduct` prop (`{ sku, price }`) that the storefront reads from the ACDL `productContext.pricing` event. When provided, the drop-in uses the `GetRecommendationsByUnitIdsWithCurrentProduct` GraphQL query so recommendation units update automatically on variant selection without a page reload. Falls back to the base query when the prop is absent for full backward compatibility. The standalone `currentSku` prop is deprecated — use `currentProduct.sku` instead ([#1244](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1244)).
+- **`currentProduct` prop on `ProductList`**: The [`ProductList`](../../api-reference/dropins/recommendations/containers/product-list.md) container now accepts a `currentProduct` prop (`{ sku, price }`) that the storefront reads from the ACDL `productContext.pricing` event. When provided, the drop-in uses the `GetRecommendationsByUnitIdsWithCurrentProduct` GraphQL query so recommendation units update automatically on variant selection without a page reload. Falls back to the base query when the prop is absent for full backward compatibility. The standalone `currentSku` prop is deprecated — use `currentProduct.sku` instead ([#1244](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1244)).
 - **`inStock` flag in item context**: The `inStock` field is now included in `PRODUCTS_VIEW_FRAGMENT` and the `Item` interface, letting integrators read `ctx.item.inStock` from slot context to disable or hide Add to Cart for out-of-stock recommended products.
 
 [//]: # "currentProduct prop on ProductList: [#37](https://github.com/adobe-commerce/storefront-recommendations/pull/37)"
@@ -125,4 +125,4 @@ June 25, 2025
 
 ## Product Recommendations v1.0.0
 
-Initial release of the Product Recommendations drop-in component, including accompanying [developer](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/recommendations/) and [merchant](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/) documentation.
+Initial release of the Product Recommendations drop-in component, including accompanying [developer](../../api-reference/dropins/recommendations/index.md) and [merchant](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/) documentation.

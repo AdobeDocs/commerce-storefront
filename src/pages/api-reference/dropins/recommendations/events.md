@@ -1,0 +1,68 @@
+---
+title: Recommendations Data & Events
+description: Learn about the events used by the Recommendations drop-in and the
+  data available within those events.
+---
+
+# Recommendations Data & Events
+
+The **Recommendations** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+
+## Events reference
+
+[//]: # "EVENTS_TABLE_START"
+
+| Event                                                          | Direction         | Description                                  |
+| -------------------------------------------------------------- | ----------------- | -------------------------------------------- |
+| [recommendations/data](#recommendationsdata-emits-and-listens) | Emits and listens | Triggered when data is available or changes. |
+
+[//]: # "EVENTS_TABLE_END"
+
+## Event details
+
+The following sections provide detailed information about each event, including its direction, event payload, and usage examples.
+
+### `recommendations/data` (emits and listens)
+
+Emitted when product recommendations are loaded. This includes recommended products based on user behavior, cart contents, or product associations.
+
+#### Event payload
+
+```typescript
+RecommendationUnitModel[] | null
+```
+
+See [`RecommendationUnitModel`](#recommendationunitmodel) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('recommendations/data', (payload) => {
+  console.log('recommendations/data event received:', payload);
+  // Add your custom logic here
+});
+```
+
+## Data Models
+
+The following data models are used in event payloads for this drop-in.
+
+### RecommendationUnitModel
+
+Used in: [`recommendations/data`](#recommendationsdata-emits-and-listens).
+
+```ts
+interface RecommendationUnitModel {
+  displayOrder: number;
+  pageType: PageType;
+  title: string;
+  items: Item[];
+  totalProducts: number;
+  typeId: string;
+  unitId: string;
+  unitName: string;
+  label: string;
+}
+```
