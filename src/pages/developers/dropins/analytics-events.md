@@ -9,7 +9,7 @@ description: Reference for the Adobe Client Data Layer (ACDL) analytics event
 
 When you substitute a drop-in with a custom block, that block no longer automatically emits the [Adobe Client Data Layer (ACDL)](../production/instrumentation.md#adobe-client-data-layer-acdl) events the drop-in would have sent. This reference describes how the analytics event lifecycle works and lists the events each drop-in emits, so your custom implementation can reproduce them.
 
-See the [Instrument analytics events](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-analytics-events/) tutorial for step-by-step guidance.
+See the [Instrument analytics events](../../how-tos/instrument-analytics-events.md) tutorial for step-by-step guidance.
 
 <InlineAlert slots="heading, text1" variant="info" />
 

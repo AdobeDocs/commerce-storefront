@@ -59,4 +59,4 @@ Transform your address verification service output to `CustomerAddressesModel` f
 
 ## Example
 
-For a complete walkthrough, see the [Validate a saved address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-address/) how-to.
+For a complete walkthrough, see the [Validate a saved address](../../../../how-tos/validate-address.md) how-to.

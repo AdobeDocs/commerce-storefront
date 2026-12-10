@@ -67,7 +67,7 @@ This check covers static storefront configuration. It does not confirm that the 
 
 The Edge Delivery Services redirect sheet handles most migration-time URL changes: removing `.html` suffixes, restructuring content paths, and remapping product URLs after a replatform. Create the redirect list as a spreadsheet called `redirects` in the root of your project folder. Each row maps a source path to a destination URL or path. Preview changes before publishing so stakeholders can verify them on the `.page` preview site.
 
-The redirect sheet matches URL paths only. The `Source` column accepts a relative path, so query parameters are not part of the match. It cannot target individual search terms like `/search?q=running`. For that use case, see the [search redirects how-to](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/search-redirects/). For CDN-level wildcard redirects, see [CDN configuration](../../configuration/content-delivery-network.md).
+The redirect sheet matches URL paths only. The `Source` column accepts a relative path, so query parameters are not part of the match. It cannot target individual search terms like `/search?q=running`. For that use case, see the [search redirects how-to](../../../how-tos/search-redirects.md). For CDN-level wildcard redirects, see [CDN configuration](../../configuration/content-delivery-network.md).
 
 If you are migrating from Adobe Commerce on Cloud (PaaS) to Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer, PaaS URL rewrites (Marketing > SEO & Search > URL Rewrites) don't transfer automatically. Add any active ones as rows in the EDS redirect sheet.
 

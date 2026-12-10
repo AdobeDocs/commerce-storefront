@@ -26,7 +26,7 @@ In the Commerce boilerplate, those controls live in your product-details block: 
 
 Use that composition pattern together with the Product Details event bus:
 
-- Add to Cart — Your block owns the button and wires it to cart logic and `pdp/data` / `pdp/valid` (see [Notify Me CTA](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/notify-me-cta/) for the same mount pattern when stock changes the label).
+- Add to Cart — Your block owns the button and wires it to cart logic and `pdp/data` / `pdp/valid` (see [Notify Me CTA](../../../how-tos/notify-me-cta.md) for the same mount pattern when stock changes the label).
 - Add to Wishlist — Initialize the Wishlist drop-in, then render [`WishlistToggle`](../wishlist/containers/wishlist-toggle.md) into a second mount point (for example, the wishlist `div` next to the cart `div` in the layout). Subscribe to `pdp/data` so the `product` you pass into `WishlistToggle` updates when the shopper changes configurable options.
 
 For wishlist setup and imports, start at [Wishlist quick start](../wishlist/quick-start.md).

@@ -152,7 +152,7 @@ The boilerplate's default checkout layout locates the "Bill to shipping" checkbo
 
 ### Already rendering Apple Pay, Google Pay, or PayPal buttons?
 
-If you're rendering them inline in the payment section instead of in the "Place order" slot, follow [Add buttons to checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-buttons-to-checkout/) first. Rendering them inline usually requires moving the billing address form above the payment section, which conflicts with placing it below in this task.
+If you're rendering them inline in the payment section instead of in the "Place order" slot, follow [Add buttons to checkout](./add-buttons-to-checkout.md) first. Rendering them inline usually requires moving the billing address form above the payment section, which conflicts with placing it below in this task.
 
 To make these changes, adapt your `blocks/commerce-checkout` block as follows:
 

@@ -208,7 +208,7 @@ The checkout drop-in component has been updated to include the following changes
 
 - Miscellaneous bug fixes and enhancements.
 
-The **[`Multi-step checkout`](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/multi-step/) how-to has been updated**, providing a customizable example to implement a comprehensive multi-step checkout based on a modular architecture (event-driven step coordination) that supports the following scenarios:
+The **[`Multi-step checkout`](../../how-tos/multi-step.md) how-to has been updated**, providing a customizable example to implement a comprehensive multi-step checkout based on a modular architecture (event-driven step coordination) that supports the following scenarios:
 
 - Guest users
 - Logged-in customers

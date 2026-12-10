@@ -42,7 +42,7 @@ Author category pages by hand only for one or a few categories, or a page that n
 content the prerender solution can't produce. For most catalogs, the [prerender
 solution](../developers/production/seo/aem-prerender.md) keeps category pages in sync with your catalog
 without per-page maintenance. If you need many category pages at once, [generate them
-programmatically](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/automatic-category-page/) instead of authoring each by hand. A
+programmatically](./automatic-category-page.md) instead of authoring each by hand. A
 hand-authored page does not update itself when the catalog changes.
 
 ## How a category page works
@@ -89,7 +89,7 @@ The example above sets a `description` and a `json-ld` value carrying `ItemList`
 Add `BreadcrumbList` and `ItemList` (or `CollectionPage`) JSON-LD so search engines and AI
 crawlers can read the category, and validate it with the [Rich Results Test](https://search.google.com/test/rich-results).
 There's no metadata property that puts breadcrumbs on the page — for on-page breadcrumbs, build
-the [Add breadcrumbs for PLP and PDP](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/breadcrumbs-plp-pdp/) block.
+the [Add breadcrumbs for PLP and PDP](./breadcrumbs-plp-pdp.md) block.
 
 ### Step 4: Apply metadata in bulk (optional)
 

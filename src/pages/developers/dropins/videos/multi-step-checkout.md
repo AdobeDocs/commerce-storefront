@@ -29,4 +29,4 @@ Delivery Services who are using the checkout drop-in component.
 
 ### Looking for the documentation?
 
-See the [text-based](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/multi-step/) version of this how-to video for step-by-step instructions and code samples.
+See the [text-based](../../../how-tos/multi-step.md) version of this how-to video for step-by-step instructions and code samples.
