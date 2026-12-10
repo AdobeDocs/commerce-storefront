@@ -16,7 +16,7 @@ The checkout drop-in component includes the following resources:
 - **[API Functions](./functions.md)** - Core functions for managing checkout operations like authentication, shipping methods, and order placement
 - **[Utility Functions](./utilities.md)** - Helper functions for DOM manipulation, form handling, data transforms, and more
 - **[Containers](./containers/index.md)** - Pre-built UI components for checkout steps
-- **[Event Handling](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/)** - Event-driven architecture for component communication
+- **[Event Handling](../../../developers/architecture/events.md)** - Event-driven architecture for component communication
 
 ## Supported Commerce features
 

@@ -71,7 +71,7 @@ Use this table to find where a common task starts in your storefront repository:
 
 See [How blocks connect to drop-ins](../blocks/blocks-and-dropins.md#how-blocks-connect-to-drop-ins) for an example of cart initialization and rendering.
 
-To understand how documents become rendered shopping experiences at runtime, see [How a page loads](../architecture/how-a-page-loads.md) in [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/).
+To understand how documents become rendered shopping experiences at runtime, see [How a page loads](../architecture/how-a-page-loads.md) in [Architecture](../architecture/index.md).
 
 ## Running locally
 

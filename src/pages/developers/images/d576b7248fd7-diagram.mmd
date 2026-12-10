@@ -1,0 +1,35 @@
+
+flowchart TB
+EDS["<b>Edge Delivery Services</b><br/>Hosting & CDN"]
+AEMBlocks["<b>Content blocks</b><br/>Cards, columns, headers"]
+CommerceBlocks["<b>Commerce blocks</b><br/>Author in DA.live"]
+EDS --> AEMBlocks
+EDS --> CommerceBlocks
+CommerceBlocks --> B2CGroup["<b>B2C Drop-ins</b><br/>Cart, Checkout, Account, and more"]
+CommerceBlocks --> B2BGroup["<b>B2B Drop-ins</b><br/>Company, Quote, PO, and more"]
+B2CGroup --> Boilerplate["Storefront configuration and API clients"]
+B2BGroup --> Boilerplate
+Catalog["Catalog and product discovery requests"]
+Transactions["Cart, checkout, account, and order requests"]
+CloudService["Adobe Commerce as a Cloud Service"]
+Optimizer["Adobe Commerce Optimizer"]
+PaaS["Adobe Commerce on Cloud or on-premises<br/>Used with Adobe Commerce Optimizer"]
+ThirdParty["Third-party commerce platform<br/>Used with Adobe Commerce Optimizer"]
+Boilerplate --> Catalog
+Boilerplate --> Transactions
+Catalog --> CloudService
+Catalog --> Optimizer
+Transactions --> CloudService
+Transactions --> PaaS
+Transactions -.->|"Project-specific integration"| ThirdParty
+classDef storefront fill:#e8f5e9,stroke:#4caf50
+classDef cloudService fill:#f3e5f5,stroke:#9c27b0
+classDef optimizer fill:#fff3e0,stroke:#ff9800
+classDef paas fill:#fce4ec,stroke:#e91e63
+classDef commerceSvcBlock fill:#EDE7F6,stroke:#7E57C2
+class EDS,AEMBlocks,CommerceBlocks,Boilerplate storefront
+class CloudService cloudService
+class Optimizer optimizer
+class PaaS,ThirdParty paas
+class Catalog,Transactions commerceSvcBlock
+

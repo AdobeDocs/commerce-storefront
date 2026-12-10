@@ -1,0 +1,51 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+graph TB
+  subgraph Sources["External to Checkout"]
+      Storefront(Storefront Code)
+      Cart(Cart Drop-in)
+      ThirdParty(Third-party<br/>Integrations)
+  end
+  
+  subgraph EventBus["Event Bus"]
+      EB(Central Event Bus)
+  end
+  
+  subgraph Checkout["Checkout"]
+      direction TB
+      Container1(Address Form)
+      Container2(Shipping Methods)
+      Container3(Payment Form)
+      Container4(Order Summary)
+  end
+  
+  Storefront -->|authenticated, locale| EB
+  Cart -->|cart/initialized, cart/updated, cart/data| EB
+  ThirdParty -->|payment/complete| EB
+  
+  EB -.->|External Events| Container1
+  EB -.->|External Events| Container2
+  EB -.->|External Events| Container3
+  EB -.->|External Events| Container4
+  
+  Container2 ==>|Internal Events| Container4
+  Container3 ==>|Internal Events| Container4
+  
+  linkStyle 3 stroke:#6366f1,stroke-width:1.5px
+  linkStyle 4 stroke:#6366f1,stroke-width:1.5px
+  linkStyle 5 stroke:#6366f1,stroke-width:1.5px
+  linkStyle 6 stroke:#6366f1,stroke-width:1.5px
+  linkStyle 7 stroke:#6366f1,stroke-width:3px
+  linkStyle 8 stroke:#6366f1,stroke-width:3px
+  
+  style EventBus fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
+  style Checkout fill:#e0e7ff,stroke:#6366f1,stroke-width:2px
+  style Storefront fill:#fce7f3,stroke:#ec4899,stroke-width:1.5px
+  style Cart fill:#fce7f3,stroke:#ec4899,stroke-width:1.5px
+  style ThirdParty fill:#fce7f3,stroke:#ec4899,stroke-width:1.5px
+  style EB fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
+  style Container1 fill:#e0e7ff,stroke:#6366f1,stroke-width:1.5px
+  style Container2 fill:#e0e7ff,stroke:#6366f1,stroke-width:1.5px
+  style Container3 fill:#e0e7ff,stroke:#6366f1,stroke-width:1.5px
+  style Container4 fill:#e0e7ff,stroke:#6366f1,stroke-width:1.5px
+

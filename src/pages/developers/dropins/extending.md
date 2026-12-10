@@ -302,7 +302,7 @@ Now when the cart emits an event with cart data, the `giftMessage` data is inclu
 
 ### Retrieve the data and render it
 
-Get the data from the cart event and use it to populate the gift message fields on the checkout page. See [How drop-ins coordinate](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/drop-ins-on-a-page/) if you're not yet familiar with how the event bus works. Here's an example of how you might do this:
+Get the data from the cart event and use it to populate the gift message fields on the checkout page. See [How drop-ins coordinate](../architecture/drop-ins-on-a-page.md) if you're not yet familiar with how the event bus works. Here's an example of how you might do this:
 
 **commerce-checkout.js**
 
@@ -434,7 +434,7 @@ The following steps guide you through adding a third-party component to a drop-i
 ### What you'll learn
 
 - How to configure third-party API keys for use in drop-ins.
-- How to use the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/drop-ins-on-a-page/) to emit events and listen for events from the third-party component.
+- How to use the [event bus](../architecture/drop-ins-on-a-page.md) to emit events and listen for events from the third-party component.
 - How to delay loading large data sets from third-party components to improve page performance.
 
 ### Step-by-step

@@ -1,0 +1,27 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+flowchart TB
+  subgraph provides["Your storefront project provides"]
+      npm["npm dependency<br/><small>@dropins/storefront-*</small>"]
+      cfg["Initializer settings<br/><small>GraphQL endpoint, language labels</small>"]
+      dom["Mount target<br/><small>Commerce block region in the DOM</small>"]
+  end
+  di["Drop-in component<br/><small>Packaged UI and logic for one Commerce job (cart, checkout, sign-in, ...)</small>"]
+  subgraph outcomes["At runtime"]
+      ui["Shopper-facing UI<br/><small>Interactive areas for that job</small>"]
+      api["Commerce traffic<br/><small>GraphQL and related calls from this browser only</small>"]
+  end
+  npm --> di
+  cfg --> di
+  dom --> di
+  di --> ui
+  di --> api
+  style di fill:#dbeafe,stroke:#1d4ed8,stroke-width:4px
+  style provides fill:#f8fafc,stroke:#64748b,stroke-width:1px
+  style outcomes fill:#fffbeb,stroke:#d97706,stroke-width:1px
+  style npm fill:#f1f5f9,stroke:#475569,stroke-width:2px
+  style cfg fill:#f1f5f9,stroke:#475569,stroke-width:2px
+  style dom fill:#f1f5f9,stroke:#475569,stroke-width:2px
+  style ui fill:#fff7ed,stroke:#ea580c,stroke-width:2px
+  style api fill:#fff7ed,stroke:#ea580c,stroke-width:2px
+

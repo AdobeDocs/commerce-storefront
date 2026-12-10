@@ -6,7 +6,7 @@ description: Learn how to validate data exports from your Adobe Commerce backend
 
 # Data export validation
 
-Data export synchronizes data between an Adobe Commerce instance and connected [Commerce services](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/commerce-services-and-backends/#commerce-services). Those services are required for drop-in components to work correctly.
+Data export synchronizes data between an Adobe Commerce instance and connected [Commerce services](../architecture/commerce-services-and-backends.md#commerce-services-and-integrations). Those services are required for drop-in components to work correctly.
 
 Validating the data export is crucial to ensure that the data is correctly synchronized and available for the storefront. You can use the [Data Management Dashboard](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) to monitor the data sync progress for each service.
 

@@ -12,7 +12,7 @@ Drop-ins use common events for cross-component communication, authentication man
 
 ### Tip
 
-For conceptual information about the event system, see the [Events guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/). For drop-in-specific events, refer to each drop-in's individual Events page.
+For conceptual information about the event system, see the [Events guide](../architecture/events.md). For drop-in-specific events, refer to each drop-in's individual Events page.
 
 ## Events overview
 

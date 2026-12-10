@@ -123,15 +123,15 @@ Before Site Creator, manual configuration, or local preview can rely on Commerce
 - For a B2B storefront, confirm the additional requirements in [B2B Compatibility Package](../configuration/compatibility-package/b2b.md).
 - Confirm the catalog services and data-ingestion path with the project owner. For catalog synchronization into Adobe Commerce Optimizer, use the [Adobe Commerce Optimizer Connector](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview). Where the project uses Catalog Service, Live Search, or Product Recommendations, follow their applicable service requirements.
 
-The Commerce Services Connector and Adobe Commerce Optimizer Connector have different roles. Do not assume that setting up one completes the other. [Commerce services at a glance](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/commerce-services-and-backends/) explains those relationships.
+The Commerce Services Connector and Adobe Commerce Optimizer Connector have different roles. Do not assume that setting up one completes the other. [Commerce services at a glance](../architecture/commerce-services-and-backends.md) explains those relationships.
 
 ### Storefront Compatibility package
 
-Your storefront repo still uses npm for JavaScript drop-ins, but these modules run as PHP on the Commerce server. To learn how Commerce services fit together, see [Commerce services](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/commerce-services-and-backends/#commerce-services).
+Your storefront repo still uses npm for JavaScript drop-ins, but these modules run as PHP on the Commerce server. To learn how Commerce services fit together, see [Commerce services](../architecture/commerce-services-and-backends.md#commerce-services-and-integrations).
 
 ### Storefront services
 
-Catalog Service, Services Connector, Live Search, and Product Recommendations are covered on Adobe Experience League and in [Commerce services](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/commerce-services-and-backends/#commerce-services). Data Connection is optional and comes from a separate product, Adobe Experience Platform.
+Catalog Service, Services Connector, Live Search, and Product Recommendations are covered on Adobe Experience League and in [Commerce services](../architecture/commerce-services-and-backends.md#commerce-services-and-integrations). Data Connection is optional and comes from a separate product, Adobe Experience Platform.
 
 Headless storefronts must send the required [storefront events](https://developer.adobe.com/commerce/services/shared-services/storefront-events/) for Live Search and Product Recommendations. The Adobe Experience League topics in the table cover setup and headless data requirements. On Edge Delivery Services, implement storefront events with the Adobe Client Data Layer and [Analytics](../production/instrumentation.md).
 
@@ -154,7 +154,7 @@ If you are migrating only one store to Edge Delivery Services in a shared Commer
 
 Use this additional diagram when an existing Adobe Commerce deployment remains part of the project. The Adobe Commerce Optimizer Connector synchronizes its catalog and pricing data into Adobe Commerce Optimizer.
 
-The Luma Bridge is optional and applies only when classic Luma pages and Edge Delivery pages must share the cart and sign-in session during migration. It is not required for a new storefront without Luma pages. For the normal storefront runtime model, see [Commerce services at a glance](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/commerce-services-and-backends/).
+The Luma Bridge is optional and applies only when classic Luma pages and Edge Delivery pages must share the cart and sign-in session during migration. It is not required for a new storefront without Luma pages. For the normal storefront runtime model, see [Commerce services at a glance](../architecture/commerce-services-and-backends.md).
 
 ![Adobe Commerce as a Cloud Service supplies catalog and shopping operations. With Adobe Commerce Optimizer, catalog requests go to its services while shopping operations remain on the existing platform. This diagram shows the Adobe Commerce platform path. Luma Bridge shares sessions with Luma during a phased migration, and the Adobe Commerce Optimizer Connector synchronizes catalog and pricing data.](../images/ee06640b3c6e-diagram.png)
 

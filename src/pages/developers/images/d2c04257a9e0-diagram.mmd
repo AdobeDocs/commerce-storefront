@@ -1,0 +1,23 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+graph LR
+  Cart(Cart Drop-in)
+  Checkout(Checkout Drop-in)
+  Auth(User Auth Drop-in)
+  EventBus(Event Bus)
+  Custom(Custom Code)
+  
+  Cart -->|emits cart/updated| EventBus
+  EventBus -->|cart/updated| Checkout
+  Auth -->|emits authenticated| EventBus
+  EventBus -->|authenticated| Cart
+  EventBus -->|authenticated| Checkout
+  Custom -->|emits locale| EventBus
+  EventBus -->|locale| Cart
+  
+  style EventBus fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+  style Cart fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+  style Checkout fill:#e0e7ff,stroke:#6366f1,stroke-width:2px
+  style Auth fill:#f3e8ff,stroke:#a855f7,stroke-width:2px
+  style Custom fill:#fce7f3,stroke:#ec4899,stroke-width:2px
+

@@ -1,0 +1,31 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+graph TB
+  DropinA(Drop-in A<br/>Emits Only)
+  DropinB(Drop-in B<br/>Listens Only)
+  DropinC(Drop-in C<br/>Emits and Listens)
+  EventBus(Event Bus)
+  External1(Other<br/>Components)
+  External2(Other<br/>Components)
+  
+  DropinA -->|emits| EventBus
+  EventBus -.->|listens| External1
+  External2 -->|emits| EventBus
+  EventBus -.->|listens| DropinB
+  DropinC -->|<br/>emits| EventBus
+  EventBus -.->|listens| DropinC
+  
+  linkStyle 0 stroke-width:2px
+  linkStyle 1 stroke-width:1.5px
+  linkStyle 2 stroke-width:2px
+  linkStyle 3 stroke-width:1.5px
+  linkStyle 4 stroke-width:2px
+  linkStyle 5 stroke-width:1.5px
+  
+  style DropinA fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+  style DropinB fill:#e0e7ff,stroke:#6366f1,stroke-width:2px
+  style DropinC fill:#f3e8ff,stroke:#a855f7,stroke-width:2px
+  style EventBus fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+  style External1 fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px
+  style External2 fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px
+

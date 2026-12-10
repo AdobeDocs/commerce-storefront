@@ -307,4 +307,4 @@ import { rootLink } from '../../scripts/commerce.js';
 import { fetchPlaceholders } from '../../scripts/commerce.js';
 ```
 
-See [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/) for more details about the refactoring and its benefits.
+See [Architecture](../../developers/architecture/index.md) for more details about the refactoring and its benefits.

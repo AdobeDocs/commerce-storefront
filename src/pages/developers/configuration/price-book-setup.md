@@ -56,13 +56,13 @@ Before you begin, ensure you have:
 
 3. **Update the event listener**
 
-   In the same `scripts/initializers/index.js` file, replace the `auth/group-uid` event listener with the `auth/adobe-commerce-optimizer` [event](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/):
+   In the same `scripts/initializers/index.js` file, replace the `auth/group-uid` event listener with the `auth/adobe-commerce-optimizer` [event](../architecture/events.md):
 
    ```javascript
    events.on('auth/adobe-commerce-optimizer', setAdobeCommerceOptimizerHeader, { eager: true });
    ```
 
-   The `{ eager: true }` option ensures the event handler executes immediately if the event has already been emitted. See [Event subscription options](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/#subscription-options) for more details.
+   The `{ eager: true }` option ensures the event handler executes immediately if the event has already been emitted. See [Event subscription options](../architecture/events.md#subscription-options) for more details.
 
 4. **Test the implementation**
 
@@ -107,7 +107,7 @@ When Adobe Commerce Optimizer is enabled:
 
 ### Tip
 
-The `eager: true` option ensures the event handler is registered before any authentication occurs, preventing race conditions. Learn more about [event subscription options](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/#subscription-options).
+The `eager: true` option ensures the event handler is registered before any authentication occurs, preventing race conditions. Learn more about [event subscription options](../architecture/events.md#subscription-options).
 
 <InlineAlert slots="heading, text1" variant="info" />
 

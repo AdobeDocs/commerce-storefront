@@ -485,6 +485,6 @@ Event listeners remain active until explicitly removed with `events.off()`. Clea
 
 - [Functions](./functions.md) - API functions that emit these events
 - [Containers](./containers/index.md) - UI components that respond to events
-- [Event bus documentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) - Learn more about the event system
+- [Event bus documentation](../../../developers/architecture/events.md) - Learn more about the event system
 
 [//]: # "This documentation is manually curated based on: https://github.com/adobe-commerce/storefront-company-management"

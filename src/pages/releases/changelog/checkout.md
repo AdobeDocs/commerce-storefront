@@ -233,7 +233,7 @@ The **[`Error Handling`](../../api-reference/dropins/checkout/error-handling.md)
 - **`PaymentMethods`**
 - **`ShippingMethods`**
 
-The **[`Event Handling`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) has been documented** within the list of events emitted and subscribed by the checkout drop-in component containers.
+The **[`Event Handling`](../../developers/architecture/events.md) has been documented** within the list of events emitted and subscribed by the checkout drop-in component containers.
 
 A new **[`Active`](../../api-reference/dropins/checkout/containers/index.md) property has been added** for all containers: This property activates/deactivates the container.
 

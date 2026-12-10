@@ -1,0 +1,40 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}, 'flowchart': {'nodeSpacing': 72, 'rankSpacing': 96, 'curve': 'basis'}}}%%
+flowchart LR
+  subgraph side [Other emitters]
+      direction TB
+      Auth[Auth drop-in]
+      Order[Order drop-in]
+      YourCode[Your code]
+  end
+  subgraph core [Cart, bus, checkout]
+      direction LR
+      Cart[Cart drop-in]
+      EB[Event Bus]
+      Checkout[Checkout drop-in]
+  end
+
+  Auth -->|"authenticated"| EB
+  Order -->|"order/placed, cart/reset"| EB
+  YourCode -->|"locale, authenticated"| EB
+  Cart -->|"cart/updated, cart/data"| EB
+  Checkout -->|"checkout/updated"| EB
+
+  EB -.->|"authenticated"| Cart
+  EB -.->|"order/placed"| Cart
+  EB -.->|"authenticated"| Checkout
+  EB -.->|"cart/updated, cart/data"| Checkout
+  EB -.->|"cart/initialized"| Checkout
+
+  linkStyle 0,1,2,3,4 stroke:#3b82f6,stroke-width:2px
+  linkStyle 5,6,7,8,9 stroke:#6366f1,stroke-width:1.5px,stroke-dasharray:5
+
+  style EB fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+  style Auth fill:#f3e8ff,stroke:#a855f7,stroke-width:2px
+  style Cart fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+  style Checkout fill:#e0e7ff,stroke:#6366f1,stroke-width:2px
+  style Order fill:#e0e7ff,stroke:#6366f1,stroke-width:2px
+  style YourCode fill:#fce7f3,stroke:#ec4899,stroke-width:2px
+  style side fill:#fafafa,stroke:#cbd5e1,stroke-width:1px,stroke-dasharray:4
+  style core fill:#f8fafc,stroke:#94a3b8,stroke-width:1px,stroke-dasharray:4
+

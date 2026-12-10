@@ -1,0 +1,14 @@
+
+flowchart TB
+  Storefront["<b>Storefront browser</b><br/>Shopper behavior"]
+  DC["<b>Adobe Commerce server</b><br/>Back-office and profile data"]
+  AEP["<b>Adobe Experience Platform</b><br/>Configured data collection"]
+  Storefront -->|"Browser data"| AEP
+  DC -->|"Server data"| AEP
+  classDef storefront fill:#e8f5e9,stroke:#4caf50
+  classDef commerce fill:#fff3e0,stroke:#ff9800
+  classDef platform fill:#e3f2fd,stroke:#2196f3
+  class Storefront storefront
+  class DC commerce
+  class AEP platform
+
