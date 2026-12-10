@@ -1,0 +1,29 @@
+---
+title: ProductShortDescription
+description: Configure the ProductShortDescription container for the product
+  details page drop-in component.
+---
+
+# ProductShortDescription
+
+The `ProductShortDescription` container displays a short description of a product on the product details page.
+
+The container receives initial product data during [initialization](../initialization.md) to preload the component and, being event-driven, updates with data emitted to `pdp/data` within the event scope.
+
+## ProductShortDescription configurations
+
+The `ProductShortDescription` container provides the following configuration options:
+
+| Option | Type   | Req? | Description                                                                                                     |
+| ------ | ------ | ---- | --------------------------------------------------------------------------------------------------------------- |
+| scope  | string | No   | Unique identifier for the PDP context. Only containers rendered with this scope will respond to product events. |
+
+## Example
+
+The following example demonstrates how to configure the `ProductShortDescription` container:
+
+```js
+return productRenderer.render(ProductShortDescription, {
+  scope: 'modal', // optional
+});
+```

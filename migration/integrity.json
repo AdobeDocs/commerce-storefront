@@ -688,7 +688,112 @@
       "errors": []
     },
     {
+      "page": "dropins/product-details/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-attributes.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-customizable-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/product-details/containers/product-description.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-details.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-downloadable-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-gallery.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-gift-card-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-price.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-quantity.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/containers/product-short-description.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/product-details/tutorials/render-customizable-options.mdx",
       "pass": true,
       "errors": []
     },
