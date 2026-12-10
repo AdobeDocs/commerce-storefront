@@ -1,0 +1,45 @@
+---
+title: WishlistItem container
+description: Render one wishlist product with move-to-cart,
+  customize-for-configurable, and routing hooks tied to your catalog enrichment
+  pipeline.
+---
+
+# WishlistItem container
+
+The `WishlistItem` container manages and displays a single product from a wishlist. It allows users to interact with the product, such as moving it to the cart or navigating to the product details page.
+
+For complex products that have no variant selected in the wishlist, the **Move To Cart** button becomes a **Customize** button. Users must select a variant first by navigating to the product details page.
+Its behavior is driven by configuration options such as `moveProdToCart`, `getProductData`, `getRefinedProduct` and routing via `routeProdDetailPage` callbacks.
+
+![Wishlist container](../../../images/a14efa1f760a-wishlist-item.png)
+
+WishlistItem container
+
+## Configurations
+
+The `WishlistItem` container provides the following configuration options:
+
+| Options             | Type     | Req? | Description                                                                                                                                                                                                                                                                                 |
+| ------------------- | -------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| item                | Item     | Yes  | The wishlisted item.                                                                                                                                                                                                                                                                        |
+| moveProdToCart      | function | Yes  | A function that is executed when the user clicks the "move product to cart" button.                                                                                                                                                                                                         |
+| routeProdDetailPage | function | Yes  | A function that returns the URL for the product details page.                                                                                                                                                                                                                               |
+| getProductData      | function | No   | A function that is executed to retrieve product information when rendering the wishlist item.                                                                                                                                                                                               |
+| getRefinedProduct   | function | No   | A function that is executed to retrieve complex product information (such as product options) when rendering the wishlist item.                                                                                                                                                             |
+| imageNode           | function | No   | Custom render function for the product thumbnail image. Receives \`\{ defaultImageProps }\` (of type \`ImageNodeRenderProps\`) and must return a JSX element. Use to replace the default product image with a custom component.                                                             |
+| wishlistId          | string   | No   | Targets a specific wishlist for this item's actions instead of the shopper's active list. When set, move-to-cart and remove actions apply to that list and still emit a \`wishlist/alert\` event so the host container can refresh. Omit to target the active list. Pair it with \`scope\`. |
+
+## Example
+
+The following example demonstrates how to render the `WishlistItem` container:
+
+```javascript
+provider.render(WishlistItem, {
+    item: sampleWishlistItem,
+    moveProdToCart: cartApi.addProductsToCart,
+    routeProdDetailPage: (product) => rootLink(`/products/${product.urlKey}/${product.sku}`),
+    getProductData: pdpApi.getProductData,
+    getRefinedProduct: pdpApi.getRefinedProduct
+  });
+```

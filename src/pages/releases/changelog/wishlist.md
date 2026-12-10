@@ -96,7 +96,7 @@ March 24, 2026
 
 The Wishlist drop-in has been updated with the following changes:
 
-- **Multi-store wishlist** - The drop-in now supports multi-store scenarios. Pass an optional `storeCode` config prop during [initialization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/initialization/) (the boilerplate reads it from the AEM config system and passes it into the drop-in). When `storeCode` is set and not `'default'`, localStorage and sessionStorage keys and wishlist ID cookies are scoped per store (for example, `DROPIN__WISHLIST__WISHLIST__DATA__` plus the store code), so guest and authenticated wishlist data stay isolated between store views. Single-store setups and the `'default'` store continue using the original unscoped keys for backward compatibility. Includes the boilerplate integration ([#1139](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1139)).
+- **Multi-store wishlist** - The drop-in now supports multi-store scenarios. Pass an optional `storeCode` config prop during [initialization](../../api-reference/dropins/wishlist/initialization.md) (the boilerplate reads it from the AEM config system and passes it into the drop-in). When `storeCode` is set and not `'default'`, localStorage and sessionStorage keys and wishlist ID cookies are scoped per store (for example, `DROPIN__WISHLIST__WISHLIST__DATA__` plus the store code), so guest and authenticated wishlist data stay isolated between store views. Single-store setups and the `'default'` store continue using the original unscoped keys for backward compatibility. Includes the boilerplate integration ([#1139](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1139)).
 
 [//]: # "Multi-store wishlist: (<Link href={\"https://github.com/adobe-commerce/storefront-wishlist/pull/73\"} text={\"#73\"} />)"
 
@@ -153,4 +153,4 @@ June 25, 2025
 
 ## Wishlist v1.0.0
 
-Initial release of the Wishlist drop-in component, including accompanying [developer](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/) documentation.
+Initial release of the Wishlist drop-in component, including accompanying [developer](../../api-reference/dropins/wishlist/index.md) documentation.

@@ -11,9 +11,9 @@ November 5, 2026
 
 The Payment Services drop-in now lets shoppers save a card during checkout and pay with it on future orders.
 
-- **Save a card**: Logged-in shoppers can save a card for future purchases when [card vaulting](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/payment-services/containers/credit-card/#card-vaulting) is enabled in the Commerce Admin.
-- **Saved card display**: The new [`VaultedCreditCard`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/payment-services/containers/vaulted-credit-card/) container displays the details of a saved card.
-- **Saved card payments**: The [`submitCreditCard()`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/payment-services/functions/#submitcreditcard) API function can now submit payment with the selected saved card.
+- **Save a card**: Logged-in shoppers can save a card for future purchases when [card vaulting](../../api-reference/dropins/payment-services/containers/credit-card.md#card-vaulting) is enabled in the Commerce Admin.
+- **Saved card display**: The new [`VaultedCreditCard`](../../api-reference/dropins/payment-services/containers/vaulted-credit-card.md) container displays the details of a saved card.
+- **Saved card payments**: The [`submitCreditCard()`](../../api-reference/dropins/payment-services/functions.md#submitcreditcard) API function can now submit payment with the selected saved card.
 
 [//]: # "Save a card: ([#58](https://github.com/adobe-commerce/storefront-payment-services/pull/58))"
 

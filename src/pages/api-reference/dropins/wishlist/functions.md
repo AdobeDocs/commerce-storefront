@@ -1,0 +1,551 @@
+---
+title: Wishlist Functions
+description: API functions provided by the Wishlist drop-in for programmatic
+  control and customization.
+---
+
+# Wishlist Functions
+
+The Wishlist drop-in provides API functions that enable you to programmatically control behavior, fetch data, and integrate with Adobe Commerce backend services.
+
+| Function                                                                      | Description                                                                                       |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| [`addProductsToWishlist`](#addproductstowishlist)                             | Add products to a user's wishlist, or to a specific list.                                         |
+| [`createWishlist`](#createwishlist)                                           | Create an additional named wishlist beyond the default one.                                       |
+| [`clearPersistedAllWishlistItems`](#clearpersistedallwishlistitems)           | Removes all persisted wishlist items from browser storage.                                        |
+| [`clearPersistedLocalStorage`](#clearpersistedlocalstorage)                   | Removes the persisted wishlist data from local storage.                                           |
+| [`getAllItemsCacheVersion`](#getallitemscacheversion)                         | Returns the current version of the all-items cache.                                               |
+| [`getDefaultWishlist`](#getdefaultwishlist)                                   | Fetches the authenticated customer's default (first) wishlist.                                    |
+| [`getGuestWishlist`](#getguestwishlist)                                       | Returns the current guest wishlist from persisted storage.                                        |
+| [`getPersistedWishlistData`](#getpersistedwishlistdata)                       | Returns wishlist data from browser storage.                                                       |
+| [`getPersistedAllWishlistItems`](#getpersistedallwishlistitems)               | Returns all persisted wishlist items from browser storage.                                        |
+| [`getStoreConfig`](#getstoreconfig)                                           | Retrieves the store configuration, which includes various settings and preferences for the store. |
+| [`getWishlistById`](#getwishlistbyid)                                         | Retrieves a wishlist by its ID.                                                                   |
+| [`getWishlistItemFromStorage`](#getwishlistitemfromstorage)                   | Looks up a specific wishlist item in browser storage by SKU and option UIDs.                      |
+| [`getWishlists`](#getwishlists)                                               | Retrieves all wishlists associated with a user.                                                   |
+| [`initializeWishlist`](#initializewishlist)                                   | Initializes wishlist state for the drop-in.                                                       |
+| [`mergeWishlists`](#mergewishlists)                                           | Merge a wishlist from local storage with one belonging to a registered user.                      |
+| [`removeProductsFromWishlist`](#removeproductsfromwishlist)                   | Remove products from a user's wishlist.                                                           |
+| [`resetWishlist`](#resetwishlist)                                             | Resets the wishlist by clearing the current wishlist ID and marking the user as unauthenticated.  |
+| [`setPersistedWishlistData`](#setpersistedwishlistdata)                       | Persists wishlist data to browser storage.                                                        |
+| [`setPersistedAllWishlistItems`](#setpersistedallwishlistitems)               | Persists a full list of all wishlist items to browser storage.                                    |
+| [`addToPersistedAllWishlistItems`](#addtopersistedallwishlistitems)           | Appends items to the persisted all-items list.                                                    |
+| [`removeFromPersistedAllWishlistItems`](#removefrompersistedallwishlistitems) | Removes items from the persisted all-items list.                                                  |
+| [`findInPersistedAllWishlistItems`](#findinpersistedallwishlistitems)         | Looks up an item in the persisted all-items list by SKU and option UIDs.                          |
+| [`updateProductsInWishlist`](#updateproductsinwishlist)                       | Update the quantity of products in a user's wishlist.                                             |
+
+## addProductsToWishlist
+
+The `addProductsToWishlist` function allows you to add products to a user's wishlist. This function is typically used when a user wants to save a product for later purchase. The function calls the [addProductsToWishlist](https://developer.adobe.com/commerce/webapi/graphql/schema/wishlist/mutations/add-products/) mutation.
+
+Pass an optional `wishlistId` to add to a specific list instead of the active (default) one—for example, a separate "Save for Later" list. For an authenticated shopper, `wishlistId` is the server list ID. For a guest, it is a reserved local key (such as `save-for-later`). When you omit `wishlistId`, the product is added to the active wishlist.
+
+```ts
+const addProductsToWishlist = async (
+  items: {
+    sku: string;
+    quantity: number;
+    optionsUIDs?: string[];
+    enteredOptions?: { uid: string; value: string }[];
+  }[],
+  wishlistId?: string,
+  options?: { scope?: string }
+): Promise<Wishlist | null>
+```
+
+| Parameter       | Type       | Req? | Description                                                                                                                                                                                                                                                                    |
+| --------------- | ---------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `sku`           | `string`   | Yes  | The product identifier (SKU) for the product. For configurable products (like a shirt available in multiple colors and sizes), use the child product SKU that represents the specific variant selected by the customer (for example, \`MS09-M-Blue\` for a medium blue shirt). |
+| `quantity`      | `number`   | Yes  | The number of items. This value must be a positive number.                                                                                                                                                                                                                     |
+| `optionsUIDs`   | `string[]` | No   | An array of option UIDs for configurable products—the selected options (such as color or size) that identify the variant. Use the product query to retrieve available option UIDs for a product.                                                                               |
+| `wishlistId`    | `string`   | No   | Target a specific list instead of the active one. Omit it to add to the active wishlist.                                                                                                                                                                                       |
+| `options.scope` | `string`   | No   | Event channel to broadcast the updated list on, so a container rendered with the same `scope` refreshes. See [Render an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/).                             |
+
+### Events
+
+When you omit `wishlistId`, emits the [`wishlist/data`](./events.md#wishlistdata-emits-and-listens) event for the active wishlist. When you target a specific list with `wishlistId`, the active-list event is not emitted. Instead, if you pass `options.scope`, the updated list is broadcast on that scope so a matching container refreshes.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null`. When targeting a specific list, returns that list's updated data.
+
+## createWishlist
+
+The `createWishlist` function creates an additional named wishlist beyond the shopper's default one, using the [createWishlist](https://developer.adobe.com/commerce/webapi/graphql/schema/wishlist/mutations/create) mutation. Use it to provision an extra list that lives alongside the shopper's default wishlist.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Note
+
+Multiple wishlists must be enabled for the store. Creating a list fails if it would exceed the configured maximum number of wishlists.
+
+```ts
+type WishlistVisibility = 'PUBLIC' | 'PRIVATE';
+
+const createWishlist = async (
+  name: string,
+  visibility?: WishlistVisibility
+): Promise<Wishlist | null>
+```
+
+| Parameter    | Type                 | Req? | Description                                                                                                                                  |
+| ------------ | -------------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`       | `string`             | Yes  | The name of the wishlist to create. Use this same name to find and reuse the list later (for example, with [`getWishlists`](#getwishlists)). |
+| `visibility` | `WishlistVisibility` | No   | `PRIVATE` (default) or `PUBLIC`.                                                                                                             |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns the created [`Wishlist`](#wishlist), or `null`.
+
+## getStoreConfig
+
+The `getStoreConfig` function retrieves the store configuration, which includes various settings and preferences for the store.
+
+```ts
+const getStoreConfig = async (): Promise<StoreConfigModel | null>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`StoreConfigModel`](#storeconfigmodel) or `null`.
+
+## getWishlistById
+
+The `getWishlistById` function returns a customer's wishlist by ID, using the [customer](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/customer/) query, with the contents defined by the `wishlist_v2` object.
+
+Pass an optional `scope` to broadcast the result on a dedicated event channel, so a container rendered with the same `scope` can display this list without disturbing the shopper's active wishlist. See [Render an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/).
+
+```ts
+const getWishlistById = async (
+  wishlistId: string,
+  pageSize?: number,
+  currentPage?: number,
+  options?: { scope?: string }
+): Promise<void | Wishlist | null>
+```
+
+| Parameter       | Type     | Req? | Description                                                                                                                               |
+| --------------- | -------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `wishlistId`    | `string` | Yes  | The unique identifier of the wishlist to retrieve. For a guest, this is the reserved local key of the list.                               |
+| `pageSize`      | `number` | No   | Number of items per page.                                                                                                                 |
+| `currentPage`   | `number` | No   | The page of items to retrieve.                                                                                                            |
+| `options.scope` | `string` | No   | Event channel to broadcast the result on. When set, the `wishlist/data` event is scoped to this channel instead of the active wishlist's. |
+
+### Events
+
+Emits the [`wishlist/data`](./events.md#wishlistdata-emits-and-listens) event with the retrieved wishlist. When `options.scope` is set, the event is broadcast on that scope so it does not overwrite the active wishlist.
+
+### Returns
+
+Returns `void | Wishlist | null`. See [`Wishlist`](#wishlist).
+
+## getWishlists
+
+The `getWishlists` function retrieves all wishlists associated with a user. This is useful for displaying all wishlists a user has created.
+
+```ts
+const getWishlists = async (): Promise<void | Wishlist[] | null>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void | Wishlist[] | null`. See [`Wishlist`](#wishlist).
+
+## initializeWishlist
+
+The `initializeWishlist` function loads wishlist state when the drop-in starts. Call it during setup so containers receive data before rendering.
+
+```ts
+const initializeWishlist = async (): Promise<Wishlist | null>
+```
+
+### Events
+
+Emits the following events: [`wishlist/data`](./events.md#wishlistdata-emits-and-listens), [`wishlist/initialized`](./events.md#wishlistinitialized-emits).
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null`.
+
+## mergeWishlists
+
+The `mergeWishlists` function allows you to merge a wishlist from local storage with one belonging to a registered user. This is useful when a user wants to synchronize both local and remote wishlists into one wishlist after logging in.
+
+Pass an optional `listKey` to merge a specific guest list (stored under that key) instead of the default guest wishlist—for example, the guest "Save for Later" list. Items are deduplicated by SKU and selected options.
+
+```ts
+const mergeWishlists = async (
+  wishlist: Wishlist,
+  listKey?: string
+): Promise<Wishlist | null>
+```
+
+| Parameter  | Type                    | Req? | Description                                                                                    |
+| ---------- | ----------------------- | ---- | ---------------------------------------------------------------------------------------------- |
+| `wishlist` | [`Wishlist`](#wishlist) | Yes  | The registered user's server wishlist to merge the local items into.                           |
+| `listKey`  | `string`                | No   | The local-storage key of the guest list to merge. Omit it to merge the default guest wishlist. |
+
+### Events
+
+Emits the [`wishlist/data`](./events.md#wishlistdata-emits-and-listens) event with the merged wishlist information.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null`.
+
+## removeProductsFromWishlist
+
+The `removeProductsFromWishlist` function allows you to remove products from a user's wishlist. The function calls the [removeProductsFromWishlist](https://developer.adobe.com/commerce/webapi/graphql/schema/wishlist/mutations/remove-products/) mutation.
+
+Pass an optional `wishlistId` to remove from a specific list instead of the active one. When you omit it, products are removed from the active wishlist.
+
+```ts
+const removeProductsFromWishlist = async (
+  items: Array<Item>,
+  wishlistId?: string,
+  options?: { scope?: string }
+): Promise<Wishlist | null>
+```
+
+| Parameter       | Type          | Req? | Description                                                                                                                                                                                                                                        |
+| --------------- | ------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `items`         | `Array<Item>` | Yes  | An array of wishlist item identifiers to remove from the wishlist.                                                                                                                                                                                 |
+| `wishlistId`    | `string`      | No   | Target a specific list instead of the active one. Omit it to remove from the active wishlist.                                                                                                                                                      |
+| `options.scope` | `string`      | No   | Event channel to broadcast the updated list on, so a container rendered with the same `scope` refreshes. See [Render an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/). |
+
+### Events
+
+When you omit `wishlistId`, emits the [`wishlist/data`](./events.md#wishlistdata-emits-and-listens) event for the active wishlist. When you target a guest list with `wishlistId` and pass `options.scope`, the updated list is broadcast on that scope. Removals from an authenticated specific list are non-emitting. Refresh that container yourself (the drop-in `Wishlist` container handles this in a page-aware way when given a `wishlistId`).
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null`. When targeting a specific list, returns that list's updated data.
+
+## resetWishlist
+
+The `resetWishlist` function resets the wishlist by clearing the current wishlist ID and marking the user as unauthenticated. It returns a promise that resolves to `null`.
+
+```ts
+const resetWishlist = async (): Promise<Wishlist | null>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null`.
+
+## updateProductsInWishlist
+
+The `updateProductsInWishlist` function allows you to update the quantity of products in a user's wishlist. The function calls the [updateProductsInWishlist](https://developer.adobe.com/commerce/webapi/graphql/schema/wishlist/mutations/update-products/) mutation.
+
+```ts
+const updateProductsInWishlist = async (
+  items: { wishlistItemId: string; quantity: number; description: string; selectedOptions?: string[]; enteredOptions?: { uid: string; value: string }[]; }[]
+): Promise<Wishlist | null>
+```
+
+| Parameter         | Type                               | Req? | Description                                                                                                                                                                                                                                                                                                            |
+| ----------------- | ---------------------------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `wishlistItemId`  | `string`                           | Yes  | The unique identifier of the wishlist item to update. This ID is returned in the wishlist data structure when you retrieve a wishlist (not the product SKU). Each item in a wishlist has its own unique ID, even if multiple items reference the same product.                                                         |
+| `quantity`        | `number`                           | Yes  | The new quantity for the item. This replaces the current quantity (it does not increment). For example, setting this to \`2\` will change the quantity to 2, regardless of the previous value. This value must be a positive number.                                                                                   |
+| `description`     | `string`                           | Yes  | A text description.                                                                                                                                                                                                                                                                                                    |
+| `selectedOptions` | `string[]`                         | No   | An array of option UIDs to update the selected product options for configurable products. For example, if a customer wants to change the size from \*\*Medium\*\* to \*\*Large\*\*, you would provide the UID for the Large option. These are the same type of option UIDs used when selecting product options.        |
+| `enteredOptions`  | `{ uid: string; value: string }[]` | No   | An array of custom options that allow text input for customizable products. Each object contains a \`uid\` (the unique identifier for the custom option field from the product data) and a \`value\` (the text the customer entered). These are typically used for personalization like engravings or custom messages. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null`.
+
+## clearPersistedLocalStorage
+
+The `clearPersistedLocalStorage` function removes the persisted wishlist data from local storage. Used during sign-out or wishlist reset flows to clean up guest session data.
+
+```ts
+const clearPersistedLocalStorage = (): void
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getDefaultWishlist
+
+The `getDefaultWishlist` function fetches all wishlists for the authenticated customer and returns the first one as the default. Sets the retrieved wishlist ID in the drop-in state.
+
+```ts
+const getDefaultWishlist = async (): Promise<Wishlist | null>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `null` if the customer has no wishlists.
+
+## getGuestWishlist
+
+The `getGuestWishlist` function retrieves the current guest wishlist from persisted browser storage. Used internally by `initializeWishlist` when the user is not authenticated.
+
+```ts
+const getGuestWishlist = async (): Promise<Wishlist | {}>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or an empty object `{}` when no guest wishlist exists.
+
+## getPersistedWishlistData
+
+The `getPersistedWishlistData` function returns wishlist data from browser storage. Reads from `sessionStorage` for authenticated users and `localStorage` for guests. Returns an empty wishlist object when no data is stored.
+
+```ts
+const getPersistedWishlistData = (guest?: boolean): Wishlist | {}
+```
+
+| Parameter | Type      | Req? | Description                                                                                              |
+| --------- | --------- | ---- | -------------------------------------------------------------------------------------------------------- |
+| `guest`   | `boolean` | No   | When `true`, forces reading from `localStorage` regardless of authentication state. Defaults to `false`. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`Wishlist`](#wishlist) or `{}` when no data is found.
+
+## getWishlistItemFromStorage
+
+The `getWishlistItemFromStorage` function looks up a specific wishlist item in browser storage by its product SKU and option UIDs. Useful for checking whether a product (with specific configuration) is already in the wishlist.
+
+```ts
+const getWishlistItemFromStorage = (
+  productSku: string,
+  optionUIDs?: string[]
+): WishlistItem | undefined
+```
+
+| Parameter    | Type       | Req? | Description                                                                             |
+| ------------ | ---------- | ---- | --------------------------------------------------------------------------------------- |
+| `productSku` | `string`   | Yes  | The SKU of the product to look up.                                                      |
+| `optionUIDs` | `string[]` | No   | An array of selected option UIDs for configurable products. Defaults to an empty array. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns the matching wishlist item or `undefined` when not found.
+
+## setPersistedWishlistData
+
+The `setPersistedWishlistData` function persists wishlist data to browser storage. Writes to `sessionStorage` for authenticated users and `localStorage` for guests. Passing `null` removes the stored wishlist.
+
+```ts
+const setPersistedWishlistData = (data: Wishlist | null): void
+```
+
+| Parameter | Type               | Req? | Description                                                          |
+| --------- | ------------------ | ---- | -------------------------------------------------------------------- |
+| `data`    | `Wishlist \| null` | Yes  | The wishlist data to persist. Pass `null` to remove the stored data. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getAllItemsCacheVersion
+
+The `getAllItemsCacheVersion` function returns the current version number of the all-items cache. The version increments whenever the persisted all-items list is modified, allowing consumers to detect stale data.
+
+```ts
+const getAllItemsCacheVersion = (): number
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `number`.
+
+## setPersistedAllWishlistItems
+
+The `setPersistedAllWishlistItems` function persists a complete list of all wishlist items to browser storage, replacing any previously stored items.
+
+```ts
+const setPersistedAllWishlistItems = (items: Item[]): void
+```
+
+| Parameter | Type     | Req? | Description                                  |
+| --------- | -------- | ---- | -------------------------------------------- |
+| `items`   | `Item[]` | Yes  | The full array of wishlist items to persist. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## getPersistedAllWishlistItems
+
+The `getPersistedAllWishlistItems` function returns all persisted wishlist items from browser storage.
+
+```ts
+const getPersistedAllWishlistItems = (): Item[]
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `Item[]`.
+
+## clearPersistedAllWishlistItems
+
+The `clearPersistedAllWishlistItems` function removes all persisted wishlist items from browser storage.
+
+```ts
+const clearPersistedAllWishlistItems = (): void
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## addToPersistedAllWishlistItems
+
+The `addToPersistedAllWishlistItems` function appends items to the persisted all-items list in browser storage.
+
+```ts
+const addToPersistedAllWishlistItems = (items: Item[]): void
+```
+
+| Parameter | Type     | Req? | Description                   |
+| --------- | -------- | ---- | ----------------------------- |
+| `items`   | `Item[]` | Yes  | The wishlist items to append. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## removeFromPersistedAllWishlistItems
+
+The `removeFromPersistedAllWishlistItems` function removes items from the persisted all-items list in browser storage.
+
+```ts
+const removeFromPersistedAllWishlistItems = (items: Item[]): void
+```
+
+| Parameter | Type     | Req? | Description                   |
+| --------- | -------- | ---- | ----------------------------- |
+| `items`   | `Item[]` | Yes  | The wishlist items to remove. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns `void`.
+
+## findInPersistedAllWishlistItems
+
+The `findInPersistedAllWishlistItems` function looks up an item in the persisted all-items list by its product SKU and option UIDs. Useful for checking whether a product (with a specific configuration) is already in the wishlist across all pages.
+
+```ts
+const findInPersistedAllWishlistItems = (
+  sku: string,
+  optionUIDs?: string[]
+): Item | undefined
+```
+
+| Parameter    | Type       | Req? | Description                                                                             |
+| ------------ | ---------- | ---- | --------------------------------------------------------------------------------------- |
+| `sku`        | `string`   | Yes  | The SKU of the product to look up.                                                      |
+| `optionUIDs` | `string[]` | No   | An array of selected option UIDs for configurable products. Defaults to an empty array. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns the matching wishlist item or `undefined` when not found.
+
+## Data Models
+
+The following data models are used by functions in this drop-in.
+
+### StoreConfigModel
+
+The `StoreConfigModel` object is returned by the following functions: [`getStoreConfig`](#getstoreconfig).
+
+```ts
+interface StoreConfigModel {
+  wishlistIsEnabled: boolean;
+  wishlistMaxNumber: number;
+  wishlistMultipleListIsEnabled: boolean;
+}
+```
+
+### Wishlist
+
+The `Wishlist` object is returned by the following functions: [`addProductsToWishlist`](#addproductstowishlist), [`createWishlist`](#createwishlist), [`getWishlistById`](#getwishlistbyid), [`getWishlists`](#getwishlists), [`initializeWishlist`](#initializewishlist), [`mergeWishlists`](#mergewishlists), [`removeProductsFromWishlist`](#removeproductsfromwishlist), [`resetWishlist`](#resetwishlist), [`updateProductsInWishlist`](#updateproductsinwishlist).
+
+```ts
+interface Wishlist {
+  id: string;
+  name?: string;
+  updated_at: string;
+  sharing_code: string;
+  items_count: number;
+  items: Item[];
+}
+```
