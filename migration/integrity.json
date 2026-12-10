@@ -793,6 +793,111 @@
       "errors": []
     },
     {
+      "page": "dropins/order/containers/create-return.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/customer-details.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-cancel-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-comments.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-cost-summary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-product-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-returns.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-search.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/order-status.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/returns-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/containers/shipping-status.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/order/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/payment-services/containers/apple-pay.mdx",
       "pass": true,
       "errors": []

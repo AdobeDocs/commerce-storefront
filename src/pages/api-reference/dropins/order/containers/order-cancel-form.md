@@ -1,0 +1,40 @@
+---
+title: OrderCancelForm container
+description: Collect cancellation reasons and submit the cancel request with
+  form options aligned to your Adobe Commerce Admin cancel workflow and customer
+  messaging on the storefront.
+---
+
+# OrderCancelForm container
+
+The `OrderCancelForm` container provides a cancellation form that allows users to select reasons for canceling an order and perform the cancellation operation.
+
+![OrderCancelForm container](../../../images/5c065fff37d4-order-cancel-form.png)
+
+&#x20;OrderCancelForm container
+
+## Configurations
+
+The \`OrderCancelForm container provides the following configuration options:
+
+| Options           | Type            | Req? | Description                                                                                |
+| ----------------- | --------------- | ---- | ------------------------------------------------------------------------------------------ |
+| orderRef          | string          | Yes  | ID of the order to be canceled.                                                            |
+| pickerProps       | PickerProps     | No   | Configuration for the picker used to display and select the reason for order cancellation. |
+| submitButtonProps | ButtonProps     | No   | Configuration for the button used to submit the order cancellation.                        |
+| cancelReasons     | PickerOption\[] | Yes  | An array of reasons available for order cancellation.                                      |
+
+## Example
+
+The `OrderCancelForm` container is not directly integrated within the boilerplate, but it is delivered as part of the `OrderStatus` container. However, the `OrderCancelForm` container can also be used independently to create custom implementations.
+
+Here’s an integration example from the drop-in component development environment:
+
+```javascript
+provider.render(OrderCancelForm, {
+ orderRef: "",
+ pickerProps: {} <PickerProps>,
+ submitButtonProps: {} <ButtonProps>,
+ cancelReasons: [] <PickerOption[]>,
+})(containerWrapper);
+```

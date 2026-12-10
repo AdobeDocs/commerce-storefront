@@ -1,0 +1,63 @@
+---
+title: Order
+description: Learn about the features and functions of the order drop-in component.
+---
+
+# Order
+
+The order drop-in component provides a comprehensive set of tools and containers designed to manage and display order-related data across various pages and scenarios. It simplifies the implementation of order management functionality and supports seamless integration with both customer accounts and guest user workflows.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Part of seller-assisted buying
+
+The `OrderStatus` container labels orders placed by an administrator during an assisted session. This label belongs to the cross-drop-in [seller-assisted buying](../user-account/seller-assisted-buying.md) feature. Read that overview first for the end-to-end flow and Admin setup.
+
+## Architecture
+
+The order drop-in component consists of multiple containers that display order details on different pages, such as:
+
+- Order data containers display order details within the customer account, guest user areas, and on the order confirmation page.
+- Returned merchandise authorization (RMA) containers guide users through the return process and display a list of created return requests.
+- The `OrderSearch` container enables guest users to locate their orders using a combination of email, last name, and order number. This ensures easy access to order details even for users without an account. (Logged-in customers can also use this form.)
+
+The component's initialization process helps manage data retrieval and event emission, ensuring that containers receive the necessary data without individual fetching.
+
+This modular architecture allows for efficient, reusable, and highly customizable implementations of order and return workflows, making it ideal for both standard and advanced e-commerce use cases. In addition, the implementation of order and return details pages includes elements such as headers, which are implemented at the boilerplate level rather than provided directly by the drop-in containers. These elements, including `commerce-order-header` and `commerce-return-header` blocks, are covered as part of the overall framework for order and return details layouts, but are distinct from the drop-in container set.
+
+The following diagrams provide a visual composition of the order details and return details pages:
+
+![Order details containers](../../images/2fb392df753d-order-details-containers.png)
+
+Order details containers
+
+![Return details containers](../../images/fed32730f823-return-details-containers.png)
+
+Return details containers
+
+## Supported Commerce features
+
+The following table provides an overview of the Adobe Commerce order and return features that the order component supports:
+
+| Feature                                                                        | Status    |
+| ------------------------------------------------------------------------------ | --------- |
+| Cancel order (with email confirmation)                                         | Supported |
+| Create a return                                                                | Supported |
+| Filter orders by time or purchase date                                         | Supported |
+| Look up a specific order by email, last name, and order number (`OrderSearch`) | Supported |
+| Reorder                                                                        | Supported |
+| Search orders (for example keyword search across order history)                | Roadmap   |
+| View list of orders on the account                                             | Supported |
+| View order comments marked visible on storefront in Commerce Admin             | Supported |
+| View order status                                                              | Supported |
+| View return status                                                             | Supported |
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Order lookup versus order search
+
+The supported row for `OrderSearch` covers locating a known order when the shopper already has email, last name, and order number. The roadmap row covers richer search (for example, keyword search across the full order list in the account area).
+
+## See also
+
+- [Seller-assisted buying](../user-account/seller-assisted-buying.md) — extends this drop-in so the `OrderStatus` container labels orders placed by an administrator during an assisted session.
