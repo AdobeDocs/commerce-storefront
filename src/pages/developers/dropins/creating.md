@@ -89,7 +89,7 @@ If `npx` is not found, ensure Node.js and npm are installed.
 
 More Info
 
-For more details on *Elsie CLI* commands and their usage, visit this documentation page: [Elsie CLI](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/cli/).
+For more details on *Elsie CLI* commands and their usage, visit this documentation page: [Elsie CLI](../../api-reference/sdk/cli.md).
 
 ### Explore the project structure
 

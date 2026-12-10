@@ -6,7 +6,7 @@
     - [Developers](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/)
     - [Authors](authors/index.md)
     - [How-tos](how-tos/index.md)
-    - [API Reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/reference/)
+    - [API Reference](api-reference/index.md)
     - [Releases](releases/index.md)
 
 - subPages:
@@ -252,7 +252,7 @@
           - [Instrument analytics events](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-analytics-events/)
           - [Publish an add-to-cart event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-add-to-cart-event/)
           - [Publish a product page view event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-product-page-view-event/)
-    - [API Reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/reference/)
+    - [API Reference](api-reference/index.md)
       - [B2C Drop-Ins](api-reference/dropins/index.md)
         - [Cart](api-reference/dropins/cart/index.md)
           - [Quick Start](api-reference/dropins/cart/quick-start.md)
@@ -545,7 +545,7 @@
             - [QuickOrderItems](api-reference/dropins-b2b/quick-order/containers/quick-order-items.md)
             - [QuickOrderMultipleSku](api-reference/dropins-b2b/quick-order/containers/quick-order-multiple-sku.md)
             - [QuickOrderVariantsGrid](api-reference/dropins-b2b/quick-order/containers/quick-order-variants-grid.md)
-      - [Storefront SDK](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/)
+      - [Storefront SDK](api-reference/sdk/index.md)
         - [SDK Components](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/overview/)
           - [Accordion](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/accordion/)
           - [ActionButton](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/actionbutton/)
@@ -613,8 +613,8 @@
           - [getFormErrors](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/utilities/getformerrors/)
           - [getFormValues](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/utilities/getformvalues/)
           - [getPathValue](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/utilities/getpathvalue/)
-        - [SDK CLI](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/cli/)
-      - [Dropins AI tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/reference/dropins-ai-tools/)
+        - [SDK CLI](api-reference/sdk/cli.md)
+      - [Dropins AI tools](api-reference/dropins-ai-tools.md)
       - API Playgrounds
         - [Introduction](https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/)
         - [Commerce API Playground](https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/commerce-services/)
