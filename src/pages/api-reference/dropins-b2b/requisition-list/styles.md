@@ -1,0 +1,165 @@
+---
+title: Requisition List styles
+description: CSS classes and customization examples for the Requisition List drop-in.
+---
+
+# Requisition List styles
+
+Customize the Requisition List drop-in using CSS classes and design tokens. This page covers the Requisition List-specific container classes and customization examples. For comprehensive information about design tokens, responsive breakpoints, and styling best practices, see [Styling Drop-In Components](../../../developers/dropins/styling/index.md).
+
+## Customization example
+
+Add this to the CSS file of the specific [commerce block](https://github.com/hlxsites/aem-boilerplate-commerce/blob/main/blocks/) where you're using the Requisition List drop-in.
+
+For a complete list of available design tokens (colors, spacing, typography, and more), see the [Design tokens reference](../../../developers/dropins/styling/index.md#design-tokens-reference).
+
+**styles/styles.css**
+
+```diff
+ .requisition-list-view__batch-actions {
+-  --batch-actions-background: #f0f4f8;
++  --batch-actions-background: var(--color-brand-800);
+ }
+```
+
+## Container classes
+
+The Requisition List drop-in uses BEM-style class naming. Use the browser DevTools to inspect elements and find specific class names.
+
+```css
+/* BatchActions */
+.requisition-list-view__batch-actions {}
+.requisition-list-view__batch-actions-buttons {}
+.requisition-list-view__batch-actions-count-badge {}
+.requisition-list-view__batch-actions-delete-icon {}
+.requisition-list-view__batch-actions-left {}
+.requisition-list-view__batch-actions-select-label {}
+.requisition-list-view__batch-actions-select-toggle {}
+.requisition-list-view__batch-actions-select-toggle--active {}
+.requisition-list-view__bulk-actions {}
+
+/* EmptyList */
+.empty-list {}
+
+/* NotFound */
+.not-found {}
+
+/* PageSizePicker */
+.page-size-picker {}
+.page-size-picker__label {}
+.page-size-picker__select {}
+
+/* PaginationItemsCounter */
+.pagination-items-counter {}
+
+/* ProductListTable */
+.requisition-list-view-product-list-table-container {}
+.requisition-list-view-product-list-table-container__submit-container {}
+.requisition-list-view-product-list-table__checkbox {}
+.requisition-list-view-product-list-table__discount-container {}
+.requisition-list-view-product-list-table__index-container {}
+.requisition-list-view-product-list-table__item-container {}
+.requisition-list-view-product-list-table__item-details {}
+.requisition-list-view-product-list-table__low-stock {}
+.requisition-list-view-product-list-table__out-of-stock {}
+.requisition-list-view-product-list-table__product-configurable-name {}
+.requisition-list-view-product-list-table__product-name {}
+.requisition-list-view-product-list-table__quantity {}
+.requisition-list-view-product-list-table__sku {}
+.requisition-list-view-product-list-table__thumbnail {}
+
+/* RequisitionListActions */
+.requisition-list-actions {}
+.requisition-list-actions--selectable {}
+.requisition-list-actions__title {}
+
+/* RequisitionListForm */
+.requisition-list-form {}
+.requisition-list-form__actions {}
+.requisition-list-form__form {}
+.requisition-list-form__notification {}
+.requisition-list-form__title {}
+.requisition-list-form_progress-spinner {}
+
+/* RequisitionListGridWrapper */
+.dropin-button--tertiary {}
+.requisition-list-empty-list {}
+.requisition-list-grid-wrapper__actions {}
+.requisition-list-grid-wrapper__add-new {}
+.requisition-list-grid-wrapper__content {}
+.requisition-list-grid-wrapper__list-header {}
+.requisition-list-grid-wrapper__name__description {}
+.requisition-list-grid-wrapper__name__title {}
+.requisition-list-grid-wrapper__pagination {}
+.requisition-list-grid-wrapper__pagination-picker {}
+.requisition-list__alert-wrapper {}
+
+/* RequisitionListHeader */
+.requisition-list-header {}
+.requisition-list-header__action-link {}
+.requisition-list-header__action-link--disabled {}
+.requisition-list-header__actions {}
+.requisition-list-header__back {}
+.requisition-list-header__back-arrow {}
+.requisition-list-header__back-link {}
+.requisition-list-header__description {}
+.requisition-list-header__main {}
+.requisition-list-header__public-tag {}
+.requisition-list-header__title {}
+.requisition-list-header__title-section {}
+
+/* RequisitionListModal */
+.dropin-modal {}
+.dropin-modal__body--full {}
+.dropin-modal__body--medium {}
+.dropin-modal__content {}
+.dropin-modal__header-title {}
+.dropin-modal__header-title-content {}
+.requisition-list-modal {}
+.requisition-list-modal--overlay {}
+.requisition-list-modal__buttons {}
+.requisition-list-modal__spinner {}
+
+/* RequisitionListPicker */
+.dropin-card--secondary {}
+.dropin-card__content {}
+.requisition-list-picker__form {}
+.requisition-list-picker__actions {}
+.requisition-list-picker__available-lists {}
+
+/* RequisitionListSelector */
+.requisition-list-actions {}
+.requisition-list-modal {}
+
+/* RequisitionListView */
+.requisition-list-view__container {}
+.requisition-list-view__loading {}
+.requisition-list-view__pagination {}
+.requisition-list-view__pagination-picker {}
+
+/* ShareRequisitionListContent */
+.share-requisition-list-content {}
+.share-requisition-list-content__actions {}
+.share-requisition-list-content__divider-secondary {}
+.share-requisition-list-content__field {}
+.share-requisition-list-content__instruction {}
+.share-requisition-list-content__link-row {}
+.share-requisition-list-content__loading {}
+.share-requisition-list-content__multi-select {}
+.share-requisition-list-content__recipient {}
+.share-requisition-list-content__recipient-list {}
+.share-requisition-list-content__success {}
+
+/* SharedRequisitionList */
+.shared-requisition-list__alert-wrapper {}
+.shared-requisition-list__container {}
+.shared-requisition-list__loading {}
+.shared-requisition-list__preview {}
+.shared-requisition-list__preview-details {}
+.shared-requisition-list__preview-row {}
+.shared-requisition-list__preview-label {}
+.shared-requisition-list__preview-value {}
+.shared-requisition-list__actions {}
+.shared-requisition-list__table-wrapper {}
+.shared-requisition-list__product {}
+```

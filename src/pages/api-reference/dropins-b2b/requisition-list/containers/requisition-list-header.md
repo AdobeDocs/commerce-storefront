@@ -1,0 +1,57 @@
+---
+title: RequisitionListHeader Container
+description: Learn about the RequisitionListHeader container in the Requisition
+  List drop-in.
+---
+
+# RequisitionListHeader Container
+
+Displays header information for a requisition list including name, description, and action buttons.
+
+## Configuration
+
+The `RequisitionListHeader` container provides the following configuration options:
+
+| Parameter                    | Type                              | Req? | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| ---------------------------- | --------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `requisitionList`            | `RequisitionList`                 | Yes  | Provides the requisition list data object containing name, description, and metadata. Required to display the list information in the header. Contains all list details needed for rendering the header section.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `routeRequisitionListGrid`   | `function`                        | No   | Generates the URL for navigating back to the requisition list grid view. Returns a URL string or performs navigation. Use to implement breadcrumb navigation, back buttons, or integrate with your application's routing system.                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `onUpdate`                   | `function`                        | No   | Callback function to handle requisition list updates when the name or description changes. Use to refresh the parent component or show success notifications.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `onAlert`                    | `function`                        | No   | Callback function to handle alert notifications when alerts are displayed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| `enrichConfigurableProducts` | `function`                        | No   | Enriches the configurable products contained in requisition list items. Takes an array of items and returns the same array with configured product data attached.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| `currentCustomerEmail`       | `string`                          | No   | Email address of the currently authenticated customer. When provided, this user is excluded from the list of selectable share recipients inside the share modal.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `routeSharedRequisitionList` | `(relativeUrl: string) => string` | No   | Called with the relative share URL to format the final share link. The URL is built as `/<storefront_path>?requisition_id=<token>`. For company lists, it uses `requisition_list_share_storefront_path` (default: `customer/requisition-list-sharing`), and sharing requires `requisition_list_sharing_enabled` to be `true`. For public lists, it uses `requisition_list_public_share_storefront_path`, and sharing requires `requisition_list_public_sharing_enabled` to be `true`. Use this callback to prepend the domain or change the path. By default, the relative URL is used as-is. Example: `(url) => window.location.origin + url` for an absolute URL. |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `RequisitionListHeader` container:
+
+```js
+import { render as provider } from '@dropins/storefront-requisition-list/render.js';
+import { RequisitionListHeader } from '@dropins/storefront-requisition-list/containers/RequisitionListHeader.js';
+
+await provider.render(RequisitionListHeader, {
+  requisitionList: undefined, // Auto-populated from drop-in state, or provide explicitly
+  routeRequisitionListGrid: () => '/customer/requisition-lists',
+  onUpdate: (update) => console.log('Update', update),
+  currentCustomerEmail: 'current.user@example.com',
+  routeSharedRequisitionList: (url) => window.location.origin + url,
+})(block);
+```
+
+<InlineAlert slots="heading, text1, text2, text3" variant="info" />
+
+### Public requisition lists
+
+When `requisition_list_public_sharing_enabled` is `true` in the store configuration, the header also does the following:
+
+- Shows a **Make Public** or **Make Private** button that changes the list's status through [`updateRequisitionList`](../functions.md#updaterequisitionlist). After the change, the container calls `onUpdate` and `onAlert`.
+- Shows a read-only **Public** tag next to the list name while the list is public.
+- Opens the **Share** modal in public mode for public lists. See [`ShareRequisitionListContent`](./share-requisition-list-content.md).
+- Adds the **Make this requisition list public** checkbox to the rename modal.
+
+When the setting is `false`, none of these controls appear.

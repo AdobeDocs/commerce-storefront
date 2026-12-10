@@ -403,6 +403,86 @@
       "errors": []
     },
     {
+      "page": "dropins-b2b/requisition-list/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/requisition-list-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/requisition-list-grid.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/requisition-list-header.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/requisition-list-selector.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/requisition-list-view.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/share-requisition-list-content.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/containers/shared-requisition-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/requisition-list/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/cart/containers/cart-summary-grid.mdx",
       "pass": true,
       "errors": []

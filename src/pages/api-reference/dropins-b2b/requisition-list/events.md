@@ -1,0 +1,147 @@
+---
+title: Requisition List Events and Data
+description: Learn about the events used by the Requisition List drop-in and the
+  data available within those events.
+---
+
+# Requisition List Events and Data
+
+The **Requisition List** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+
+## Events reference
+
+[//]: # "EVENTS_TABLE_START"
+
+| Event                                                                        | Direction         | Description                                          |
+| ---------------------------------------------------------------------------- | ----------------- | ---------------------------------------------------- |
+| [requisitionList/alert](#requisitionlistalert-emits-and-listens)             | Emits and listens | Emitted when an alert or notification is triggered.  |
+| [requisitionList/data](#requisitionlistdata-emits-and-listens)               | Emits and listens | Emitted when data is available or changes.           |
+| [requisitionList/initialized](#requisitionlistinitialized-emits-and-listens) | Emits and listens | Emitted when the component completes initialization. |
+| [requisitionLists/data](#requisitionlistsdata-emits-and-listens)             | Emits and listens | Emitted when data is available or changes.           |
+
+[//]: # "EVENTS_TABLE_END"
+
+## Event details
+
+The following sections provide detailed information about each event, including its direction, event payload, and usage examples.
+
+### `requisitionList/alert` (emits and listens)
+
+Emitted when the drop-in shows an alert or notification related to requisition list actions.
+
+#### Event payload
+
+```typescript
+RequisitionListActionPayload
+```
+
+See [`RequisitionListActionPayload`](#requisitionlistactionpayload) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('requisitionList/alert', (payload) => {
+  console.log('requisitionList/alert event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `requisitionList/data` (emits and listens)
+
+Triggered when data is available or changes. It emits and listens for updates to a single requisition list.
+
+#### Event payload
+
+```typescript
+RequisitionList | null
+```
+
+See [`RequisitionList`](#requisitionlist) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('requisitionList/data', (payload) => {
+  console.log('requisitionList/data event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `requisitionList/initialized` (emits and listens)
+
+Triggered when the component completes initialization.
+
+#### Event payload
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('requisitionList/initialized', (payload) => {
+  console.log('requisitionList/initialized event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `requisitionLists/data` (emits and listens)
+
+Triggered when data is available or changes. It emits and listens for updates to the collection of requisition lists.
+
+#### Event payload
+
+```typescript
+RequisitionList[] | null
+```
+
+See [`RequisitionList`](#requisitionlist) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('requisitionLists/data', (payload) => {
+  console.log('requisitionLists/data event received:', payload);
+  // Add your custom logic here
+});
+```
+
+## Data Models
+
+The following data models are used in event payloads for this drop-in.
+
+### RequisitionList
+
+Used in: [`requisitionList/data`](#requisitionlistdata-emits-and-listens), [`requisitionLists/data`](#requisitionlistsdata-emits-and-listens).
+
+```ts
+interface RequisitionList {
+  uid: string;
+  name: string;
+  description: string;
+  updated_at: string;
+  items_count: number;
+  items: Item[];
+  page_info?: PageInfo;
+}
+```
+
+### RequisitionListActionPayload
+
+Used in: [`requisitionList/alert`](#requisitionlistalert-emits-and-listens).
+
+```ts
+interface RequisitionListActionPayload {
+  action: 'add' | 'delete' | 'update' | 'move' | 'moveToList' | 'copyToList' | 'create' | 'import';
+  type: 'success' | 'error';
+  context: 'product' | 'requisitionList';
+  skus?: string[];    // for product-related actions
+  message?: string[]; // for uncontrolled/custom messages
+  listName?: string;  // for import success message substitution
+}
+```
