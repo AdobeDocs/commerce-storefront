@@ -1,7 +1,7 @@
 {
-  "total": 435,
+  "total": 504,
   "offset": 0,
-  "limit": 435,
+  "limit": 504,
   "data": [
     {
       "page": "/",
@@ -16,7 +16,14 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-ai-tools",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/api-reference/dropins-b2b/",
@@ -2056,18 +2063,382 @@
       "lastUpdated": "12/10/2026"
     },
     {
+      "page": "/api-reference/package-archive/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/package-archive/v247",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/package-archive/v248",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/cli",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/accordion",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/actionbutton",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/actionbuttongroup",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/alertbanner",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/breadcrumbs",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/button",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/card",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/cartitem",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/cartlist",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/checkbox",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/colorswatch",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/contentgrid",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
       "page": "/api-reference/sdk/components/divider",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/field",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/header",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/api-reference/sdk/components/icon",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/illustratedmessage",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/image",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/imageswatch",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/incrementer",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/inlinealert",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/input",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/inputdate",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/inputfile",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/inputpassword",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/liveregion",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/modal",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/multiselect",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/pagination",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/picker",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/portal",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/price",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/pricerange",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/productitemcard",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/progressspinner",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/radiobutton",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/skeleton",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/table",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/tag",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/textarea",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/textswatch",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/components/togglebutton",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/design/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/design/base",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/design/colors",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/design/grid",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/design/shapes",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/design/spacing",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/api-reference/sdk/design/typography",
@@ -2077,11 +2448,123 @@
       "lastUpdated": "12/8/2026"
     },
     {
+      "page": "/api-reference/sdk/reference/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/graphql",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/initializer",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/links",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/recaptcha",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/render",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/reference/vcomponent",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/classlist",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/debounce",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
       "page": "/api-reference/sdk/utilities/deepmerge",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
       "lastUpdated": "12/8/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/getcookie",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/getformerrors",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/getformvalues",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/sdk/utilities/getpathvalue",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/authors/",
@@ -2726,7 +3209,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/developers/dropins/extend-or-create",
