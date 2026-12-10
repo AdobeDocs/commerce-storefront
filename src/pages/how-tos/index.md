@@ -15,46 +15,46 @@ Start here when your task involves authoring storefront content rather than chan
 
 ### Pages and blocks
 
-| How-to                                                                                                                          | Result                                                              |
-| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [Create a commerce page](../authors/getting-started/create-commerce-page.md)                                                    | Build a category page with commerce blocks and metadata.            |
-| [Build a category page manually](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/manual-category-page/) | Author a category page and its search engine optimization metadata. |
-| [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/)             | Place and configure a supported Commerce or content block.          |
-| [Add page metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-page-metadata/)                 | Set the page's title, description, and other page-level properties. |
-| [Apply section styling](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/apply-section-styling/)         | Apply a supported style to the section around your blocks.          |
+| How-to                                                                       | Result                                                              |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| [Create a commerce page](../authors/getting-started/create-commerce-page.md) | Build a category page with commerce blocks and metadata.            |
+| [Build a category page manually](./manual-category-page.md)                  | Author a category page and its search engine optimization metadata. |
+| [Add a block to a page](./add-block-to-page.md)                              | Place and configure a supported Commerce or content block.          |
+| [Add page metadata](./add-page-metadata.md)                                  | Set the page's title, description, and other page-level properties. |
+| [Apply section styling](./apply-section-styling.md)                          | Apply a supported style to the section around your blocks.          |
 
 ### Products and campaigns
 
-| How-to                                                                                                                                                      | Result                                                                          |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [Preview a product](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/preview-product/)                                               | View live product data in the shared template and check a real product URL.     |
-| [Feature a product on a campaign page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/feature-product-on-campaign-page/)           | Display one product's shopping controls on a campaign page.                     |
-| [Add supporting content to product pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-supporting-content-to-product-pages/) | Place headings, images, or companion blocks around the shared product template. |
-| [Show enrichment content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-enrichment-content/)                                 | Show supporting content only for selected products or categories.               |
-| [Show targeted content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/)                                     | Show content to selected customer groups, segments, or cart-rule audiences.     |
-| [Add product recommendations](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/)                         | Display a recommendation unit on a storefront page.                             |
+| How-to                                                                                  | Result                                                                          |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [Preview a product](./preview-product.md)                                               | View live product data in the shared template and check a real product URL.     |
+| [Feature a product on a campaign page](./feature-product-on-campaign-page.md)           | Display one product's shopping controls on a campaign page.                     |
+| [Add supporting content to product pages](./add-supporting-content-to-product-pages.md) | Place headings, images, or companion blocks around the shared product template. |
+| [Show enrichment content](./show-enrichment-content.md)                                 | Show supporting content only for selected products or categories.               |
+| [Show targeted content](./show-targeted-content.md)                                     | Show content to selected customer groups, segments, or cart-rule audiences.     |
+| [Add product recommendations](./add-product-recommendations.md)                         | Display a recommendation unit on a storefront page.                             |
 
 ### Labels and experiments
 
-| How-to                                                                                                                                        | Result                                                                      |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [Change labels and placeholders](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/change-labels-and-placeholders/)     | Update the words shoppers see in commerce blocks.                           |
-| [Create a page experiment](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/create-page-experiment/)                   | Connect an alternate page to the original and compare versions in preview.  |
-| [Test alternate storefront labels](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/test-alternate-storefront-labels/) | Give one experiment variant different labels without changing the original. |
+| How-to                                                                    | Result                                                                      |
+| ------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| [Change labels and placeholders](./change-labels-and-placeholders.md)     | Update the words shoppers see in commerce blocks.                           |
+| [Create a page experiment](./create-page-experiment.md)                   | Connect an alternate page to the original and compare versions in preview.  |
+| [Test alternate storefront labels](./test-alternate-storefront-labels.md) | Give one experiment variant different labels without changing the original. |
 
 ### Publishing and translation
 
-| How-to                                                                                                                                  | Result                                                                                      |
-| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [Copy content between projects](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/copy-content-between-projects/) | Copy storefront content to another Document Authoring project, then preview and publish it. |
-| [Translate storefront content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/)   | Translate documents into another language and hand off Commerce-specific checks.            |
-| [Submit a storefront sitemap](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/submit-storefront-sitemap/)       | Submit your sitemap to Google Search Console and check its processing status.               |
+| How-to                                                              | Result                                                                                      |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Copy content between projects](./copy-content-between-projects.md) | Copy storefront content to another Document Authoring project, then preview and publish it. |
+| [Translate storefront content](./translate-storefront-content.md)   | Translate documents into another language and hand off Commerce-specific checks.            |
+| [Submit a storefront sitemap](./submit-storefront-sitemap.md)       | Submit your sitemap to Google Search Console and check its processing status.               |
 
 ### Checkout agreements
 
-| How-to                                                                                                                        | Result                                                   |
-| ----------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| [Add terms and conditions](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-terms-and-conditions/) | Add agreement documents and checkbox labels to checkout. |
+| How-to                                                    | Result                                                   |
+| --------------------------------------------------------- | -------------------------------------------------------- |
+| [Add terms and conditions](./add-terms-and-conditions.md) | Add agreement documents and checkbox labels to checkout. |
 
 For authoring concepts and block settings, see the [authoring guide](../authors/authoring/index.md) and [commerce block reference](../authors/authoring/blocks.md).
 

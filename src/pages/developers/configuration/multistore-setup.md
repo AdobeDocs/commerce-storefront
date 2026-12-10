@@ -351,7 +351,7 @@ Use session storage to verify configuration loads properly and identifies the co
 
 After setting up infrastructure, prepare content for each locale.
 
-1. **Translate content files** in the `/en-ca/` and `/fr-ca/` folders using the [Localization (Document Authoring Tool)](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/) workflow.
+1. **Translate content files** in the `/en-ca/` and `/fr-ca/` folders using the [Localization (Document Authoring Tool)](../../how-tos/translate-storefront-content.md) workflow.
 
 2. **Complete Commerce-specific tasks**: Follow [Commerce localization tasks](../dropins/localization/commerce-tasks.md) to:
    - Translate drop-in placeholder files (`cart.json`, `checkout.json`, `pdp.json`)
@@ -451,7 +451,7 @@ Your multistore infrastructure is now ready to support multiple locales with pro
 
 ## Related resources
 
-- [Content localization](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/) — Automated translation using da.live
+- [Content localization](../../how-tos/translate-storefront-content.md) — Automated translation using da.live
 - [Storefront Configuration](../project-setup/commerce-configuration.md) — Complete config.json reference
 - [Wishlist multistore support](../../api-reference/dropins/wishlist/multistore.md) — Per-store-view wishlist data isolation
 - [Analytics](../production/instrumentation.md) — Analytics configuration for store views

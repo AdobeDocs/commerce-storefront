@@ -29,10 +29,10 @@ Read the table from top to bottom:
 
 ### Where is my block?
 
-If a block does not appear on the page when previewed, the most common cause is a block name that does not match the spelling on that block's [reference page](./blocks.md). If the block appears but looks wrong or empty, check the content rules on that block's [reference page](./blocks.md), or use [Personalization setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/) for `targeted-block`.
+If a block does not appear on the page when previewed, the most common cause is a block name that does not match the spelling on that block's [reference page](./blocks.md). If the block appears but looks wrong or empty, check the content rules on that block's [reference page](./blocks.md), or use [Personalization setup](../../how-tos/show-targeted-content.md) for `targeted-block`.
 
 ## Add a block to your document
 
-Follow [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/) to create the table, configure its rows, and preview and publish the result.
+Follow [Add a block to a page](../../how-tos/add-block-to-page.md) to create the table, configure its rows, and preview and publish the result.
 
 For an end-to-end example that covers metadata, a commerce block, and section styling, work through [Create your first commerce page](../getting-started/create-commerce-page.md).

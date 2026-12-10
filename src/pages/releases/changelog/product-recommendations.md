@@ -125,4 +125,4 @@ June 25, 2025
 
 ## Product Recommendations v1.0.0
 
-Initial release of the Product Recommendations drop-in component, including accompanying [developer](../../api-reference/dropins/recommendations/index.md) and [merchant](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/) documentation.
+Initial release of the Product Recommendations drop-in component, including accompanying [developer](../../api-reference/dropins/recommendations/index.md) and [merchant](../../how-tos/add-product-recommendations.md) documentation.

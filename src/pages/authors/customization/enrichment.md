@@ -51,7 +51,7 @@ The enrichment system will automatically match your content to products and cate
 
 ## Add content blocks
 
-You can place ordinary content and supported blocks above or below the Commerce block in its document. Content added to the shared product-page template applies to every page using that template. Follow [Add supporting content to product pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-supporting-content-to-product-pages/) for the authoring steps.
+You can place ordinary content and supported blocks above or below the Commerce block in its document. Content added to the shared product-page template applies to every page using that template. Follow [Add supporting content to product pages](../../how-tos/add-supporting-content-to-product-pages.md) for the authoring steps.
 
 ![Product details document in Document Authoring with a recommendation content block placed below the commerce product block](../images/29babb0aa180-AddContent.png)
 
@@ -59,7 +59,7 @@ Add enrichment blocks
 
 ## Add enrichment blocks
 
-Enrichment blocks select supporting content using product and category metadata. Follow [Show enrichment content for selected products or categories](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-enrichment-content/) to create a matching document and check where it appears.
+Enrichment blocks select supporting content using product and category metadata. Follow [Show enrichment content for selected products or categories](../../how-tos/show-enrichment-content.md) to create a matching document and check where it appears.
 
 ![Document source showing an enrichment block table wrapped above and below a commerce block for conditional content placement](../images/1fdaf1c2db11-AddEnrichmentBlock.png)
 

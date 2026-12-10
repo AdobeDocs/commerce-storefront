@@ -7,7 +7,7 @@ description: Verify multistore configuration, translate drop-in placeholder
 
 # Commerce localization tasks
 
-After translating your storefront content using [Document Authoring](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/), complete these Commerce-specific tasks.
+After translating your storefront content using [Document Authoring](../../../how-tos/translate-storefront-content.md), complete these Commerce-specific tasks.
 
 <InlineAlert slots="heading, text1, text2" variant="info" />
 

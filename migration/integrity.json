@@ -1723,7 +1723,42 @@
       "errors": []
     },
     {
+      "page": "how-tos/add-block-to-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/add-page-metadata.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/add-supporting-content-to-product-pages.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/apply-section-styling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/change-labels-and-placeholders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/create-commerce-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/create-page-experiment.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/feature-product-on-campaign-page.mdx",
       "pass": true,
       "errors": []
     },
@@ -1734,6 +1769,31 @@
     },
     {
       "page": "how-tos/luma-bridge.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/manual-category-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/preview-product.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/show-enrichment-content.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/submit-storefront-sitemap.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/test-alternate-storefront-labels.mdx",
       "pass": true,
       "errors": []
     },
@@ -2198,7 +2258,27 @@
       "errors": []
     },
     {
+      "page": "merchants/content-customizations/personalization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "merchants/content-customizations/prerendered-product-pages.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/content-customizations/product-recommendations.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/content-customizations/terms-and-conditions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/edge-delivery-services/content-migration.mdx",
       "pass": true,
       "errors": []
     },
@@ -2229,6 +2309,11 @@
     },
     {
       "page": "merchants/quick-start/choose-visual-editor.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "merchants/quick-start/content-localization.mdx",
       "pass": true,
       "errors": []
     },

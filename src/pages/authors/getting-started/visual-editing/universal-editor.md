@@ -20,7 +20,7 @@ For new storefronts, use [Experience Workspace](./experience-workspace.md) inste
 
 - [Editing documents in DA.live](https://docs.da.live/authors/guides/editing-docs) — Learn the authoring basics.
 - [Commerce Picker](./commerce-picker.md) — Select products, categories, and variants from your catalog in the Universal Editor.
-- [Localize content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/) — Translate storefront content.
+- [Localize content](../../../how-tos/translate-storefront-content.md) — Translate storefront content.
 
 ## More help on this topic
 

@@ -76,7 +76,7 @@ A block table in Content view renders as a block in Layout view. Its first row n
 - **Settings:** The rows below the name, with a setting on the left and its value on the right.
 - **Layout view:** Shows the page as shoppers see it. Settings such as **Hide Heading** change what appears.
 
-See [Block table structure](./authoring/block-tables.md) for the row types and [Add a block to a page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-block-to-page/) for the steps.
+See [Block table structure](./authoring/block-tables.md) for the row types and [Add a block to a page](../how-tos/add-block-to-page.md) for the steps.
 
 ## Create your first page
 
@@ -91,7 +91,7 @@ Choose an [author how-to](../how-tos/index.md#how-tos-for-authors) for a specifi
 - [Find a Commerce block](./authoring/blocks.md): Look up blocks for B2C and B2B storefronts by task.
 - [Enhance the storefront](./customization/index.md): Enrich product content and add experiments, personalization, recommendations, and terms and conditions.
 - [Manage and publish](./publishing/index.md): Schedule and migrate content, manage redirects and sitemaps, and understand platform limits.
-- [Localize content](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/): Translate authored content and prepare localized storefront pages.
+- [Localize content](../how-tos/translate-storefront-content.md): Translate authored content and prepare localized storefront pages.
 
 ## More help on this topic
 

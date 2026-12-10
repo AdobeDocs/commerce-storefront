@@ -52,8 +52,8 @@ If you are new to Commerce blocks, read [Author and developer tasks](../getting-
 
 Some blocks require additional setup and configuration beyond the basic block reference:
 
-- [Personalization setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/) - Add personalized content to your storefront.
-- [Product Recommendations setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/) - Set up intelligent product recommendations.
+- [Personalization setup](../../how-tos/show-targeted-content.md) - Add personalized content to your storefront.
+- [Product Recommendations setup](../../how-tos/add-product-recommendations.md) - Set up intelligent product recommendations.
 
 ## Using commerce blocks
 

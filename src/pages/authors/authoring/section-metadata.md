@@ -29,7 +29,7 @@ Both can be used on the same page but serve different purposes.
 
 ## How to use section metadata
 
-Follow [Apply section styling](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/apply-section-styling/) to create or update the table, choose a supported style, and check the result. The properties below describe the available settings.
+Follow [Apply section styling](../../how-tos/apply-section-styling.md) to create or update the table, choose a supported style, and check the result. The properties below describe the available settings.
 
 ## Example
 

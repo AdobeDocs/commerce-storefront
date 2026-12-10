@@ -60,7 +60,7 @@ A static price filter defines a fixed price range in the filter rule. It does no
 ### How context is supplied
 
 - **PDP pages**: The Commerce boilerplate block reads `currentProduct` from the Adobe Client Data Layer (ACDL) product context. You do not need to pass `currentProduct` in block configuration.
-- **Non-PDP pages**: There is no product context on PLP, cart, home, and similar pages. For **anchor-based** unit types, set `currentsku` in the [product-recommendations block configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-recommendations/#configuration). Add `currentprice` only when the unit uses dynamic or relative price filter operators.
+- **Non-PDP pages**: There is no product context on PLP, cart, home, and similar pages. For **anchor-based** unit types, set `currentsku` in the [product-recommendations block configuration](../../../../how-tos/add-product-recommendations.md#configuration). Add `currentprice` only when the unit uses dynamic or relative price filter operators.
 - **Context-free unit types**: Omit `currentProduct`. The dropin renders with `recId` alone on any page type.
 
 <InlineAlert slots="heading, text1" variant="warning" />

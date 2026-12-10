@@ -17,7 +17,7 @@ Product pages are excluded by default. If your developer has configured [AEM Com
 
 ## Submit your sitemap to Google Search Console
 
-Follow [Submit a storefront sitemap to Google Search Console](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/submit-storefront-sitemap/) to submit the confirmed production sitemap URL and check its processing status. Submission does not guarantee crawling or indexing within a particular time.
+Follow [Submit a storefront sitemap to Google Search Console](../../how-tos/submit-storefront-sitemap.md) to submit the confirmed production sitemap URL and check its processing status. Submission does not guarantee crawling or indexing within a particular time.
 
 <InlineAlert slots="heading, text1" variant="info" />
 

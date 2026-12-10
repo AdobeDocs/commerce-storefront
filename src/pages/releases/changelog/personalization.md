@@ -77,6 +77,6 @@ June 25, 2025
 
 ## Personalization v1.0.0
 
-Initial release of the personalization drop-in component, including accompanying [developer](../../api-reference/dropins/personalization/index.md) and [merchant](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/show-targeted-content/) documentation.
+Initial release of the personalization drop-in component, including accompanying [developer](../../api-reference/dropins/personalization/index.md) and [merchant](../../how-tos/show-targeted-content.md) documentation.
 
 This component provides a set of tools and containers designed to display content conditionally, based on Adobe Commerce customer groups, segments, and cart price rules.
