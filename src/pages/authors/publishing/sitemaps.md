@@ -31,7 +31,7 @@ For most storefronts, the automatic sitemap is enough. Contact your developer if
 
 - Your site supports multiple languages and search engines are indexing the wrong locale.
 - Your catalog has grown large enough that a single sitemap file cannot hold all product URLs. See [File and content limits](./file-limits.md) for the per-file limits.
-- You need custom configuration such as `hreflang` tags for a [multi-store setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/multistore-setup/).
+- You need custom configuration such as `hreflang` tags for a [multi-store setup](../../developers/configuration/multistore-setup.md).
 
 If you restructured your URLs, set up [Redirects](./redirects.md) to preserve SEO value from the old paths.
 

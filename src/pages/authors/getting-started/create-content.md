@@ -36,7 +36,7 @@ See [Experience Workspace](./visual-editing/experience-workspace.md) for storefr
 
 Images and other media follow your team's asset workflow. If your storefront integrates Adobe Experience Manager (AEM) Assets, ask your project administrator which assets are available and what access you need.
 
-See [AEM Assets integration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-assets-configuration/) for the integration requirements. Asset integration is a project setup task, not a step to repeat for each page.
+See [AEM Assets integration](../../developers/configuration/aem-assets-configuration.md) for the integration requirements. Asset integration is a project setup task, not a step to repeat for each page.
 
 ## Content and Commerce blocks
 

@@ -42,7 +42,7 @@ Once you have confirmed your eligibility, you can access Adobe Commerce drop-ins
 Before implementing drop-ins in your storefront, ensure that you have:
 
 - An active Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license
-- The [Compatibility Package](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/storefront-compatibility/) installed on your Adobe Commerce backend
+- The [Compatibility Package](../../configuration/compatibility-package/index.md) installed on your Adobe Commerce backend
 - A modern JavaScript development environment
 - Familiarity with Adobe Commerce APIs and storefront development
 
@@ -122,5 +122,5 @@ For licensing questions or concerns, contact your Adobe account representative o
 
 ## Additional resources
 
-- [Compatibility Package](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/storefront-compatibility/)
+- [Compatibility Package](../../configuration/compatibility-package/index.md)
 - [Getting started guide](../quick-start.md)
