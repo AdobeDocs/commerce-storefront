@@ -253,7 +253,7 @@
           - [Publish an add-to-cart event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-add-to-cart-event/)
           - [Publish a product page view event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-product-page-view-event/)
     - [API Reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/reference/)
-      - [B2C Drop-Ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/)
+      - [B2C Drop-Ins](api-reference/dropins/index.md)
         - [Cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/)
           - [Quick Start](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/quick-start/)
           - [Initialization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/initialization/)
