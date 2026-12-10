@@ -7,7 +7,7 @@ description: Reference for the Adobe Client Data Layer (ACDL) analytics event
 
 # Analytics events
 
-When you substitute a drop-in with a custom block, that block no longer automatically emits the [Adobe Client Data Layer (ACDL)](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/#adobe-client-data-layer-acdl) events the drop-in would have sent. This reference describes how the analytics event lifecycle works and lists the events each drop-in emits, so your custom implementation can reproduce them.
+When you substitute a drop-in with a custom block, that block no longer automatically emits the [Adobe Client Data Layer (ACDL)](../production/instrumentation.md#adobe-client-data-layer-acdl) events the drop-in would have sent. This reference describes how the analytics event lifecycle works and lists the events each drop-in emits, so your custom implementation can reproduce them.
 
 See the [Instrument analytics events](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-analytics-events/) tutorial for step-by-step guidance.
 
@@ -15,7 +15,7 @@ See the [Instrument analytics events](https://experienceleague.adobe.com/en/tool
 
 ### Tip
 
-This page covers ACDL analytics events, a different system from the event bus used for drop-in-to-drop-in communication. For that system, see [Events](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) and [Common events reference](./common-events.md). For ACDL configuration and AEP forwarding, see [Analytics instrumentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/) and [Adobe Experience Platform](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/adobe-experience-platform/).
+This page covers ACDL analytics events, a different system from the event bus used for drop-in-to-drop-in communication. For that system, see [Events](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/events/) and [Common events reference](./common-events.md). For ACDL configuration and AEP forwarding, see [Analytics instrumentation](../production/instrumentation.md) and [Adobe Experience Platform](../production/adobe-experience-platform.md).
 
 ## How analytics events work
 

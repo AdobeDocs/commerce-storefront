@@ -11,7 +11,7 @@ The Product Details drop-in provides a comprehensive product display page with i
 
 ### Prerequisite: SKU and URL normalization
 
-On AEM prerender storefronts, SKU and path normalization affects shopper actions. A product can appear in search, on the PLP, and on the PDP but still fail add-to-cart if the SKU or product URL does not follow documented lowercase and path conventions. Read [SEO indexing](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/indexing/) and [AEM prerender](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-prerender/) before you assume a product-type limitation.
+On AEM prerender storefronts, SKU and path normalization affects shopper actions. A product can appear in search, on the PLP, and on the PDP but still fail add-to-cart if the SKU or product URL does not follow documented lowercase and path conventions. Read [SEO indexing](../../../developers/production/seo/indexing.md) and [AEM prerender](../../../developers/production/seo/aem-prerender.md) before you assume a product-type limitation.
 
 ## Quick example
 

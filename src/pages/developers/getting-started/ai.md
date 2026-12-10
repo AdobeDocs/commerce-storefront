@@ -143,7 +143,7 @@ Use a real request to check your editor's configuration, rather than relying on 
 
    Ask the agent to use `commerce-extensibility`'s `search-commerce-docs` tool for storefront styling guidance. Check the actual tool result. A sign-in, access, or connection error is a failed check, not a successful citation. Report that limitation rather than claiming all tools work.
 
-If the request cannot read the project, confirm the workspace directory. If the skills do not appear, check their location and restart the agent. For drop-in server connection errors, see the [AI tools FAQ](https://experienceleague.adobe.com/en/tools/commerce-storefront/troubleshooting/faq/#dropins-ai-tools).
+If the request cannot read the project, confirm the workspace directory. If the skills do not appear, check their location and restart the agent. For drop-in server connection errors, see the [AI tools FAQ](../production/troubleshooting/faq.md#dropins-ai-tools).
 
 A successful lookup proves that the connection works, but not that a proposed code change is correct. To judge the change, check the reference information against your project's installed package versions.
 

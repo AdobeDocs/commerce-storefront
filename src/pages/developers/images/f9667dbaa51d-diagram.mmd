@@ -1,0 +1,55 @@
+flowchart TB
+  subgraph subGraph0["<strong>App Builder Workspace</strong>"]
+      direction TB
+      A["Product Change Detector<br/>(publishes products upon change)"]:::appBuilder
+      B["Product List Scraper<br/>(fetch and store list)"]:::appBuilder
+      C["PDP Renderer<br/>(generates/stores pages)"]:::appBuilder
+      D[("Blob Store")]:::storage
+      A --> D
+      B --> D
+      C --> D
+  end
+
+  E["AEM Admin API<br/>configures overlay link<br/>to App Builder blob store"]:::api
+  F["Edge Delivery Services<br/>serves HTML from overlay<br/>at product URLs"]:::helix
+
+  subgraph subGraph1["<strong>Product Page</strong>"]
+      direction TB
+      G["Embedded markup with product data<br/>and attributes, injected ahead of time"]:::embedded
+      H["Description"]:::prerendered
+      I["Product image carousel"]:::prerendered
+      J["Price<br/>Stock qty"]:::dynamic
+      K["More<br/>Customer-defined fields"]:::dynamic
+  end
+
+  subgraph subGraph2["<strong>Consumers</strong>"]
+      direction TB
+      L["SEO / AI systems"]
+      M["AI Scrapers<br/>(read markup, no js)"]
+      N["Googlebot<br/>(reads JSON-LD, Rendered page)"]
+      O["Other crawlers<br/>(read markup, no js)"]
+  end
+
+  P["Catalog service<br/>(high frequency data)"]:::api
+  Q["API for price retrieval"]:::api
+
+  D -->|HTML stored in blob store| E
+  E -->|Overlay configured| F
+  F -->|Edge Delivery Services serves the final page| subGraph1
+  subGraph1 --> subGraph2
+  G --> H
+  G --> I
+  H --> subGraph2
+  I --> subGraph2
+  P -->|Provides data| J
+  Q -->|Provides data| J
+  P -->|Provides data| K
+
+  classDef appBuilder fill:#e3f2fd,stroke:#2962FF,color:#2962FF
+  classDef storage fill:#fff3e0,stroke:#f57c00
+  classDef helix fill:#e8f5e9,stroke:#388e3c
+  classDef embedded fill:#fff9c4,stroke:#f57f17
+  classDef prerendered fill:#c8e6c9,stroke:#388e3c
+  classDef dynamic fill:#ffcdd2,stroke:#c62828
+  classDef api fill:#fce4ec,stroke:#c2185b
+

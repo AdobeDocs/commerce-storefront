@@ -64,6 +64,6 @@ Prices, stock quantities, and personalized recommendations load separately to en
 
 Contact your development team or Adobe Commerce support for help with product page issues or prerendering questions.
 
-[Developer documentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-prerender/)
+[Developer documentation](../../developers/production/seo/aem-prerender.md)
 
 Technical setup and configuration details for developers

@@ -33,7 +33,7 @@
       "devsite": "developers/ai-tools/dropins-ai-tools.md",
       "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
       "sourceHash": "c23960b548a75de8f85f444337ff267bfb015e883265c5e0f18f392ae9098ae1",
-      "outputHash": "1973b7baea94543e525bbb5c560162d79dabb562c4ebe5c942c7ad7c888860ec",
+      "outputHash": "322789ee919420b3aa4061137a88dfe90ed0fa20f4a1771a21c4cb8805e52bb0",
       "components": [
         "TabItem",
         "Tabs"
@@ -47,7 +47,7 @@
       "devsite": "developers/getting-started/ai.md",
       "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
       "sourceHash": "0a476a72f062454f613639c1c786b4e97faf7a8bca96f9b5175a8a1a2e22e234",
-      "outputHash": "b77213bbc6d37e2879e1b2d559dcefe2fc89a71fa728499aa7c7425e577e11d5",
+      "outputHash": "0866ce8ed8e8421b77284fbe81f831511e10aca648ff4dd05a8c2e53115cd7e6",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -129,7 +129,7 @@
       "devsite": "developers/configuration/content-delivery-network.md",
       "sha": "e382bfb0f882bdbcaee5710daa5df67d4d3d5ae4",
       "sourceHash": "aa0913dfae2c996c1581d113d64e22ccba842e25981f2e35bb7263a46430475b",
-      "outputHash": "07349b999d0c30dc39c48343c404b263dc22d777b4e73ef5defeb186342b52a4",
+      "outputHash": "4042a1fe387c5104cc2a2e6a2a14f7dedf850a59a7fa33f11db64a03e137bb58",
       "components": [
         "Badge"
       ],
@@ -235,7 +235,7 @@
       "devsite": "developers/configuration/multistore-setup.md",
       "sha": "4f7085a2df8a6edd3db008df99cd575e1871eae3",
       "sourceHash": "5dfb1dd2f0780b6562c71a812647d619d392d4fa4b5e260bb5c553e3ba9f7e10",
-      "outputHash": "874fe39047f9418887c5d31c272ef40081a2d14d82b997132ffa3a7aa8298996",
+      "outputHash": "09717fbea13224583ac58ca5adf6ecbfee1234772154df5a208c31403fffd658",
       "components": [
         "FileTree",
         "Task",
@@ -3066,7 +3066,7 @@
       "devsite": "api-reference/dropins/product-details/index.md",
       "sha": "15ec560a4171eaac0b448a7ee05e93812d7933b7",
       "sourceHash": "f6798bd7896332733072cb0282616aab00545990a021655ebc4fd232b2a837ac",
-      "outputHash": "0d17ea4b68fd207f8d5ecef99779d98635badcaf2bbf39bc388a14f7f798d4c6",
+      "outputHash": "b7348fcf67323b0bc220b4011fe7fac8c36891e648dc6e63e0f8605279596d27",
       "components": [
         "Badge",
         "Diagram"
@@ -3095,7 +3095,7 @@
       "devsite": "api-reference/dropins/product-details/quick-start.md",
       "sha": "c45b58edcef5b236a854cd9a21cc456dff099d2b",
       "sourceHash": "f7c6b592aa95f8ad21d9f36a294449801d3c661ba0e329cb4ec083fedf355fb3",
-      "outputHash": "28b95828da94a3e5129f980a42ca9364a62424b83dc864b0be5b6d81189632c6",
+      "outputHash": "865efef445f39bfb9676726f5c2cc5b00efdc61700016e5d6199349a9ee71bbb",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4148,7 +4148,7 @@
       "devsite": "developers/dropins/analytics-events.md",
       "sha": "73b7e4fbde5251f9854a0423b43dd654f6de9d0a",
       "sourceHash": "b23980abbed16871268898212fe1b086ab06ed37dfec0ea79585ed0e6ebc6de4",
-      "outputHash": "f6ea7d3794c54b16a53f283668d50455ca84ab9d5b406d26410ff003d7eaf6ed",
+      "outputHash": "1a0848d9fe083e7e46a21996eba5f7137b88708cf90ad02bf0f39291a31a1c3a",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4305,14 +4305,202 @@
       }
     },
     {
+      "page": "launch/adobe-experience-platform.mdx",
+      "url": "/setup/analytics/adobe-experience-platform/",
+      "devsite": "developers/production/adobe-experience-platform.md",
+      "sha": "85277973883e9d2b6fbe47b8cbfbfda679e4a580",
+      "sourceHash": "5dec290c3272704b42b0e132b0e36312a7276fdddc902eb5ee21a27be7c3a155",
+      "outputHash": "d01eabad0b1d29450710cc20de393aa7bd4c5c135a41b7603ad136e708d20dd8",
+      "components": [
+        "Diagram",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "developers/images/355ec1f19aaf-aep-architecture-1024.png"
+      ],
+      "assetHashes": {
+        "developers/images/355ec1f19aaf-aep-architecture-1024.png": "355ec1f19aafa5b856124a5f003817d1bb84aa537aaa9d3d34c691ca27e9b59f"
+      }
+    },
+    {
+      "page": "launch/aem-prerender.mdx",
+      "url": "/setup/configuration/aem-prerender/",
+      "devsite": "developers/production/seo/aem-prerender.md",
+      "sha": "e86ff37634cc6ccbf9652d8783be50cbf0f60dde",
+      "sourceHash": "19d933d3962edc2cfbf4155d57b03b9d4f60a92be0e2c9ae9239d6c4bd7ac45b",
+      "outputHash": "7c37e615b399501cabe7e8c2e3c844e8a76013af3ecf5dcd2a7d81df9a64fd74",
+      "components": [
+        "Diagram",
+        "LinkCard",
+        "Term"
+      ],
+      "assets": [
+        "developers/images/8b9529ababb7-diagram.mmd",
+        "developers/images/8b9529ababb7-diagram.png",
+        "developers/images/d5cb8690d786-diagram.mmd",
+        "developers/images/d5cb8690d786-diagram.png",
+        "developers/images/f9667dbaa51d-diagram.mmd",
+        "developers/images/f9667dbaa51d-diagram.png",
+        "developers/images/4628758827bd-diagram.mmd",
+        "developers/images/4628758827bd-diagram.png"
+      ],
+      "assetHashes": {
+        "developers/images/8b9529ababb7-diagram.mmd": "782df3d120cd83187a2b9ff9a5be9b90f60904546472ffb8d161a6bc616fe977",
+        "developers/images/8b9529ababb7-diagram.png": "487a440b839bf803599896cd4a8ad7462dea4353867395f64ee1be05236cd999",
+        "developers/images/d5cb8690d786-diagram.mmd": "0f260bc9e4dd0441214a2ebaba3ed67260a629e2023741dcb5f8a1278548ddc7",
+        "developers/images/d5cb8690d786-diagram.png": "4f8d60d3301de5b4dc974c782ebee0963758b8ec70769a52852a5178cf4877c7",
+        "developers/images/f9667dbaa51d-diagram.mmd": "6aca8651fe457c088878487333a30f333773debdd7e22db93d82d6b21714cfc4",
+        "developers/images/f9667dbaa51d-diagram.png": "ee06207689f999d940f4676e2e2e8811302c3f2a9b102d94273492c0b1ec4f42",
+        "developers/images/4628758827bd-diagram.mmd": "ed78250b612a2729d894fd60b2dd24234f323690c6599e63bb28433b8ec44b52",
+        "developers/images/4628758827bd-diagram.png": "3c74072fbe049bc27ed3753be193fa26f641843cc00df750f6f831e7f61b1a86"
+      }
+    },
+    {
+      "page": "launch/browser-compatibility.mdx",
+      "url": "/get-started/browser-compatibility/",
+      "devsite": "developers/production/browser-compatibility.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "2791030edd6e731d06a1d7f5d91b73bf5960094b1cb1bbf1d3180598ef8c8def",
+      "outputHash": "01e2d134125259ed723453e225bc8e891fa58beb6f3084d9fb1f78a09f7d5eb9",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/consent.mdx",
+      "url": "/setup/analytics/consent/",
+      "devsite": "developers/production/consent.md",
+      "sha": "b7affa68b0d2f90617da8dd496e691e007088d4d",
+      "sourceHash": "b5b45cfe71f7f303fbe399644dbd8ca6cb643803a950572d01a3ee0d078e818d",
+      "outputHash": "304f7f370cc4a10cb7ea39a2a4c7ac3efadcf2b896ed7be96c8db9a1e74befa6",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/index.mdx",
+      "url": "/setup/launch/",
+      "devsite": "developers/production/index.md",
+      "sha": "b7affa68b0d2f90617da8dd496e691e007088d4d",
+      "sourceHash": "71cdfaddbf9e98823c60c030bfc15656eb6c5c9b1acf2f263c832cb595dada65",
+      "outputHash": "c13de3b67876f00cea9368b08d2218a96f6a09c46e061c130bb711b962157001",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/indexing.mdx",
+      "url": "/setup/seo/indexing/",
+      "devsite": "developers/production/seo/indexing.md",
+      "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
+      "sourceHash": "4c42f6f7b4195f812c7b73d13a7913a7ad69c661160b2f2feb8277a560cdff7a",
+      "outputHash": "11bdda6b462b4cc349bac165b1207945c601b1e914fc2962956f27582f7c04df",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/instrumentation.mdx",
+      "url": "/setup/analytics/instrumentation/",
+      "devsite": "developers/production/instrumentation.md",
+      "sha": "85277973883e9d2b6fbe47b8cbfbfda679e4a580",
+      "sourceHash": "1614d1fe45af1a85f40219a7a3a772b10ba56d16594dfc05f245376e17d04a44",
+      "outputHash": "8fd3dc3aa1ebcf0e4fead9a0cee9c40b3af0b54bbe8ee4d4ffff57770b3bc646",
+      "components": [
+        "TabItem",
+        "Tabs"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "launch/launch-checklist.mdx",
       "url": "/setup/launch/launch-checklist/",
       "devsite": "developers/launch-checklist.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "7d84a1527f1174934d02e8e423226a89906ff9c25745af6282ce48e95a11949f",
-      "outputHash": "9077a9d44d74ca7e24b4866219d0896289161c70c51cb3ab70ad6559d1b7f545",
+      "outputHash": "1097504eb267b618db76c5e9b2c0020438a0df6bcf095271da7a7a87ff6c1498",
       "components": [
         "Checklist"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/metadata.mdx",
+      "url": "/setup/seo/metadata/",
+      "devsite": "developers/production/seo/metadata.md",
+      "sha": "b8474e20fa09004dd69237a96a1c428fcecdd06a",
+      "sourceHash": "c0657a3666a783b126d90a4461561c652499eb4965231af388518b6ce943f5dc",
+      "outputHash": "8acc311efe58110ae176e1e88613dcb712e1517604ff85ff21c59e980ec184a1",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/performance.mdx",
+      "url": "/get-started/performance/",
+      "devsite": "developers/production/performance.md",
+      "sha": "b7affa68b0d2f90617da8dd496e691e007088d4d",
+      "sourceHash": "94ed1e989d3432689cd205b1aee615f15c1801c1a670fac7b561680b5d181004",
+      "outputHash": "6df09fd60b9f36dea15797d921dde59628daa50121346c7399d957a0b7a1a841",
+      "components": [
+        "LinkCard",
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/platform-limits.mdx",
+      "url": "/setup/seo/platform-limits/",
+      "devsite": "developers/production/seo/platform-limits.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "f07c087ab7b2b5efaa4804c7ed035ed482d2ea8770ad5048abafbebc665921a8",
+      "outputHash": "3d81bc4a4157cb94818053273492a5f01af031ce4d6c155dbede8fbb3aaddbc8",
+      "components": [
+        "LinkCard"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/seo.mdx",
+      "url": "/setup/seo/",
+      "devsite": "developers/production/seo/index.md",
+      "sha": "6b055ea3e8a1f052492ebced43eac61eb43f1a09",
+      "sourceHash": "a3382d60825451b89be805da54fe03c766702ed5844463ae65ca84aaae58f57b",
+      "outputHash": "63eb8d508671ef5ca24220f9d48848691fdc3f3ec948e87fd582b76d149cbef6",
+      "components": [
+        "LinkCard"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/sitemaps.mdx",
+      "url": "/setup/seo/sitemaps/",
+      "devsite": "developers/production/seo/sitemaps.md",
+      "sha": "790172454b27201c7261067699c159c710e5b1ed",
+      "sourceHash": "a7bc58ce8755ea83522990343d8711934c9f44e7b7be19c082aef6804de1ea17",
+      "outputHash": "27ffb0a2fed2fb2335922f9d322e76b31134fd9770c653bfeafd6ddedb841fbb",
+      "components": [
+        "LinkCard"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "launch/ssr-and-crawlability.mdx",
+      "url": "/setup/seo/ssr-and-crawlability/",
+      "devsite": "developers/production/seo/ssr-and-crawlability.md",
+      "sha": "4013ddd630d5540fe681155e6e0315071f0e0582",
+      "sourceHash": "6417ccde40413df088cbd9512aa29cb536df1b885150ba7ba94a16b6f8b7a566",
+      "outputHash": "8abfad257ee81f560e0fd0c92b138d5804bbbf094a1ce317126e5f28da01eb12",
+      "components": [
+        "Task",
+        "Tasks"
       ],
       "assets": [],
       "assetHashes": {}
@@ -5355,7 +5543,7 @@
       "devsite": "authors/publishing/prerendered-product-pages.md",
       "sha": "a84a361680ce2dc68e0a444923b5eb8c2f8d9046",
       "sourceHash": "5eac6415fbe73e1c22ef667aa15a18900c092d06d090ed0ae441dad45b71a344",
-      "outputHash": "e448ce37bfc7309c1d0053df39735bf97540c9b8f0e3a9b71f167b49f74db42c",
+      "outputHash": "c0fe1444a06654440e9aac8b0408847c9698d6df436d6be428e15459ee44da74",
       "components": [
         "Diagram",
         "LinkCard",
@@ -5423,7 +5611,7 @@
       "devsite": "authors/publishing/sitemaps.md",
       "sha": "6b055ea3e8a1f052492ebced43eac61eb43f1a09",
       "sourceHash": "e5e9c67cf150b2c8697053860e6be4a185b1a8f88d022984c34c06e511fca199",
-      "outputHash": "c4ea1747ff6af7565ff92ba3f623c24c7e066963ea7ffa34ab42664b1fef3ef2",
+      "outputHash": "562c56d9b2d15381e3fe3fa0ec44ae1bcaac5fbefb031353570bf9e5dc305bea",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5583,7 +5771,7 @@
       "devsite": "api-reference/dropins-ai-tools.md",
       "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
       "sourceHash": "3c720c207b187ac12ac8d85ad68042d523304021633df0a09995c3d718568d7d",
-      "outputHash": "54f955bb7e9cf797b5baf38f5dad1edde27fb2deaa0f7a4b619b8dc691be99a7",
+      "outputHash": "0bff1894aba73c5484e7babfdd17cab2888f0beb0d020e59c7db358ad89d56cc",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5740,7 +5928,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "66be84cd1634716a4a819bd3180e8941aae8b2e090e5cea4d04bac2208ba3d69",
+      "outputHash": "a3fb0e241edd57be74525a77557bf782373102461e7a3031199491616993a67f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5751,7 +5939,7 @@
       "devsite": "releases/changelog/boilerplate.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "e1229153a322e2bc9f9b39563c57bcebbc48a4d74f4afb065e4b96318ef6dd93",
-      "outputHash": "2c865e1df392455d8db39f87d5599c0837877bd7d0238df1450b4a32c2f56473",
+      "outputHash": "0a70e475730dd489498bad0787d442aa9c83de7d2655383d82d8098d92a7a2ab",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -7274,6 +7462,60 @@
       "assetHashes": {
         "developers/images/9d2b49a0bb31-findstyles.webp": "9d2b49a0bb3162dc87d329f3d6a4fa589445337e9e617a7e02994a167e762489"
       }
+    },
+    {
+      "page": "troubleshooting/faq.mdx",
+      "url": "/troubleshooting/faq/",
+      "devsite": "developers/production/troubleshooting/faq.md",
+      "sha": "6b055ea3e8a1f052492ebced43eac61eb43f1a09",
+      "sourceHash": "c6a53de56191a50df2fce118527ec32333e6b90a9d0208a12922ad7b1d48c539",
+      "outputHash": "2e960165dbaf00df4969b0219a4fa852149c393675fc140c0cd7139c7788abd0",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "developers/images/f579af53205c-forgot-password-template.png",
+        "developers/images/37bc0d52669f-forgot-password-template-config.png",
+        "developers/images/e43ccf9824b6-eds-x-error-header.png",
+        "developers/images/63efa8efc8ee-eds-pdp-url-path.png",
+        "developers/images/68b942d91cdb-product-view-uppercase-sku.png"
+      ],
+      "assetHashes": {
+        "developers/images/f579af53205c-forgot-password-template.png": "f579af53205c996869c0143e7ce205a952886871ec4894e55731d9c2009f78bf",
+        "developers/images/37bc0d52669f-forgot-password-template-config.png": "37bc0d52669ffd8bfc81a53a356e8c52ed77baaddc01d6b8485340f0a0731302",
+        "developers/images/e43ccf9824b6-eds-x-error-header.png": "e43ccf9824b6d9e63da030ba11b52d455e8828432884eb7fb1d03657811575ee",
+        "developers/images/63efa8efc8ee-eds-pdp-url-path.png": "63efa8efc8ee5c90d1fe64c5f209317a1c46554e938304683bd262b9589d387d",
+        "developers/images/68b942d91cdb-product-view-uppercase-sku.png": "68b942d91cdb90cf3e3ab78dbafe6a00afe40c2b6025191ae8a0bc8c60990cda"
+      }
+    },
+    {
+      "page": "troubleshooting/pagespeed-issues.mdx",
+      "url": "/troubleshooting/pagespeed-issues/",
+      "devsite": "developers/production/troubleshooting/pagespeed-issues.md",
+      "sha": "e5f8f94a9814b3ed55c42cf606ba37780b479bd6",
+      "sourceHash": "09358c8a438b3e53b7c8990d5b664aad685c144686f7a3b68094832c26cb4aac",
+      "outputHash": "4f57ddc96410da59260c9f74314a18e77a82101be33fbacbae16f0bb9e0f9d04",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "developers/images/63abb7c495a1-pagespeed-404.webp"
+      ],
+      "assetHashes": {
+        "developers/images/63abb7c495a1-pagespeed-404.webp": "63abb7c495a1bf6c0fb6037e408db4db51519daabcb8d37a9a41da0e49feb499"
+      }
+    },
+    {
+      "page": "troubleshooting/too-many-requests.mdx",
+      "url": "/troubleshooting/too-many-requests/",
+      "devsite": "developers/production/troubleshooting/too-many-requests.md",
+      "sha": "e3f4d960108494585516a5529d11bc32294118b4",
+      "sourceHash": "dfe15ca539e177a342f245652d191c8428f424d84b728600e9c0b252e7973120",
+      "outputHash": "37dc7bc70ebedd74a12a8e6d40a68c3c963607dc088783c277fb3a325762abb8",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
     },
     {
       "page": "videos/add-product-lines-to-cart-summary.mdx",

@@ -1,0 +1,86 @@
+---
+title: SEO indexing
+description: Guidelines for canonical URLs, redirects, sitemaps, and multi-store
+  crawling on Adobe Commerce storefronts with Edge Delivery Services.
+---
+
+# SEO indexing
+
+This page covers URL and crawling concerns so search engines index the right Adobe Commerce storefront pages on Edge Delivery Services. For how indexing fits with platform SEO and metadata on first-load HTML, start with [SEO overview](./index.md).
+
+These recommendations come from customer and partner storefront projects on Edge Delivery Services. Use them to keep URLs, canonical signals, and crawlers aligned.
+
+### Canonical URLs
+
+- When product detail pages (PDPs) have multiple URLs, set a consistent canonical URL for each product.
+- Make sure that canonical URLs do not point to redirects (301).
+
+### Configurable products
+
+For configurable products, ensure that the canonical URL is set to the parent product URL. Without this, Google may index child product URLs instead, creating duplicate content issues.
+
+### URL format of catalog pages
+
+The default PDP URL format is:
+
+```plaintext
+/products/{urlKey}/{sku}
+```
+
+The `urlKey` carries the SEO-relevant product name, and the `sku` is required for Catalog Service queries. You can customize the format, but changes to the URL structure require CDN configuration.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Lowercase SKUs in URLs
+
+The Commerce boilerplate enforces lowercase SKUs in all product URLs to comply with Edge Delivery Services [document naming restrictions](./platform-limits.md#document-naming-and-url-format). The `getProductLink(urlKey, sku)` function handles this automatically. If your existing product URLs use uppercase SKUs, add redirects from the old paths to the new lowercase ones. See [SEO metadata](./metadata.md) for implementation details.
+
+### Multi-store setups
+
+For [multi-store setups](../../configuration/multistore-setup.md) or stores supporting multiple locales:
+
+- Verify a [correct hreflang setup](https://www.aem.live/developer/sitemap#specifying-the-primary-language-manually). You can validate using the [hreflang Tags Testing Tool](https://technicalseo.com/tools/hreflang/).
+
+- Verify that catalog GET request URLs include a `cb` query parameter derived from the [configured headers](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#headers). In the Storefront Services context, these include `Magento-*` store headers. With [Merchandising Services](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), they include `AC-View-ID` and any configured price book or policy headers. The header values do not need to appear as readable text in the URL.
+
+  ### Catalog context in cache keys
+
+  A shared cache must distinguish requests for different stores or catalog views. The `cb` parameter gives those requests different URLs even when the GraphQL query is the same.
+
+### Cache-busting query parameter
+
+The [storefront catalog client](https://github.com/hlxsites/aem-boilerplate-commerce/blob/main/scripts/commerce.js) adds a cache-busting parameter named `cb` when it builds the catalog endpoint URL.
+
+The storefront builds the URL as follows:
+
+- Collects the merged `headers.all` and `headers.cs` values with `getHeaders('cs')`.
+- Creates a short hash, five characters by default, from that header object.
+- Adds the hash to the catalog URL as `cb`.
+
+The hash uses the configured header values, not a fixed list of header names. It therefore includes `AC-*` headers without a separate implementation for Merchandising Services. No additional cache-busting configuration is needed for either header model.
+
+After changing static configuration, [reload the configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#confirm-the-loaded-configuration) and inspect a new catalog request. Confirm that the request has the intended headers and a `cb` value for that context.
+
+This check covers static storefront configuration. It does not confirm that the storefront rebuilds the endpoint URL whenever shopper context changes while the storefront is running.
+
+### Redirects
+
+The Edge Delivery Services redirect sheet handles most migration-time URL changes: removing `.html` suffixes, restructuring content paths, and remapping product URLs after a replatform. Create the redirect list as a spreadsheet called `redirects` in the root of your project folder. Each row maps a source path to a destination URL or path. Preview changes before publishing so stakeholders can verify them on the `.page` preview site.
+
+The redirect sheet matches URL paths only. The `Source` column accepts a relative path, so query parameters are not part of the match. It cannot target individual search terms like `/search?q=running`. For that use case, see the [search redirects how-to](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/search-redirects/). For CDN-level wildcard redirects, see [CDN configuration](../../configuration/content-delivery-network.md).
+
+If you are migrating from Adobe Commerce on Cloud (PaaS) to Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer, PaaS URL rewrites (Marketing > SEO & Search > URL Rewrites) don't transfer automatically. Add any active ones as rows in the EDS redirect sheet.
+
+For the full reference — spreadsheet column names, wildcard CDN redirects, and SEO guidance for site migrations — see [Redirects on AEM.live](https://www.aem.live/docs/redirects).
+
+### Sitemaps
+
+Edge Delivery Services generates a sitemap automatically upon publication. Commerce storefronts often require additional sitemap configuration to support prerendered catalog pages, multi-store `hreflang` tags, and large catalogs that exceed the 50,000-URL-per-file limit.
+
+See [Sitemaps](./sitemaps.md) for configuration options and Commerce-specific guidance.
+
+### Other
+
+- You can validate indexing using Google Search Console by inspecting the markup of the crawl to see if all important information was tracked.
+- Transactional pages (for example, cart, checkout, and account) should not be indexed.
+- Staging or any non-production environments must not be indexed. Once indexed, URLs from a staging environment can reduce traffic to the production environment. It takes a significant amount of time to remove staging URLs from the Google index.

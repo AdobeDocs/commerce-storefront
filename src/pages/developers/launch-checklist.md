@@ -28,11 +28,11 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 
 ### Consent and privacy
 
-- [ ] Before launch, connect the merchant's consent management platform (CMP). The boilerplate denies consent by default, but does not include a production CMP or consent dialog. The merchant or system integrator (SI) must connect the CMP and its banner, form, or popup. See [Consent and CMP integration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/consent/).
+- [ ] Before launch, connect the merchant's consent management platform (CMP). The boilerplate denies consent by default, but does not include a production CMP or consent dialog. The merchant or system integrator (SI) must connect the CMP and its banner, form, or popup. See [Consent and CMP integration](./production/consent.md).
 - [ ] Configure the CMP's consent experience, preference storage, and categories according to the merchant's requirements. The boilerplate does not supply a banner, dialog, or saved preference.
 - [ ] Replace or adapt the `consent-check.js` placeholder to read the CMP decision, load `consented.js` after acceptance, and dispatch `consent.update` for the recommendation block. Do not use the query parameter as production consent.
 - [ ] Test acceptance and rejection with the integrated CMP and inspect network requests. Before consent, analytics SDKs and collectors must remain unloaded. Recommendation requests may still run but must exclude history and cart data. Local history recording continues.
-- [ ] Review the custom `localStorage` history recording against the merchant's consent policy and adapt it if storage must also be blocked before consent. Do not assume Adobe Commerce Cookie Restriction Mode or `mg_dnt` controls those writes. If Commerce components in the implementation rely on `mg_dnt`, validate their CMP integration separately. See [Commerce cookie-restriction boundaries](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/consent/#commerce-cookie-restriction-mode-and-mg_dnt).
+- [ ] Review the custom `localStorage` history recording against the merchant's consent policy and adapt it if storage must also be blocked before consent. Do not assume Adobe Commerce Cookie Restriction Mode or `mg_dnt` controls those writes. If Commerce components in the implementation rely on `mg_dnt`, validate their CMP integration separately. See [Commerce cookie-restriction boundaries](./production/consent.md#commerce-cookie-restriction-mode-and-mg_dnt).
 - [ ] If the merchant supports revocation (withdrawing consent), implement and test it separately. The boilerplate does not provide a complete revocation flow.
 - [ ] If Adobe Experience Platform (AEP) is configured, test the configured datastream.
 - [ ] Migrate customized `delayed.js` logic and check for trackers elsewhere that bypass consent. Brief support and launch teams about the limits on analytics and behavior-based recommendation data before consent. Publish the documentation with the code deployment.
@@ -41,8 +41,8 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 
 ### SEO and indexing
 
-- [ ] Add document title metadata for key pages (especially PDPs and PLPs). See the [SEO metadata](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/metadata/) documentation for details.
-- [ ] Ensure that your PDPs have [metadata and structured data](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/metadata/) (for example, JSON-LD is configured).
+- [ ] Add document title metadata for key pages (especially PDPs and PLPs). See the [SEO metadata](./production/seo/metadata.md) documentation for details.
+- [ ] Ensure that your PDPs have [metadata and structured data](./production/seo/metadata.md) (for example, JSON-LD is configured).
 - [ ] Standardize URL formats for products (for example, `domain/product-name`).
 - [ ] Redirect all vanity URLs to canonical URLs.
 - [ ] Confirm that canonical URLs return `2xx` status codes (not `3xx` or `4xx`).
@@ -53,7 +53,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
   URLs that were changed as part of the migration still work (for example, when you remove the
   `.html` file extension).
 - [ ] Generate a sitemap for your site and catalog. To speed up the indexing process, Adobe
-  recommends adding the sitemap to Google Search Console. For storefront indexing patterns (including multilingual setups), see [Indexing](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/indexing/).
+  recommends adding the sitemap to Google Search Console. For storefront indexing patterns (including multilingual setups), see [Indexing](./production/seo/indexing.md).
 - [ ] For multilingual sites, include `hreflang` tags in the sitemap.
 - [ ] Review the Google Search Console coverage report and resolve any indexing errors.
 
@@ -61,21 +61,21 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 
 ### Enable pre-rendering
 
-- [ ] Turn on pre-rendering for the pages that matter most at launch. See [Pre-rendering](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/aem-prerender/) and use [SSR and crawlability](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/ssr-and-crawlability/) to decide which pages need it.
+- [ ] Turn on pre-rendering for the pages that matter most at launch. See [Pre-rendering](./production/seo/aem-prerender.md) and use [SSR and crawlability](./production/seo/ssr-and-crawlability.md) to decide which pages need it.
 - [ ] Use lowercase URLs everywhere so pre-rendered links stay valid.
 - [ ] View page source on a pre-rendered page and confirm you see metadata and main body content in the first HTML response.
 - [ ] For each language or region you support, open a sample page and confirm the translated content loads.
-- [ ] Add any extra HTML your project needs (for example, analytics snippets that must appear in the initial HTML). If snippets depend on the Adobe Client Data Layer or storefront events, align them with [Analytics instrumentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/).
+- [ ] Add any extra HTML your project needs (for example, analytics snippets that must appear in the initial HTML). If snippets depend on the Adobe Client Data Layer or storefront events, align them with [Analytics instrumentation](./production/instrumentation.md).
 
 [//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > Performance and Monitoring — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
 ### Performance and monitoring
 
-- [ ] Follow [Performance best practices](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/performance/) for your storefront.
+- [ ] Follow [Performance best practices](./production/performance.md) for your storefront.
 - [ ] (Optional) Set up Google Analytics and Google Tag Manager.
 - [ ] After granting consent through the CMP, validate your [storefront
   &#x20;     events](https://github.com/adobe/commerce-events/tree/main/examples/events/snowplow-debugger) implementation, then confirm events appear in Live Search and Product Recommendations dashboards in the Adobe Commerce Admin. Confirm no consent-dependent events are sent before acceptance.
-- [ ] Validate that the `environment` field in your [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#analytics) is set to `Testing` while you build, then change it to `Production` when you launch. See [Analytics](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/).
+- [ ] Validate that the `environment` field in your [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#analytics) is set to `Testing` while you build, then change it to `Production` when you launch. See [Analytics](./production/instrumentation.md).
 - [ ] Confirm that your Lighthouse scores are green on key templates and aim for a strong score (for example, `100` on mobile and desktop where practical), using the same checks you already ran on your `.aem.live` preview site.
 
 [//]: # "Mirrors EL Optimizer checklist: Analytics and Monitoring (top-level section) — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
@@ -83,10 +83,10 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 ### Analytics and monitoring
 
 - [ ] Confirm that Operational Telemetry is enabled before launch so you can compare performance before and after you switch traffic. Adobe documents this feature as Operational Telemetry; teams often call it Real User Monitoring (RUM). See [Operational Telemetry on the Edge Delivery Services documentation site](https://www.aem.live/docs/rum) and [Operational Telemetry developer documentation](https://www.aem.live/developer/rum) if you implement or tune the collection. If you proxy RUM through your origin, follow [CDN configuration](./configuration/content-delivery-network.md#proxy-rum-through-the-origin-to-avoid-a-tls-handshake).
-- [ ] If you use Adobe Experience Platform, confirm data collection is configured for the production site and respects acceptance and revocation. See [Adobe Experience Platform](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/adobe-experience-platform/) for storefront credentials, datastreams, and how events reach the Edge Network.
-- [ ] On the production hostname, confirm that consent-dependent marketing technology (MarTech) tags fire only after acceptance and send data to the right tools. For the Adobe Client Data Layer, storefront events, and Commerce analytics settings, see [Analytics instrumentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/) and the [analytics section of Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#analytics).
-- [ ] Write down current analytics baselines (page views, bounce rate, and similar metrics) from your reporting tools so your team expects a shift after the new site ships. Separately, record Web Vitals and Lighthouse baselines using [Performance best practices](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/performance/) so you can compare site speed before and after launch.
-- [ ] Walk a test order from add to cart through checkout to the order confirmation page and confirm each step is tracked. See [Validation and testing](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/#validation-and-testing) in Analytics instrumentation (checkout-related events are listed under [Event collection and validation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/analytics/instrumentation/#event-collection-and-validation)), and use the [Snowplow debugger example](https://github.com/adobe/commerce-events/tree/main/examples/events/snowplow-debugger) in the commerce-events repository if you need a structured view of storefront events.
+- [ ] If you use Adobe Experience Platform, confirm data collection is configured for the production site and respects acceptance and revocation. See [Adobe Experience Platform](./production/adobe-experience-platform.md) for storefront credentials, datastreams, and how events reach the Edge Network.
+- [ ] On the production hostname, confirm that consent-dependent marketing technology (MarTech) tags fire only after acceptance and send data to the right tools. For the Adobe Client Data Layer, storefront events, and Commerce analytics settings, see [Analytics instrumentation](./production/instrumentation.md) and the [analytics section of Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#analytics).
+- [ ] Write down current analytics baselines (page views, bounce rate, and similar metrics) from your reporting tools so your team expects a shift after the new site ships. Separately, record Web Vitals and Lighthouse baselines using [Performance best practices](./production/performance.md) so you can compare site speed before and after launch.
+- [ ] Walk a test order from add to cart through checkout to the order confirmation page and confirm each step is tracked. See [Validation and testing](./production/instrumentation.md#validation-and-testing) in Analytics instrumentation (checkout-related events are listed under [Event collection and validation](./production/instrumentation.md#event-collection-and-validation)), and use the [Snowplow debugger example](https://github.com/adobe/commerce-events/tree/main/examples/events/snowplow-debugger) in the commerce-events repository if you need a structured view of storefront events.
 
 [//]: # "Mirrors EL Optimizer checklist: Finalize Storefront Experience > Security and Access — https://experienceleague.adobe.com/en/docs/commerce/optimizer/launch/launch-checklist. Last diffed 2026-08-05."
 
@@ -94,7 +94,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 
 - [ ] Set permissions for Document Authoring (DA.live) content and Edge Delivery Services sites so only trusted people can publish. See [DA.live permissions](https://da.live/docs/administration/permissions) and [Edge Delivery Services authentication setup for authoring](https://www.aem.live/docs/authentication-setup-authoring).
 - [ ] Confirm that the Product Visuals integration is available for your project. For required entitlements, prerequisites, and how the integration works, see the [AEM Assets Integration for Adobe Commerce guide](https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/overview) on Experience League. To enable AEM Assets images in your storefront configuration, see [AEM Assets integration](./configuration/aem-assets-configuration.md).
-- [ ] Update password reset links in email templates so they match your Edge Delivery Services URLs. See the [FAQ](https://experienceleague.adobe.com/en/tools/commerce-storefront/troubleshooting/faq#what-should-i-do-if-my-email-template-links-are-broken-after-migrating-to-edge-delivery-services-or-helix).
+- [ ] Update password reset links in email templates so they match your Edge Delivery Services URLs. See the [FAQ](./production/troubleshooting/faq.md#what-should-i-do-if-my-email-template-links-are-broken-after-migrating-to-edge-delivery-services-or-helix).
 - [ ] Add production API keys and secrets for every integration and payment provider you use in production.
 - [ ] Add your production domains to allowlists where your backends require it, and send a test webhook to confirm delivery.
 - [ ] Restrict Cross-Origin Resource Sharing (CORS) to the origins your storefront and tools actually use. See [CORS setup](./configuration/cors-setup.md).
@@ -111,7 +111,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] If you use Adobe Commerce Fastly, request a new CDN purge token for production, then add `authToken` and `serviceId` in your [site configuration](https://tools.aem.live/tools/cdn-setup/index.html).
 - [ ] Test your [CDN configuration](./configuration/content-delivery-network.md) and confirm cache hits, manual purges, and automatic invalidation behave as you expect.
 - [ ] Publish a small content change and confirm it appears on the production domain without stale HTML (push invalidation works end to end).
-- [ ] For [multi-store setups](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/seo/indexing/#multi-store-setups), add a store-specific cache buster to Catalog Service and Live Search requests (for example, a query string or a CDN rule) so each storefront cache stays separate.
+- [ ] For [multi-store setups](./production/seo/indexing.md#multi-store-setups), add a store-specific cache buster to Catalog Service and Live Search requests (for example, a query string or a CDN rule) so each storefront cache stays separate.
 - [ ] Lower DNS time-to-live (TTL) values a few days before cutover so DNS changes propagate quickly.
 - [ ] Confirm that DNS A and CNAME records for every hostname point to the right targets.
 - [ ] Confirm that the SSL/TLS certificate is provisioned and verified for the production domain and that HTTPS is enforced everywhere.

@@ -8,7 +8,7 @@ description: Parameters and usage examples for all 20 AI tools for drop-ins,
 
 The AI tools for drop-ins expose 20 tools across four categories. Each tool reads from a registry generated from drop-in source code, so results always reflect the current API surface not training data.
 
-For installation and editor configuration, see the [AI tools installation guide](../developers/ai-tools/dropins-ai-tools.md). For connection and configuration troubleshooting, see the [AI tools FAQ](https://experienceleague.adobe.com/en/tools/commerce-storefront/troubleshooting/faq/#dropins-ai-tools).
+For installation and editor configuration, see the [AI tools installation guide](../developers/ai-tools/dropins-ai-tools.md). For connection and configuration troubleshooting, see the [AI tools FAQ](../developers/production/troubleshooting/faq.md#dropins-ai-tools).
 
 ***
 

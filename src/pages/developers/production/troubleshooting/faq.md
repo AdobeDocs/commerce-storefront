@@ -1,0 +1,243 @@
+---
+title: Frequently Asked Questions (FAQ)
+description: Find answers to common questions about Edge Delivery Services for
+  Adobe Commerce storefronts.
+---
+
+# Frequently Asked Questions (FAQ)
+
+## Where can I find technical documentation?
+
+- [Storefront drop-in components](../../dropins/index.md).
+- [Catalog Service](https://experienceleague.adobe.com/en/docs/commerce/catalog-service/guide-overview).
+- [Live Search](https://experienceleague.adobe.com/en/docs/commerce/live-search/overview).
+- [\[AEM Gems\] Building Storefronts on Edge Delivery Services with Adobe Commerce](https://experienceleaguecommunities.adobe.com/adobe-experience-manager-sites-8/aem-gems-building-storefronts-on-edge-delivery-services-with-adobe-commerce-226392).
+- [\[AdaptTo\] Build Super Fast Storefront Experiences with Edge Delivery Services and Adobe Commerce](https://adapt.to/2023/schedule/build-super-fast-storefront-experiences-with-edge-delivery-services-and-adobe-commerce).
+- [Adobe Summit 2024 Commerce lab materials (GitHub repository)](https://github.com/adobe/wknd-summit2024).
+
+## What should I do if my Catalog Service/Live Search data is missing or corrupted?
+
+Submit a request to Adobe Commerce Support to clear your data space. This deletes all data within Catalog Service/Live Search for a specific environment ID. Be careful not to clear any data space required for production.
+
+After Adobe Commerce Support clears your data space, you can re-synchronize it using the following commands:
+
+```bash
+bin/magento saas:resync --feed scopesCustomerGroup --cleanup-feed
+bin/magento saas:resync --feed scopesWebsite --cleanup-feed
+bin/magento saas:resync --feed productattributes --cleanup-feed
+bin/magento saas:resync --feed variants --cleanup-feed
+bin/magento saas:resync --feed products --cleanup-feed
+bin/magento saas:resync --feed productoverrides --cleanup-feed
+bin/magento saas:resync --feed prices --cleanup-feed
+bin/magento saas:resync --feed categories --cleanup-feed
+bin/magento saas:resync --feed categoryPermissions --cleanup-feed
+```
+
+See the [SaaS Data Export Guide](https://experienceleague.adobe.com/en/docs/commerce/saas-data-export/overview) for more information.
+
+## How can I improve the performance of my catalog pages?
+
+For storefront-wide guidance see [Performance best practices](../performance.md).
+
+### Images
+
+- Product images should be delivered in the appropriate size and should not be delivered larger than their rendered size. Use Fastly Image Optimizer where possible to deliver images in modern `.webp` format.
+- Use `loading="eager"` on largest contentful paint (LCP) relevant images and `loading="lazy"` on images with lower priority. Be aware that these attributes are a hint only for the browser.
+
+### API
+
+- Blocks that load data from APIs must have proper sizing in their loading state to prevent layout shift when they start to render content.
+- API endpoints should be proxied through a content delivery network (CDN) to prevent overhead of cross-origin resource sharing (CORS) (`OPTIONS` calls) and TLS handshakes.
+- Start GraphQL queries early (for example, in eager phase).
+
+### Preloading
+
+- Frequently used `commerce.js` and `configs.js` files can be loaded early by adding them to the `head.html` file.
+- Remove waterfall loading of files. If you know in advance which files are required, load them early or combine them to load fewer files.
+- You can preload resources/queries in the eager phase of the `scripts.js` file if they are very heavy. You can use global promises or a link tag with preload attribute in the head to prevent downloading the same resource multiple times.
+
+### Loading order
+
+- Everything that is not relevant for LCP can be loaded progressively (dynamic imports) or delayed (`consented.js`).
+- LCP relevant blocks (for example, product details, product list page) must be loaded in the eager phase. This means that they need to be the first block on the page and added to the `LCP_BLOCKS` array.
+- Only load elements that are required. Elements that are not immediately required should be separated and loaded when needed.
+  - **Example 1:** Logic for newsletter sign-up can be loaded when the user clicks on the subscribe button.
+  - **Example 2:** Minicart block is loaded on every page but only loads lightweight code to display button and a number. The full minicart block is loaded only upon a click of the button.
+
+### Libraries
+
+Use Preact/HTM or other libraries only when necessary.
+
+### Third-party integrations
+
+- Prefer APIs over embedding third-party scripts.
+- If you must embed third-party scripts, try using placeholders to prevent cumulative layout shift (CLS). Load them delayed or when they appear in the viewport (`IntersectionObserver`).
+- Be careful with how you add fonts to the project. Ideally, you should avoid using fonts hosted by third parties.
+
+Seeing `429` errors? See [Too many requests (429 errors)](./too-many-requests.md) to find the cause and fix it.
+
+## How do I deploy custom VCLs to Fastly?
+
+See [Getting started with custom VCL](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/cdn/custom-vcl-snippets/fastly-vcl-custom-snippets) in the Commerce on Cloud Infrastructure Guide.
+
+## What should I do if my email template links are broken after migrating to Edge Delivery Services or Helix?
+
+By default, Adobe Commerce [email templates](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/communications/email-templates) (such as "Forgot Password" and "Create Password") use camelCase in their route URLs (for example, `/customer/account/forgotPassword`). However, Helix 5 and Edge Delivery Services only support lowercase routes (for example, `/customer/account/forgotpassword`). This incompatibility means that links in default email templates will not work correctly on Commerce storefronts powered by Edge Delivery Services.
+
+To fix this issue, you can [customize email](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/communications/email-template-custom) templates to use the following workaround:
+
+### Create a custom email template for the "Forgot Password" and "Create Password" pages
+
+1. Log in to the Commerce Admin.
+
+2. On the Admin sidebar, go to **Marketing** > *Communications* > **Email Templates**.
+
+3. Click **Add New Template**.
+
+4. In the **Load default template** section, click the **Template** selector and choose `Magento_Customer > Forgot Password`.
+
+5. Click **Load Template**.
+
+   The HTML code and variables from the template appear in the form.
+
+6. Enter the **Template Name**. For example, "Forgot Password - Edge Delivery Services".
+
+7. In the **Template Content** field, change any camelCase or capitalized route URLs to all lowercase. See the following screenshot for an example.
+
+   ![Forgot Password template](../../images/f579af53205c-forgot-password-template.png)
+
+8. Click **Save Template**.
+
+### Update the configuration
+
+1. On the Admin sidebar, go to **Stores** > *Settings* > **Configuration**.
+
+2. Click **Customers** > **Customer Configuration**.
+
+3. Expand the **Password Options** section.
+
+4. Set **Forgot Email Template** to the custom template that you created in Step 1. See the following screenshot for an example.
+
+   ![Forgot Password template](../../images/37bc0d52669f-forgot-password-template-config.png)
+
+5. Click **Save Config**.
+
+## How do I work with storefront configuration locally or on branches?
+
+Your site will resolve configuration from the following sources, in order of precedence:
+
+1. `config.json` file in your repository
+2. Public config from the Configuration Service
+
+See the [Local Development](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#local-development) section in the Storefront Configuration guide for detailed information on:
+
+- Working with `config.json` locally.
+- Testing configuration changes.
+- Managing branch-based configuration.
+- Common development scenarios.
+
+## Why don't I see my configuration changes in the browser?
+
+The [storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#configuration-caching) is cached by the Edge CDN with a `max-age=7200` (2 hours) cache control header.
+
+When the storefront configuration is loaded in the browser, it is stored in [session storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage). This means that the configuration persists until the browser session is cleared, or the page is refreshed after the expiration of the CDN cache. You can verify the current configuration by accessing `<site.com>/config.json` directly in your browser. This will show you the current configuration being served by the CDN.
+
+**For developers:** If your configuration changes are not reflected in the browser, check for CDN cache expiration by accessing `<site.com>/config.json` directly in your browser. If the updated configuration is available on the CDN, manually clear the session storage:
+
+1. Open the browser developer tools.
+2. Select the **Application** tab, then select **Storage**.
+3. Clear the session storage for your domain.
+4. Refresh the page.
+
+**For end users:** Clear the browser session by closing and reopening the browser, or clear the browsing data to see configuration changes.
+
+## My page isn't showing up
+
+If a route returns an error or empty response, verify that Edge Delivery Services can successfully retrieve the corresponding document from the content pipeline.
+
+1. Open your browser's developer tools and go to the **Network** tab.
+2. Reload the page, then click the main document request (usually the first HTML request).
+   In the request details, open **Headers** and look for the `x-error` field. The value can help identify missing content or other issues.
+
+If the `x-error` header shows a failure when loading an `.md` file from content-bus (for example, a `404` error under `/products/...`), it means the page is not available in the Edge Delivery content system. This usually happens because the document is missing, not published, the path is incorrect, or the content has not been synced yet.
+
+![x-error header on the document response showing a content-bus 404 for a .md path](../../images/e43ccf9824b6-eds-x-error-header.png)
+
+**What to do:** Add or publish the document in your content system (for example, da.live). If needed, you can also use an overlay so EDS can serve HTML for that route. For more details, see [BYOM](https://www.aem.live/developer/byom).
+
+## My product pages return 404
+
+Product detail pages (PDPs) may return a 404 when the requested URL cannot be resolved to a document in the Edge Delivery content pipeline. In most cases, this indicates that no corresponding content resource exists or is accessible for that path. Verify the following:
+
+- **Manually authored pages:** Confirm that the document at the requested path, including any store view prefix, has been previewed and published.
+- **Generated pages:** If your project uses Bring Your Own Markup (BYOM), including [AEM Commerce Prerender](../seo/aem-prerender.md), confirm that it generates and publishes a page at the requested path.
+- **Existing folder mapping (deprecated):** If your storefront uses folder mapping, verify the locale-to-template mappings using [Update folder mapping](../../configuration/multistore-setup.md#update-folder-mapping). Ensure that appropriate metadata is set for each product/path.
+
+For localized product paths and `sku` metadata requirements, follow [Provide product pages for each store view](../../configuration/multistore-setup.md#provide-product-pages-for-each-store-view). URLs must be lowercase; preserve the catalog SKU's original case in metadata. See [SEO metadata](../seo/metadata.md#generate-metadata).
+
+![Example storefront URL path for a product detail page](../../images/63efa8efc8ee-eds-pdp-url-path.png)
+
+![productView JSON excerpt with an uppercase SKU](../../images/68b942d91cdb-product-view-uppercase-sku.png)
+
+## Dropins AI tools
+
+For installation steps, see the [AI tools installation guide](../../ai-tools/dropins-ai-tools.md). For a full tool reference, see the [AI tools reference](../../../api-reference/dropins-ai-tools.md).
+
+### The AI tools for drop-ins do not appear in my editor after installation
+
+Restart your editor after adding the tool server config snippet. The editor starts the tool server process on startup, so changes to `mcp.json` or `.vscode/mcp.json` do not take effect in a running session.
+
+If the AI tools for drop-ins still do not appear, confirm the `@dropins/ai-tools` package is installed and that `npx --yes @dropins/ai-tools` runs without errors in your terminal. If you installed it with `npm install -g`, verify that the `dropins-ai-tools` binary is in your `PATH`.
+
+### A tool returns no results or says the registry is missing
+
+The AI tools for drop-ins ship with a pre-built knowledge base. No drop-in repositories need to be cloned. If a tool returns no results, check that the package installed correctly by running `npx --yes @dropins/ai-tools` and looking for a startup message. Reinstalling with `npm install -g @dropins/ai-tools` resolves most corrupted install issues.
+
+### `check_block_health` or `analyze_project` cannot find my project
+
+These tools require `projectDir` to be an absolute path to the project root (the folder that contains `package.json` and the `blocks/` directory). Relative paths are not supported. Use `pwd` in your terminal to get the correct absolute path.
+
+### The AI tools for drop-ins connect but time out on first use
+
+The first time `npx --yes @dropins/ai-tools` runs, it downloads the package from npm, which can take several seconds. Some editors have a short tool server startup timeout and will report a connection failure before the download completes.
+
+To avoid this, install the package globally before configuring your editor:
+
+```bash
+npm install -g @dropins/ai-tools
+```
+
+Then replace `"command": "npx"` and its `"args"` in your config with the installed binary name:
+
+```json
+{
+  "mcpServers": {
+    "dropins": {
+      "command": "dropins-ai-tools"
+    }
+  }
+}
+```
+
+Alternatively, let the first `npx` run complete — subsequent startups are fast because the package is cached locally.
+
+### `search_commerce_docs` is not available
+
+This tool requires the Adobe I/O CLI authenticated with an Adobe ID. Install it and log in:
+
+```bash
+npm install -g @adobe/aio-cli
+aio auth login
+```
+
+Without it, `search_docs` provides local documentation coverage and is always available.
+
+## I can't preview, publish, or make content changes
+
+This is often a permissions issue. You are either missing [Document Authoring (DA) permissions](https://docs.da.live/administrators/guides/permissions) or have insufficient site permissions on AEM Live. For site permissions, open **User Admin** on [tools.aem.live](https://tools.aem.live/tools/user-admin/index.html?org=adobe-commerce\&site=frescopa).
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### AEM Live tools
+
+Use [https://tools.aem.live](https://tools.aem.live/) in your browser to perform many common operations on Edge Delivery Services sites. For low-level or programmatic access to the Configuration Service or the [AEM Admin API](https://www.aem.live/docs/admin.html), refer to [config service setup](https://www.aem.live/docs/config-service-setup).
