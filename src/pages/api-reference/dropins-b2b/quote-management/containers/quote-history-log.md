@@ -1,0 +1,36 @@
+---
+title: QuoteHistoryLog Container
+description: Learn about the QuoteHistoryLog container in the Quote Management drop-in.
+---
+
+# QuoteHistoryLog Container
+
+The `QuoteHistoryLog` container shows the complete history of actions, status changes, and updates for a quote throughout its lifecycle.
+
+## Configuration
+
+The `QuoteHistoryLog` container provides the following configuration options:
+
+| Parameter     | Type                   | Req? | Description                                                                                                   |
+| ------------- | ---------------------- | ---- | ------------------------------------------------------------------------------------------------------------- |
+| `quoteData`   | `NegotiableQuoteModel` | No   | Quote data object. Auto-populated from drop-in state when omitted.                                            |
+| `initialData` | `object`               | No   | Preloaded data for the model before backend data is fetched. Use for testing, SSR, or improving initial load. |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `QuoteHistoryLog` container:
+
+```js
+import { render as provider } from '@dropins/storefront-quote-management/render.js';
+import { QuoteHistoryLog } from '@dropins/storefront-quote-management/containers/QuoteHistoryLog.js';
+
+// Omit quoteData to use drop-in state. When passing from parent:
+const quoteData = props.quoteData;
+await provider.render(QuoteHistoryLog, {
+  quoteData,
+})(block);
+```
