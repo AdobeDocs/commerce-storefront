@@ -28,7 +28,52 @@
       "errors": []
     },
     {
+      "page": "dropins-b2b/company-switcher/containers/company-switcher.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins-b2b/company-switcher/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/company-switcher/styles.mdx",
       "pass": true,
       "errors": []
     },
