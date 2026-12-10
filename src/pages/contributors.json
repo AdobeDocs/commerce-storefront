@@ -1,7 +1,7 @@
 {
-  "total": 148,
+  "total": 251,
   "offset": 0,
-  "limit": 148,
+  "limit": 251,
   "data": [
     {
       "page": "/",
@@ -19,11 +19,732 @@
       "lastUpdated": "12/8/2026"
     },
     {
+      "page": "/api-reference/dropins-b2b/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/company-address-book",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/accept-invitation",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/company-credit",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/company-hierarchy",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/company-profile",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/company-registration",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/company-structure",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/company-users",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/customer-company-info",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/containers/roles-and-permissions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/dictionary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/functions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/initialization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/quick-start",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-management/styles",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
       "page": "/api-reference/dropins-b2b/company-switcher/",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
       "lastUpdated": "12/8/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/containers/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/containers/company-switcher",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/dictionary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/functions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/initialization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/quick-start",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/company-switcher/styles",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/approval-rule-details",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/approval-rule-form",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/approval-rules-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/company-purchase-orders",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/customer-purchase-orders",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/purchase-order-approval-flow",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/purchase-order-comment-form",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/purchase-order-comments-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/purchase-order-confirmation",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/purchase-order-history-log",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/purchase-order-status",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/containers/require-approval-purchase-orders",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/dictionary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/functions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/initialization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/quick-start",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/purchase-order/styles",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/containers/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/containers/quick-order-csv-upload",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/containers/quick-order-items",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/containers/quick-order-multiple-sku",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/containers/quick-order-variants-grid",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/dictionary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/functions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/initialization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/quick-start",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quick-order/styles",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/items-quoted",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/items-quoted-template",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/manage-negotiable-quote",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/manage-negotiable-quote-template",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/order-summary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/order-summary-line",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quote-comments-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quote-history-log",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quote-summary-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quote-template-comments-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quote-template-history-log",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quote-templates-list-table",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/quotes-list-table",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/request-negotiable-quote-form",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/containers/shipping-address-display",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/dictionary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/functions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/initialization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/quick-start",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/quote-management/styles",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/requisition-list-form",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/requisition-list-grid",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/requisition-list-header",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/requisition-list-selector",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/requisition-list-view",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/share-requisition-list-content",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/containers/shared-requisition-list",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/dictionary",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/events",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/functions",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/initialization",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/quick-start",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/slots",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/api-reference/dropins-b2b/requisition-list/styles",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/api-reference/dropins/cart/containers/cart-summary-grid",
@@ -682,7 +1403,7 @@
         "https://avatars.githubusercontent.com/u/1828494?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/developers/",
@@ -836,49 +1557,49 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/2026-03",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/2026-04",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/2026-06",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/2026-07",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/2026-09",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/2026-10",
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/changelog",
@@ -892,7 +1613,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/changelog/cart",
@@ -983,7 +1704,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/changelog/quote-management",
@@ -997,7 +1718,7 @@
       "avatars": [
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
-      "lastUpdated": "12/9/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/releases/changelog/storefront-compatibility-b2b-package",
