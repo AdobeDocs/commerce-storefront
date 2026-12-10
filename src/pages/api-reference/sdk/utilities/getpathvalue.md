@@ -1,0 +1,39 @@
+---
+title: getPathValue
+description: Safely read nested form or configuration values with dot-path keys
+  such as address.street without writing manual null guards in SDK integrations.
+---
+
+# getPathValue
+
+Takes in an object and a key and returns the value of the key.
+
+## Params
+
+Signature: `getPathValue(obj, key)`
+
+`obj`
+: The object to get the value from
+
+`key`
+: The key to get the value from (supports dot notation)
+
+## Returns
+
+Returns the value of the key.
+
+## Examples
+
+```ts
+import { getPathValue } from '@adobe-commerce/elsie/lib';
+
+const obj = {
+  foo: {
+    bar: 'baz',
+  },
+};
+
+const result = getPathValue(obj, 'foo.bar');
+
+console.log(result); // "baz"
+```

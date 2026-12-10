@@ -1,0 +1,31 @@
+---
+title: getCookie
+description: Read a document cookie by name for lightweight session,
+  segmentation, or consent checks inside Storefront SDK integrations that share
+  shopper state across drop-ins.
+---
+
+# getCookie
+
+Takes in a cookie name and returns the value of the cookie.
+
+## Params
+
+Signature: `getCookie(cookieName)`
+
+`cookieName`
+: The name of the cookie to get
+
+## Returns
+
+Returns the value of the cookie.
+
+## Examples
+
+```ts
+import { getCookie } from '@adobe-commerce/elsie/lib';
+
+const result = getCookie('foo');
+
+console.log(result); // "bar"
+```

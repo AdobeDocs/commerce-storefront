@@ -2173,7 +2173,42 @@
       "errors": []
     },
     {
+      "page": "sdk/utilities/classList.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/utilities/debounce.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "sdk/utilities/deepmerge.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/utilities/getCookie.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/utilities/getFormErrors.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/utilities/getFormValues.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/utilities/getPathValue.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/utilities/index.mdx",
       "pass": true,
       "errors": []
     },
