@@ -3,6 +3,16 @@
   "live": false,
   "pages": [
     {
+      "page": "ai/develop-with-ai.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "ai/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "ai/static-text-files.mdx",
       "pass": true,
       "errors": []
@@ -1493,7 +1503,17 @@
       "errors": []
     },
     {
+      "page": "get-started/first-change.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "get-started/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "get-started/run-locally.mdx",
       "pass": true,
       "errors": []
     },

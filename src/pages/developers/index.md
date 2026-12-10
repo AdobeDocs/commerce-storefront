@@ -63,7 +63,7 @@ Your project's Commerce blocks, initializers, and styles use the drop-ins and St
 
 ## Create a new storefront
 
-Start with these steps if your team does not already have a storefront project. If it does, skip to [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/).
+Start with these steps if your team does not already have a storefront project. If it does, skip to [Run your storefront locally](./getting-started/run-locally.md).
 
 1. [Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/): Gather the tools, accounts, and Commerce access you need.
 
@@ -71,15 +71,15 @@ Start with these steps if your team does not already have a storefront project. 
 
 3. [Create a storefront](./getting-started/create-storefront.md): Set up your project repository, Commerce connection, and starter content. For a [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), use `AC-*` catalog headers instead of the `Magento-*` headers used by storefront services.
 
-4. [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/): Open a local preview with your project's content and Commerce data.
+4. [Run your storefront locally](./getting-started/run-locally.md): Open a local preview with your project's content and Commerce data.
 
 5. [Verify your storefront setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/verify-setup/): Test the shopping features your project needs.
 
-Then try [Make your first change](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/first-change/) to update a link color and see the result in your local preview.
+Then try [Make your first change](./getting-started/first-change.md) to update a link color and see the result in your local preview.
 
 ## More help on this topic
 
 - [Find your code](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/#find-your-code): Locate the files for your change.
 - [Developer how-tos](../how-tos/index.md#how-tos-for-developers): Find instructions for a specific change.
 - [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/): Follow how content, code, and Commerce data work together.
-- [Install the AI tools](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/): Set up tools for AI-assisted changes.
+- [Install the AI tools](./getting-started/ai.md): Set up tools for AI-assisted changes.
