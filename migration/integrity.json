@@ -88,6 +88,11 @@
       "errors": []
     },
     {
+      "page": "commerce-backend/commerce-configuration.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "commerce-backend/commerce-picker-configuration.mdx",
       "pass": true,
       "errors": []
@@ -1658,6 +1663,16 @@
       "errors": []
     },
     {
+      "page": "get-started/backends.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "get-started/before-you-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "get-started/create-storefront.mdx",
       "pass": true,
       "errors": []
@@ -1674,6 +1689,11 @@
     },
     {
       "page": "get-started/run-locally.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "get-started/verify-setup.mdx",
       "pass": true,
       "errors": []
     },

@@ -65,15 +65,15 @@ Your project's Commerce blocks, initializers, and styles use the drop-ins and St
 
 Start with these steps if your team does not already have a storefront project. If it does, skip to [Run your storefront locally](./getting-started/run-locally.md).
 
-1. [Prerequisites](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/before-you-start/): Gather the tools, accounts, and Commerce access you need.
+1. [Prerequisites](./project-setup/before-you-start.md): Gather the tools, accounts, and Commerce access you need.
 
-2. [Backend options](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/backends/): Confirm the license and setup requirements for Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer.
+2. [Backend options](./project-setup/backends.md): Confirm the license and setup requirements for Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer.
 
-3. [Create a storefront](./getting-started/create-storefront.md): Set up your project repository, Commerce connection, and starter content. For a [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), use `AC-*` catalog headers instead of the `Magento-*` headers used by storefront services.
+3. [Create a storefront](./getting-started/create-storefront.md): Set up your project repository, Commerce connection, and starter content. For a [Merchandising Services configuration](./project-setup/commerce-configuration.md#headers), use `AC-*` catalog headers instead of the `Magento-*` headers used by storefront services.
 
 4. [Run your storefront locally](./getting-started/run-locally.md): Open a local preview with your project's content and Commerce data.
 
-5. [Verify your storefront setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/verify-setup/): Test the shopping features your project needs.
+5. [Verify your storefront setup](./project-setup/verify-setup.md): Test the shopping features your project needs.
 
 Then try [Make your first change](./getting-started/first-change.md) to update a link color and see the result in your local preview.
 

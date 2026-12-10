@@ -6,7 +6,7 @@ description: Set the root category ID in config.json so the Commerce Picker
 
 # Commerce Picker configuration
 
-Before a content author can use the [Commerce Picker](../../authors/getting-started/visual-editing/commerce-picker.md) extension in Document Authoring, set the root category ID in your project's `config.json` file. The [`plugins.picker.rootCategory`](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#plugins) setting determines which category the picker uses as its initial point when browsing products.
+Before a content author can use the [Commerce Picker](../../authors/getting-started/visual-editing/commerce-picker.md) extension in Document Authoring, set the root category ID in your project's `config.json` file. The [`plugins.picker.rootCategory`](../project-setup/commerce-configuration.md#plugins) setting determines which category the picker uses as its initial point when browsing products.
 
 1. In Adobe Commerce Admin, go to **Catalog** > **Categories** and select the category you want the picker to use as its starting point.
 

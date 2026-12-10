@@ -62,12 +62,12 @@ The `demo-config.json` file is a sample, not a live configuration. See [Link you
 
 Use this table to find where a common task starts in your storefront repository:
 
-| Task                                                               | Start in                                                                                                                                                                                         |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Change brand colors, typography, or spacing                        | `styles/styles.css`, which defines design tokens such as `--color-brand-500`                                                                                                                     |
-| Change how a block looks or where its shopping features appear     | The block's folder in `blocks/`, such as `blocks/commerce-cart/`                                                                                                                                 |
-| Change how a drop-in connects to Commerce or which labels it loads | The drop-in's initializer in `scripts/initializers/`, such as `cart.js`                                                                                                                          |
-| Point the storefront to a different Commerce environment           | Your storefront configuration. See [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) before you change it. |
+| Task                                                               | Start in                                                                                                                        |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| Change brand colors, typography, or spacing                        | `styles/styles.css`, which defines design tokens such as `--color-brand-500`                                                    |
+| Change how a block looks or where its shopping features appear     | The block's folder in `blocks/`, such as `blocks/commerce-cart/`                                                                |
+| Change how a drop-in connects to Commerce or which labels it loads | The drop-in's initializer in `scripts/initializers/`, such as `cart.js`                                                         |
+| Point the storefront to a different Commerce environment           | Your storefront configuration. See [Storefront configuration](../project-setup/commerce-configuration.md) before you change it. |
 
 See [How blocks connect to drop-ins](../blocks/blocks-and-dropins.md#how-blocks-connect-to-drop-ins) for an example of cart initialization and rendering.
 

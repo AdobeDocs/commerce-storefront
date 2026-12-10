@@ -23,7 +23,7 @@ version.
 
 ## Documentation updates
 
-Use the [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context) to connect your storefront with the correct catalog headers instead of storefront services headers. Related multistore, indexing, launch, and recommendation topics link to this reference for setup details. This documentation update does not introduce a release suite or change package versions.
+Use the [Merchandising Services configuration](../developers/project-setup/commerce-configuration.md#headers) to connect your storefront with the correct catalog headers instead of storefront services headers. Related multistore, indexing, launch, and recommendation topics link to this reference for setup details. This documentation update does not introduce a release suite or change package versions.
 
 ## Release suites
 

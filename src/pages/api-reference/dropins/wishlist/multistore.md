@@ -66,7 +66,7 @@ The `Store` header is defined per path in `config.json`, so each store view auto
 
 ### Tip
 
-For the complete header reference and per-path configuration rules, see [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) and [Multistore setup](../../../developers/configuration/multistore-setup.md).
+For the complete header reference and per-path configuration rules, see [Storefront configuration](../../../developers/project-setup/commerce-configuration.md) and [Multistore setup](../../../developers/configuration/multistore-setup.md).
 
 ## How data isolation works
 
@@ -144,6 +144,6 @@ Use this checklist to confirm that multistore wishlist behavior works end to end
 - [Wishlist initialization](./initialization.md) - Full configuration reference for the drop-in
 - [Wishlist functions](./functions.md) - Guest and authenticated storage behavior, and wishlist merging
 - [Multistore setup](../../../developers/configuration/multistore-setup.md) - End-to-end multistore storefront configuration
-- [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) - `config.json` and header reference
+- [Storefront configuration](../../../developers/project-setup/commerce-configuration.md) - `config.json` and header reference
 - [Localizing links](../../../developers/dropins/localization/linking.md) - Keeping navigation inside the active store view
 - [Store view configuration](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views) - Adobe Commerce Admin guide

@@ -72,7 +72,7 @@ The boilerplate does not automatically integrate with Adobe Commerce Cookie Rest
 
 To enable proper event collection, you need to configure your store's analytics settings. This configuration tells the instrumentation system about your store's identity and structure. The specific values depend on your Commerce environment type.
 
-Refer to the [Commerce Configuration documentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) for complete details on how to configure your store.
+Refer to the [Commerce Configuration documentation](../project-setup/commerce-configuration.md) for complete details on how to configure your store.
 
 ### Required Configuration Parameters
 

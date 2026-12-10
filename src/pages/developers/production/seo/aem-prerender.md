@@ -69,7 +69,7 @@ Use [https://tools.aem.live](https://tools.aem.live/) in your browser to perform
 Your Commerce Storefront, built on Edge Delivery Services, must be:
 
 - Built on the [Adobe Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce)
-- Configured with valid [storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) connecting to your Adobe Commerce backend
+- Configured with valid [storefront configuration](../../project-setup/commerce-configuration.md) connecting to your Adobe Commerce backend
 - Using product URLs with consistent format (typically `/products/{urlKey}/{sku}`)
 
 ### Technical requirements
@@ -184,7 +184,7 @@ The [AEM Commerce Prerender repository](https://github.com/adobe-rnd/aem-commerc
 
    ### Commerce configuration
 
-   The prerender app reads Commerce configuration (endpoints, headers, and store context) from your storefront configuration, not from environment variables. Ensure your storefront configuration includes Commerce endpoints and headers as documented in the [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) documentation. For Adobe Commerce Optimizer, configure the appropriate headers (`AC-View-ID`, `AC-Source-Locale`, `AC-Price-Book-ID`) in your storefront configuration.
+   The prerender app reads Commerce configuration (endpoints, headers, and store context) from your storefront configuration, not from environment variables. Ensure your storefront configuration includes Commerce endpoints and headers as documented in the [Storefront configuration](../../project-setup/commerce-configuration.md) documentation. For Adobe Commerce Optimizer, configure the appropriate headers (`AC-View-ID`, `AC-Source-Locale`, `AC-Price-Book-ID`) in your storefront configuration.
 
    ### Category discovery for PaaS and Adobe Commerce as a Cloud Service
 
@@ -208,7 +208,7 @@ The [AEM Commerce Prerender repository](https://github.com/adobe-rnd/aem-commerc
      3. Click **Download All** in the top-right to download the App Builder configuration file (a `.json` file)
      4. Run `aio app use <file_name>` in the root directory of your prerender project to activate the credentials
    - **Commerce credentials** (Adobe Commerce as a Cloud Service): Access your Commerce Admin → System → Services → [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce-merchant-services/user-guides/integration-services/saas) for environment and API configuration
-   - **Commerce credentials** (Adobe Commerce Optimizer): Configure your Commerce backend connection according to your deployment type. See the [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) documentation for details on configuring Optimizer headers and endpoints.
+   - **Commerce credentials** (Adobe Commerce Optimizer): Configure your Commerce backend connection according to your deployment type. See the [Storefront configuration](../../project-setup/commerce-configuration.md) documentation for details on configuring Optimizer headers and endpoints.
 
 5. **Deploy to App Builder**:
    ```bash

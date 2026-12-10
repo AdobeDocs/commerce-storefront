@@ -76,9 +76,9 @@ Before implementing multistore functionality, ensure you have:
 
 - Your storefront repository linked to Document Authoring environment (da.live) via Edge Delivery Services
 - Access to Adobe Commerce Admin for [store view configuration](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views)
-- Your [Storefront Configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) set up and pointing to the Adobe Commerce instance
+- Your [Storefront Configuration](../project-setup/commerce-configuration.md) set up and pointing to the Adobe Commerce instance
 - Familiarity with [Authoring and Publishing Content](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/edge-delivery/document-authoring/authoring)
-- Understanding of [Storefront Configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration)
+- Understanding of [Storefront Configuration](../project-setup/commerce-configuration.md)
 - Knowledge of [Adobe Commerce Configuration Scope](https://experienceleague.adobe.com/en/docs/commerce-admin/config/scope-change)
 
 ***
@@ -87,7 +87,7 @@ Before implementing multistore functionality, ensure you have:
 
 This walkthrough expands a storefront from the United States to the Canadian market with two new locales: Canadian English (`en-ca`) and Canadian French (`fr-ca`).
 
-The headers for each store view depend on the backend's [storefront header configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#headers). The configuration example in [Update site configuration](#update-site-configuration) uses `Magento-*` catalog headers.
+The headers for each store view depend on the backend's [storefront header configuration](../project-setup/commerce-configuration.md#headers). The configuration example in [Update site configuration](#update-site-configuration) uses `Magento-*` catalog headers.
 
 For Adobe Commerce as a Cloud Service projects that use Merchandising Services with the composable catalog data model (CCDM), use `AC-*` catalog headers. Set these values for each store view:
 
@@ -97,7 +97,7 @@ For Adobe Commerce as a Cloud Service projects that use Merchandising Services w
 
 See [Price books](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/pricebooks) to configure pricing for each catalog view.
 
-See [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context) for the configuration template and optional policy headers.
+See [Merchandising Services configuration](../project-setup/commerce-configuration.md#headers) for the configuration template and optional policy headers.
 
 Use [Catalog views](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view) to configure the products and pricing available to each storefront context.
 
@@ -231,7 +231,7 @@ For full details, see the [Config Service setup guide](https://www.aem.live/docs
 
 ### Update site configuration
 
-To include configuration overrides for the new store view, update your [storefront config](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/). In this file, you'll define store-view specific settings, such as service headers and analytics values.
+To include configuration overrides for the new store view, update your [storefront config](../project-setup/commerce-configuration.md). In this file, you'll define store-view specific settings, such as service headers and analytics values.
 
 The `key` of each overridden object must match the root folder path of the corresponding store view. These values merge into the default configuration.
 
@@ -452,7 +452,7 @@ Your multistore infrastructure is now ready to support multiple locales with pro
 ## Related resources
 
 - [Content localization](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/translate-storefront-content/) — Automated translation using da.live
-- [Storefront Configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration) — Complete config.json reference
+- [Storefront Configuration](../project-setup/commerce-configuration.md) — Complete config.json reference
 - [Wishlist multistore support](../../api-reference/dropins/wishlist/multistore.md) — Per-store-view wishlist data isolation
 - [Analytics](../production/instrumentation.md) — Analytics configuration for store views
 - [Store view configuration](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views) - Adobe Commerce Admin guide

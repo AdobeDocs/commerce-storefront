@@ -41,7 +41,7 @@ For [multi-store setups](../../configuration/multistore-setup.md) or stores supp
 
 - Verify a [correct hreflang setup](https://www.aem.live/developer/sitemap#specifying-the-primary-language-manually). You can validate using the [hreflang Tags Testing Tool](https://technicalseo.com/tools/hreflang/).
 
-- Verify that catalog GET request URLs include a `cb` query parameter derived from the [configured headers](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#headers). In the Storefront Services context, these include `Magento-*` store headers. With [Merchandising Services](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), they include `AC-View-ID` and any configured price book or policy headers. The header values do not need to appear as readable text in the URL.
+- Verify that catalog GET request URLs include a `cb` query parameter derived from the [configured headers](../../project-setup/commerce-configuration.md#headers). In the Storefront Services context, these include `Magento-*` store headers. With [Merchandising Services](../../project-setup/commerce-configuration.md#headers), they include `AC-View-ID` and any configured price book or policy headers. The header values do not need to appear as readable text in the URL.
 
   ### Catalog context in cache keys
 
@@ -59,7 +59,7 @@ The storefront builds the URL as follows:
 
 The hash uses the configured header values, not a fixed list of header names. It therefore includes `AC-*` headers without a separate implementation for Merchandising Services. No additional cache-busting configuration is needed for either header model.
 
-After changing static configuration, [reload the configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#confirm-the-loaded-configuration) and inspect a new catalog request. Confirm that the request has the intended headers and a `cb` value for that context.
+After changing static configuration, [reload the configuration](../../project-setup/commerce-configuration.md#confirm-the-loaded-configuration) and inspect a new catalog request. Confirm that the request has the intended headers and a `cb` value for that context.
 
 This check covers static storefront configuration. It does not confirm that the storefront rebuilds the endpoint URL whenever shopper context changes while the storefront is running.
 

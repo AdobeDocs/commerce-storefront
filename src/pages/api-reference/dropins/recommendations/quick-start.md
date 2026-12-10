@@ -11,7 +11,7 @@ The Recommendations drop-in displays personalized product recommendations powere
 
 The Recommendations drop-in is included in the [Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce).
 
-If your storefront uses the [Merchandising Services configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/#merchandising-services-with-ccdm-context), use `AC-*` catalog headers instead of the `Magento-*` headers used by Storefront Services, and set `adobe-commerce-optimizer` to `true`. The flag also lets recommendation requests include the current product's price.
+If your storefront uses the [Merchandising Services configuration](../../../developers/project-setup/commerce-configuration.md#headers), use `AC-*` catalog headers instead of the `Magento-*` headers used by Storefront Services, and set `adobe-commerce-optimizer` to `true`. The flag also lets recommendation requests include the current product's price.
 
 This example shows the basic rendering pattern:
 
