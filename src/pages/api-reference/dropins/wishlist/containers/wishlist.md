@@ -1,0 +1,57 @@
+---
+title: Wishlist container
+description: Show the full wishlist, route shoppers to PDPs or empty states, and
+  drive add-to-cart and refinement callbacks from configuration props.
+---
+
+# Wishlist container
+
+This container manages and displays the list of products on a user's wishlist.
+A container's behavior is controlled by configuration options like `moveProdToCart`, `getProductData`, and `refineProduct`, and routing via `routeEmptyWishlistCTA`, `routeProdDetailPage`, and `routeToWishlist`.
+
+![Wishlist container](../../../images/bedcdadda17b-wishlist.png)
+
+Wishlist container
+
+## Configurations
+
+The `Wishlist` container provides the following configuration options:
+
+| Options               | Type     | Req? | Description                                                                                                                                                                              |
+| --------------------- | -------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| routeEmptyWishlistCTA | function | No   | Specifies the URL to show when the wishlist is empty.                                                                                                                                    |
+| routeToWishlist       | string   | No   | Specifies the URL to show when the wishlist has products.                                                                                                                                |
+| moveProdToCart        | function | Yes  | A function that is executed when the user clicks the "move product to cart" button.                                                                                                      |
+| routeProdDetailPage   | function | Yes  | A function that returns the URL for the product details page.                                                                                                                            |
+| getProductData        | function | No   | A function that is executed to retrieve product information when rendering the wishlist.                                                                                                 |
+| getRefinedProduct     | function | No   | A function that is executed to retrieve complex product information (such as product options) when rendering the wishlist.                                                               |
+| wishlistId            | string   | No   | Renders a specific wishlist instead of the shopper's active one. When set, the container loads and mutates that list and does not touch the active-list state. Pair it with scope.       |
+| scope                 | string   | No   | Event channel this instance emits and listens on, so multiple wishlist containers on the same page stay isolated. Use the same value across the functions that load or mutate this list. |
+
+## Example
+
+The following example demonstrates how to render the `Wishlist` container:
+
+```javascript
+provider.render(Wishlist, {
+    moveProdToCart: cartApi.addProductsToCart,
+    routeProdDetailPage: (product) => rootLink(`/products/${product.urlKey}/${product.sku}`),
+    getProductData: pdpApi.getProductData,
+    getRefinedProduct: pdpApi.getRefinedProduct,
+  });
+```
+
+To render an additional wishlist (for example, a "Save for Later" list) beside the active one, pass `wishlistId` and a matching `scope`:
+
+```javascript
+provider.render(Wishlist, {
+    wishlistId: myListId,
+    scope: 'my-list',
+    moveProdToCart: cartApi.addProductsToCart,
+    routeProdDetailPage: (product) => rootLink(`/products/${product.urlKey}/${product.sku}`),
+    getProductData: pdpApi.getProductData,
+    getRefinedProduct: pdpApi.getRefinedProduct,
+  })(document.getElementById('my-list'));
+```
+
+See [Render an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/) for the complete walkthrough.

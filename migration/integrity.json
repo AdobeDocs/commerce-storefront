@@ -743,6 +743,76 @@
       "errors": []
     },
     {
+      "page": "dropins/wishlist/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/containers/wishlist-alert.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/containers/wishlist-item.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/containers/wishlist-toggle.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/containers/wishlist.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/multistore.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/wishlist/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "get-started/create-storefront.mdx",
       "pass": true,
       "errors": []

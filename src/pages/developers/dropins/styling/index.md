@@ -22,7 +22,7 @@ Each drop-in has a dedicated styles page with practical customization examples. 
 - [Recommendations styles](../../../api-reference/dropins/recommendations/styles.md)
 - [User Account styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/styles/)
 - [User Auth styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-auth/styles/)
-- [Wishlist styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/styles/)
+- [Wishlist styles](../../../api-reference/dropins/wishlist/styles.md)
 
 ## Where to add custom styles
 
