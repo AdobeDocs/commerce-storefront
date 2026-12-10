@@ -1,0 +1,128 @@
+---
+title: AddressForm container
+description: Build reusable address create and edit forms with attribute
+  ordering, validation, and labels synced to your Adobe Commerce address
+  configuration.
+---
+
+# AddressForm container
+
+The `AddressForm` container creates and edits customer addresses. Merchants build a custom user experience around address management with a pre-built form that minimizes development effort. The form integrates with the Adobe Commerce backend, providing flexible configuration of address attributes, validation, labels, and attribute sorting.
+
+The [Addresses](./addresses.md) container also uses this container.
+
+The following image shows a sample AddressForm container:
+
+![AddressForm container](../../../images/ed3521b44fd4-address-form-container.png)
+
+AddressForm container
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Tip
+
+Custom address attributes and attribute validation are supported. See [Customer attribute properties](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/attributes/attribute-properties) in the *Customer Management Guide* for more information.
+
+## Configurations
+
+The `AddressForm` container provides the following configuration options:
+
+| Options                                          | Type                      | Req? | Description                                                                                                                                                                                                                                                                                              |
+| ------------------------------------------------ | ------------------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| hideActionFormButtons                            | boolean                   | No   | Controls the visibility of action buttons at the form's bottom. Useful for custom integrations where form submission is managed externally.                                                                                                                                                              |
+| formName                                         | string                    | No   | Sets the "name" attribute for the form. Defaults to "addressesForm" if not provided. Useful for custom integrations.                                                                                                                                                                                     |
+| showFormLoader                                   | boolean                   | No   | Determines if a shimmer loader displays instead of the form. Can be used to manage the form’s loading state externally.                                                                                                                                                                                  |
+| showSaveCheckBox                                 | boolean                   | No   | Controls visibility of the "Save in address book" checkbox. Useful for implementations where customers can choose to save the address, with form submission managed externally. Enabling this checkbox hides the action buttons automatically (equivalent to setting "hideActionFormButtons" to "true".) |
+| saveCheckBoxValue                                | boolean                   | No   | Sets the initial value of the "Save in address book" checkbox.                                                                                                                                                                                                                                           |
+| forwardFormRef                                   | HTMLInputElement          | No   | Provides a reference to the form’s DOM element. Useful for custom integrations. This ref also grants access to the "handleValidationSubmit" method to validate form data.                                                                                                                                |
+| addressFormId                                    | string                    | No   | Passes an address ID when editing an existing address. Used to identify the address to update in Adobe Commerce.                                                                                                                                                                                         |
+| className                                        | string                    | No   | Allows custom CSS classes to be applied to the form.                                                                                                                                                                                                                                                     |
+| addressesFormTitle                               | string                    | No   | Controls visibility of the address form title.                                                                                                                                                                                                                                                           |
+| inputsDefaultValueSet                            | CustomerAddressesModel    | No   | Allows a set of default values for form inputs.                                                                                                                                                                                                                                                          |
+| shippingCheckBoxValue                            | boolean                   | No   | Sets the initial value of the "Set as default shipping address" checkbox.                                                                                                                                                                                                                                |
+| billingCheckBoxValue                             | boolean                   | No   | Sets the initial value of the "Set as default billing address" checkbox.                                                                                                                                                                                                                                 |
+| showShippingCheckBox                             | boolean                   | No   | Controls visibility of the "Set as default shipping address" checkbox. The checkbox remains in the form even if hidden, allowing shippingCheckBoxValue to set its value.                                                                                                                                 |
+| showBillingCheckBox                              | boolean                   | No   | Controls visibility of the "Set as default billing address" checkbox. As with the shipping checkbox, it remains present even if hidden.                                                                                                                                                                  |
+| hasDefaultShippingAddress                        | boolean                   | No   | Indicates whether a default shipping address already exists. Used in the B2B create flow to adjust the default-shipping checkbox behavior.                                                                                                                                                               |
+| hasDefaultBillingAddress                         | boolean                   | No   | Indicates whether a default billing address already exists. Used in the B2B create flow to adjust the default-billing checkbox behavior.                                                                                                                                                                 |
+| isOpen                                           | boolean                   | No   | Controls the form's visibility.                                                                                                                                                                                                                                                                          |
+| fieldIdPrefix                                    | string                    | No   | Prefixes every form field HTML \`id\` rendered inside the container. For example, \`shipping\` produces ids such as \`shipping_firstname\`. Use different values when rendering two address forms on the same page to prevent duplicate HTML element ids.                                                |
+| onSubmit                                         | function                  | No   | Allows a custom submit handler to override the default form submission behavior.                                                                                                                                                                                                                         |
+| slots.AddressFormActions                         | AddressFormActionsContext | No   | Provides an option to override the call-to-action buttons for the address form.                                                                                                                                                                                                                          |
+| slots.AddressFormInputs                          | AddressFormInputsContext  | No   | Allows additional custom inputs or HTML elements at the form’s bottom.                                                                                                                                                                                                                                   |
+| slots\[\`AddressFormInput\_$\{attribute.code}\`] | slot                      | No   | Allows overriding input used for a particular form field. Example slot names: “AddressFormInput_firstname”, “AddressFormInput_street”.                                                                                                                                                                   |
+| onCloseBtnClick                                  | function                  | No   | Provides an option to pass a callback to close the form, useful for custom implementations where the form appears in a modal and should close upon successful submission.                                                                                                                                |
+| onSuccess                                        | function                  | No   | Callback that runs on successful form submission. The response includes \`addressUid\` for proper address identification.                                                                                                                                                                                |
+| onError                                          | function                  | No   | Callback that runs when an error occurs during submission. Receives the error as a parameter.                                                                                                                                                                                                            |
+| onChange                                         | function                  | No   | Callback that runs on each form change, receiving form data as a parameter. Use for custom integrations.                                                                                                                                                                                                 |
+| isB2BFlow                                        | boolean                   | No   | Routes form submission through the company-address APIs and enables B2B-specific validation rules.                                                                                                                                                                                                       |
+| enforceB2BPermissions                            | boolean                   | No   | Enforces company-role permissions for create, edit, and set-default actions in the B2B flow. Disable only for checkout-oriented scenarios.                                                                                                                                                               |
+| permissions                                      | CompanyAddressPermissions | No   | The resolved company-address permissions that control which address actions the customer can perform, such as create, edit, delete, and set default.                                                                                                                                                     |
+
+## Examples
+
+HTMLInputElement usage sample:
+
+```javascript
+const formRef = { current: null };
+
+provider.render(AddressForm, {
+  forwardFormRef: formRef,
+})(containerWrapper);
+
+const isFormValid = formRef.current.handleValidationSubmit();
+const formData = inputRef.current.formData;
+
+return { 
+    handleValidationSubmit,
+    formData: normalizeGetAddressData(modifyFormRef, true),
+    isDataValid, 
+    }; 
+```
+
+`isDataValid` is a boolean value that indicates whether the form has been validated without an explicit submit action.
+
+inputsDefaultValueSet sample payload:
+
+```javascript
+inputsDefaultValueSet: {
+  city: 'City',
+  company: '',
+  countryCode: 'AR',
+  region: {
+    regionCode: 'AR-H',
+    regionId: 1579,
+  },
+  telephone: '123456789',
+  vatId: '999',
+  postcode: '12345',
+  street: 'Street One',
+  streetMultiline_2: 'Street Two',
+}
+```
+
+## Example
+
+The following example renders the `AddressForm` container with custom configurations:
+
+```js
+provider.render(AddressForm, {
+ addressesFormTitle: 'Address form title',
+ addressId: '',
+ isOpen: true,
+ shippingCheckBoxValue: true,
+ billingCheckBoxValue: true,
+ showShippingCheckBox: true,
+ showBillingCheckBox: true,
+ onChange: (values, inputValue) => {
+   console.log('allValues', values);
+   console.log('inputValue', inputValue);
+ },
+ onSuccess: () => {
+   console.log('onSuccess');
+ },
+ onError: () => {
+   console.log('onError');
+ },
+})(containerWrapper);
+```

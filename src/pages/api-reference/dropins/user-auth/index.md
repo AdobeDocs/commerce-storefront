@@ -12,7 +12,7 @@ The user auth drop-in component provides user authentication so customers can si
 
 ### Part of seller-assisted buying
 
-The `SignUp` form's remote shopping assistance consent checkbox, and the `RemoteShoppingAssistanceConsent` slot that customizes it, belong to the cross-drop-in [seller-assisted buying](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/containers/seller-assisted-buying/) feature. Read that overview first for the end-to-end flow and Admin setup.
+The `SignUp` form's remote shopping assistance consent checkbox, and the `RemoteShoppingAssistanceConsent` slot that customizes it, belong to the cross-drop-in [seller-assisted buying](../user-account/seller-assisted-buying.md) feature. Read that overview first for the end-to-end flow and Admin setup.
 
 ## Supported Commerce features
 

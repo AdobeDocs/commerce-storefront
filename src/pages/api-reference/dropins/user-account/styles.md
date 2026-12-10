@@ -1,0 +1,195 @@
+---
+title: User Account styles
+description: CSS classes and customization examples for the User Account drop-in.
+---
+
+# User Account styles
+
+Customize the User Account drop-in using CSS classes and design tokens. This page covers the User Account-specific container classes and customization examples. For comprehensive information about design tokens, responsive breakpoints, and styling best practices, see [Styling Drop-In Components](../../../developers/dropins/styling/index.md).
+
+## Customization example
+
+Add this to the CSS file of the specific [commerce block](https://github.com/hlxsites/aem-boilerplate-commerce/blob/main/blocks/) where you're using the User Account drop-in.
+
+For a complete list of available design tokens (colors, spacing, typography, and more), see the [Design tokens reference](../../../developers/dropins/styling/index.md#design-tokens-reference).
+
+**styles/styles.css**
+
+```diff
+ .account-actions-address {
+-  padding: var(--spacing-xsmall) var(--spacing-medium);
+-  border: var(--shape-border-width-2) solid var(--color-neutral-400);
++  padding: var(--spacing-small) var(--spacing-medium);
++  border: var(--shape-border-width-2) solid var(--color-brand-400);
+ }
+```
+
+## Container classes
+
+The User Account drop-in uses BEM-style class naming. Use the browser DevTools to inspect elements and find specific class names.
+
+```css
+/* AccountLoaders */
+.account-account-loaders--card-loader {}
+.account-account-loaders--picker-loader {}
+
+/* AddressActions */
+.account-actions-address {}
+.account-actions-address--selectable {}
+.account-actions-address__title {}
+
+/* AddressCard */
+.account-address-card {}
+.account-address-card__action {}
+.account-address-card__action--editbutton {}
+.account-address-card__description {}
+.account-address-card__labels {}
+.dropin-card__content {}
+
+/* AddressFormWrapper */
+.account-address-form-wrapper {}
+.account-address-form-wrapper__buttons {}
+.account-address-form-wrapper__buttons--empty {}
+.account-address-form-wrapper__notification {}
+.account-address-form-wrapper__title {}
+
+/* AddressModal */
+.account-address-card {}
+.account-address-modal {}
+.account-address-modal--overlay {}
+.account-address-modal__buttons {}
+.account-address-modal__spinner {}
+.dropin-card__content {}
+.dropin-modal {}
+.dropin-modal__body--full {}
+.dropin-modal__body--medium {}
+.dropin-modal__content {}
+.dropin-modal__header-title {}
+.dropin-modal__header-title-content {}
+
+/* AddressValidation */
+.account-address-validation {}
+.account-address-validation__option {}
+.account-address-validation__option-title {}
+.account-address-validation__options {}
+.account-address-validation__options--busy {}
+.account-address-validation__subtitle {}
+.account-address-validation__title {}
+
+/* AddressesWrapper */
+.account-actions-address {}
+.account-actions-address--address {}
+.account-address-card {}
+.account-addresses-form__footer__wrapper {}
+.account-addresses-header {}
+.account-addresses-wrapper {}
+.account-addresses-wrapper--select-view {}
+.account-addresses-wrapper__label {}
+
+/* ChangePassword */
+.account-change-password {}
+.account-change-password__actions {}
+.account-change-password__fields {}
+.account-change-password__fields-item {}
+.account-change-password__notification {}
+.account-change-password__title {}
+.dropin-card__content {}
+
+/* CustomerInformationCard */
+.account-customer-information-card {}
+.account-customer-information-card-short {}
+.account-customer-information-card__actions {}
+.account-customer-information-card__content {}
+.account-customer-information-card__wrapper {}
+.customer-information__title {}
+.dropin-card__content {}
+
+/* EditCustomerInformation */
+.account-edit-customer-information {}
+.account-edit-customer-information-form__field {}
+.account-edit-customer-information__actions {}
+.account-edit-customer-information__notification {}
+.account-edit-customer-information__password {}
+.account-edit-customer-information__title {}
+.dropin-card__content {}
+
+/* EmptyList */
+.account-empty-list {}
+.account-empty-list--minified {}
+.dropin-card {}
+.dropin-card__content {}
+
+/* Form */
+.account-form {}
+.dropin-field {}
+
+/* OrdersListAction */
+.account-orders-list-action {}
+.account-orders-list-action--minifiedView {}
+.account-orders-list-action__card-wrapper {}
+.dropin-card__content {}
+
+/* OrdersListCard */
+.account-orders-list-card {}
+.account-orders-list-card--full {}
+.account-orders-list-card__actions {}
+.account-orders-list-card__content {}
+.account-orders-list-card__content--product-name {}
+.account-orders-list-card__content--quantity {}
+.account-orders-list-card__content--return_number {}
+.account-orders-list-card__content--track_number {}
+.account-orders-list-card__images {}
+.account-orders-list-card__images-3 {}
+.dropin-card__content {}
+.dropin-content-grid__content {}
+
+/* OrdersListWrapper */
+.account-orders-list {}
+.account-orders-list-header {}
+.account-orders-list__date-select {}
+.dropin-picker {}
+
+/* PaymentMethods (container root + wrapper) */
+.account-payment-methods-root {}
+.account-payment-methods {}
+.account-payment-methods__list {}
+.account-payment-methods__empty {}
+.account-payment-methods__alert {}
+
+/* PaymentModal (remove payment confirmation) */
+.account-payment-modal {}
+.account-payment-modal--overlay {}
+.account-payment-modal__spinner {}
+.account-payment-modal__buttons {}
+.dropin-modal:has(.account-payment-modal--overlay) {}
+
+/* PaymentCard */
+.account-payment-card {}
+.account-payment-card--minified {}
+.account-payment-card__action {}
+.account-payment-card__description {}
+.account-payment-card__card-brand {}
+.account-payment-card__card-number {}
+.account-payment-card__labels {}
+.dropin-card__content {}
+
+/* SellerAssistedBuyingSettings (container root) */
+.account-seller-assisted-buying-settings {}
+
+/* SellerAssistedBuyingSettingsControl (inner control component) */
+.account-seller-assisted-buying-settings-control {}
+.account-seller-assisted-buying-settings-control__checkbox-row {}
+.account-seller-assisted-buying-settings-control__info-container {}
+.account-seller-assisted-buying-settings-control__info-icon {}
+.account-seller-assisted-buying-settings-control__tooltip {}
+.account-seller-assisted-buying-settings-control__tooltip-arrow {}
+
+/* SellerAssistedBuyingActivity (container root) */
+.account-seller-assisted-buying-activity {}
+
+/* SellerAssistedBuyingActivityTable (inner table component) */
+.account-seller-assisted-buying-activity-table {}
+.account-seller-assisted-buying-activity-table__table {}
+.account-seller-assisted-buying-activity-table__table-wrapper {}
+.account-seller-assisted-buying-activity-table__pagination {}
+```
