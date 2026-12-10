@@ -24,7 +24,7 @@ Open whichever topic answers your current question. If you are new to the SDK, s
 
 Browse the buttons, inputs, cards, and other UI building blocks you render into blocks.
 
-[Design system](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/design/)
+[Design system](./design/index.md)
 
 Color, typography, spacing, shape, and grid tokens that keep components on-brand.
 

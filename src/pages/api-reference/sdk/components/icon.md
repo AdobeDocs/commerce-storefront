@@ -154,4 +154,4 @@ Pass any of these names as a string to `source` (for example, `source: 'Cart'`):
 ## Related
 
 - [Button](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/button/) — commonly takes an `Icon` as its `icon` prop.
-- [Design tokens](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/design/) — the sizing and color scales icons use.
+- [Design tokens](../design/index.md) — the sizing and color scales icons use.

@@ -5106,7 +5106,7 @@
       "devsite": "api-reference/index.md",
       "sha": "bd65cbea963ed55a70990861e98b9102e36af96c",
       "sourceHash": "5347bd38e2d25df657a73b3a0823c3f1f1ac83230095db2519a857190dc5e901",
-      "outputHash": "c5645f6d43f144c157d4a315c2bd82a8da6e75b041a1c8ad94a7ade65232ac70",
+      "outputHash": "31c3cccb9194984b3ab62ed25dc0ce49c7c856e53e8893dfbe64a8b022e76b27",
       "frontmatter": {
         "projectBlocks": "blocks/project-blocks.js"
       },
@@ -5538,7 +5538,7 @@
       "devsite": "api-reference/sdk/components/divider.md",
       "sha": "f368a777e9c9aa8b566b95877995e1c291862a57",
       "sourceHash": "5c708fe481b17b3052bc600df12de4ce98d9bf8a8d19ae22d468a68c8ccc959f",
-      "outputHash": "07b474d47429ba692076e81751c0fd658041849fde1aab8b5c1111b3732635c2",
+      "outputHash": "6e7d2c1e9370d9ea544049d060e022c54eae45e8e46352ffd12a8ed7ac78266b",
       "components": [
         "ComponentPreview"
       ],
@@ -5555,7 +5555,7 @@
       "devsite": "api-reference/sdk/components/icon.md",
       "sha": "f368a777e9c9aa8b566b95877995e1c291862a57",
       "sourceHash": "da7530a4a1dbf122e52691a8bf0676f74cac243d610c7c31c114d6efc424ea89",
-      "outputHash": "db3ab3e7f475f76534cdf85ed2b133ce709aeb6f55bca3445380cf3c4d8f5e92",
+      "outputHash": "3803a99928d361f83e347abd0ea85394bb9b6730847c8e54499862b17cf86b60",
       "components": [
         "ComponentPreview",
         "IconGallery"
@@ -5764,6 +5764,80 @@
       }
     },
     {
+      "page": "sdk/design/base.mdx",
+      "url": "/sdk/design/base/",
+      "devsite": "api-reference/sdk/design/base.md",
+      "sha": "c6c8221c8830a0a445892b0ffc7d9ebfe7520337",
+      "sourceHash": "9a6e81051bebcdb5765a9220d557866e969f89d37b0aa2bb7b69f8eef9d14b6b",
+      "outputHash": "1ba67ec7ca6ad4e709b021cf69c89fa214f866a0ca280e93b3a52877d4715e98",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/design/colors.mdx",
+      "url": "/sdk/design/colors/",
+      "devsite": "api-reference/sdk/design/colors.md",
+      "sha": "d0144e48de00bd93635ae167850f778da7a5a831",
+      "sourceHash": "cda0adfcf692b137961afe95320cf868cb94263640e076b158c1ddc15384fd73",
+      "outputHash": "11f3a5f4ba4b33c20075fcd198d241f4b4cdaad4c5ac421c03f52167a11ec24b",
+      "components": [
+        "IFrame"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/design/grid.mdx",
+      "url": "/sdk/design/grid/",
+      "devsite": "api-reference/sdk/design/grid.md",
+      "sha": "b4947760618e8aa07404283dc263879e5ee77543",
+      "sourceHash": "a4d658e23a69310768d690a67c55c17aed1723110ba383626a7148890d1d8b05",
+      "outputHash": "d5defce94f43e86f31b0e295f55a30fc8365fc7ef396f0c95045088e4848583d",
+      "components": [
+        "IFrame"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/design/index.mdx",
+      "url": "/sdk/design/",
+      "devsite": "api-reference/sdk/design/index.md",
+      "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
+      "sourceHash": "3f1868eee766a55c78cc2713df48e0eac04d5fce196f6b314b7c5473cc9e6686",
+      "outputHash": "b095b8e3716f2dc73af1a7b6a02383147547d5be0a78d5ebc792595c639a98c0",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/design/shapes.mdx",
+      "url": "/sdk/design/shapes/",
+      "devsite": "api-reference/sdk/design/shapes.md",
+      "sha": "d0144e48de00bd93635ae167850f778da7a5a831",
+      "sourceHash": "4be2e524ccdb39189e5eef1a8bb2c23af727a67bc23b375a0d99c2318b19ee17",
+      "outputHash": "ae08671836ecf03483bcb0f91fb6a2f1c19c7c996882eb904801bd3ac2159e36",
+      "components": [
+        "IFrame"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/design/spacing.mdx",
+      "url": "/sdk/design/spacing/",
+      "devsite": "api-reference/sdk/design/spacing.md",
+      "sha": "d0144e48de00bd93635ae167850f778da7a5a831",
+      "sourceHash": "1d29f460279e21bd2cd7bd1815afecaf816e43b7914818a0c4813802bd2c78e1",
+      "outputHash": "43f5f15de4d05930f91d84dbcd383f1f523af3e053b81b20db44f801ee26e428",
+      "components": [
+        "IFrame"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "sdk/design/typography.mdx",
       "url": "/sdk/design/typography/",
       "devsite": "api-reference/sdk/design/typography.md",
@@ -5782,7 +5856,7 @@
       "devsite": "api-reference/sdk/index.md",
       "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
       "sourceHash": "2c7c1acf24b0e3ea57e455d129e950d4e345ae193a9fc1b37d8127a46125f8b9",
-      "outputHash": "358606b3ba28037353d9e4ac5dc30b2c436b0ce1688bd0f129af391434c2a9f8",
+      "outputHash": "5bea555e3ab8a11f0c82ba485088cba57c4c646aa693cef90d8d2ef2b1b6b58d",
       "components": [
         "CardGrid",
         "LinkCard"
