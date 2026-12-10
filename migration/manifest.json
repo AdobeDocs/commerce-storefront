@@ -1366,7 +1366,7 @@
       "devsite": "api-reference/dropins/index.md",
       "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
       "sourceHash": "8943410a500dd34307dd1e1ec8b06e4535415416ac0f3845c1ea8e63c8447c0b",
-      "outputHash": "4547aaa086c058872f3ee86367cf27698afd1ae6aff4f706fa1e8f1943ca6f60",
+      "outputHash": "81f4b015595c1c08db04bbdc4f7570a6de55f0b4741bbe9b860ed044ccec9029",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1460,7 +1460,7 @@
       "devsite": "api-reference/dropins/payment-services/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "8776aec37dd236c051485abe210e664c07760382e27956bf29794c532f3ed46e",
-      "outputHash": "3089a034cdc995b590a8273176c9df8817df477afcb201c524d15064f04fd779",
+      "outputHash": "604d1921cb142c2dcf9e58fca4b57f1bc25ad73552f74ba8384a9863ce470d60",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2198,6 +2198,238 @@
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "5dab0c47b7b03a3530bd87ac8d67fe8cea690c7a9809c79c6a387615e9abe65b",
       "outputHash": "ecf84ea3d1acbee592ff9528b18c6a267815136a13a9d3c7c58b8665e997262b",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/containers/auth-combine.mdx",
+      "url": "/dropins/user-auth/containers/auth-combine/",
+      "devsite": "api-reference/dropins/user-auth/containers/auth-combine.md",
+      "sha": "b4947760618e8aa07404283dc263879e5ee77543",
+      "sourceHash": "075f266b2b4c78ddfce0c9a71f16a3dd03f56109d74c4fa5689e4fcaff81c94b",
+      "outputHash": "e9e6812b2e69eab3c27ab2534822362dab7ba243e26b099acf3cf3b4b9665f0f",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/ef560a2b5a09-auth-combine.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/ef560a2b5a09-auth-combine.png": "ef560a2b5a09971807c5e15a996a106ea23d3b22bf3d33ec0c3efaf6d75c78ed"
+      }
+    },
+    {
+      "page": "dropins/user-auth/containers/index.mdx",
+      "url": "/dropins/user-auth/containers/",
+      "devsite": "api-reference/dropins/user-auth/containers/index.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "8e0290d40c7d6ce54fa19a34ecb62955fa4f02ca434d136e8eb2d11b5af43ce9",
+      "outputHash": "b9428da84c5a191179fd98437542e23792f1eeefe059fc3bca523e14e2e30758",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/containers/reset-password.mdx",
+      "url": "/dropins/user-auth/containers/reset-password/",
+      "devsite": "api-reference/dropins/user-auth/containers/reset-password.md",
+      "sha": "ff16b24d7e4b7e22508acd5bbdea99163aad9406",
+      "sourceHash": "b88143696e41108fba3edca9f3248fac6ddaa482888dce28280f3f3ea0f2b732",
+      "outputHash": "f122fa4fc3c319e907c6a3c9ce2d946f5aef078cec8f74d268e65f45faa4beab",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/02f93746b877-reset-password.png",
+        "api-reference/images/873fd2b745e6-reset-password-response.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/02f93746b877-reset-password.png": "02f93746b877fab11d46c821a6e0f49944c017defbb9ded2b02d6098998d1377",
+        "api-reference/images/873fd2b745e6-reset-password-response.png": "873fd2b745e6db96cff4bc4bcdaa59626cc4a9b8cc797390168934df4e4fa7ce"
+      }
+    },
+    {
+      "page": "dropins/user-auth/containers/sign-in.mdx",
+      "url": "/dropins/user-auth/containers/sign-in/",
+      "devsite": "api-reference/dropins/user-auth/containers/sign-in.md",
+      "sha": "ff16b24d7e4b7e22508acd5bbdea99163aad9406",
+      "sourceHash": "4f48fffae4d7b72e24fd35832512b338f5434d8cc0177df51102048335b60c37",
+      "outputHash": "94863328f1539538bd2e721ae94f7add4fe50fcde6a2fb893d66593497dc18c6",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/15db34ea0763-sign-in-container.png",
+        "api-reference/images/fd439bfa86f3-sign-in-not-confirmed.png",
+        "api-reference/images/bf3979b224b6-sign-in-email-confirm.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/15db34ea0763-sign-in-container.png": "15db34ea0763b050a56f0cc4f4d50e347e8f949bff873e97ff9dd91c611bc908",
+        "api-reference/images/fd439bfa86f3-sign-in-not-confirmed.png": "fd439bfa86f3559efb4f9e577fb8add96d36f4e7286e55245d091910ae3f070e",
+        "api-reference/images/bf3979b224b6-sign-in-email-confirm.png": "bf3979b224b6cdf66aa84e68c522018eb5953c49734567a8a3d0ec430a1eec73"
+      }
+    },
+    {
+      "page": "dropins/user-auth/containers/sign-up.mdx",
+      "url": "/dropins/user-auth/containers/sign-up/",
+      "devsite": "api-reference/dropins/user-auth/containers/sign-up.md",
+      "sha": "ff16b24d7e4b7e22508acd5bbdea99163aad9406",
+      "sourceHash": "8698143836e8e2483c45e873fbc31c91746df8ec668f62f245895b17f0ec1d9e",
+      "outputHash": "aded211c6e4713eef95fed3a405ece3c2367b918e939e2c5ccb390f5e0d8f8d7",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/d55896f8abc2-sign-up-container.png",
+        "api-reference/images/7a5246cd07f2-sign-up-verify-email.png",
+        "api-reference/images/3331b81b9b8c-SAB-SignUp.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/d55896f8abc2-sign-up-container.png": "d55896f8abc2aa46127263f640a14156c3384a3dc7205e4ef5a6b3cc744e8e9d",
+        "api-reference/images/7a5246cd07f2-sign-up-verify-email.png": "7a5246cd07f2cc32da05f3649c4fb83a3b21f34d1877e331c38519d465a8b777",
+        "api-reference/images/3331b81b9b8c-SAB-SignUp.png": "3331b81b9b8c547553d729faea1ffd5544a3e5105eac53728f5fdb87b6b3e7a9"
+      }
+    },
+    {
+      "page": "dropins/user-auth/containers/success-notification.mdx",
+      "url": "/dropins/user-auth/containers/success-notification/",
+      "devsite": "api-reference/dropins/user-auth/containers/success-notification.md",
+      "sha": "7d2f8b5930f4c3b2a2f79929a33f1806f648000d",
+      "sourceHash": "009d2b46dfcc2cee3c4dea4d000c1a9a51c406c87a0882a0fe59ef819c547654",
+      "outputHash": "f16b28d256fa5bfc85338db7cab766ffe3888d55da22c2af4e714cd6984d85fc",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/9aaf2f37fd52-success-notification.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/9aaf2f37fd52-success-notification.png": "9aaf2f37fd5251660255c8b41d42e5e40ce721fa8e706184f71c797797c6a1e8"
+      }
+    },
+    {
+      "page": "dropins/user-auth/containers/update-password.mdx",
+      "url": "/dropins/user-auth/containers/update-password/",
+      "devsite": "api-reference/dropins/user-auth/containers/update-password.md",
+      "sha": "ff16b24d7e4b7e22508acd5bbdea99163aad9406",
+      "sourceHash": "5993c0837a50b9e1bc9a1c05b2db7fc5e2cd7412e5ce1d10c32df65bd50bb835",
+      "outputHash": "e99cd5e9c0a0b501ffb943a317ffd6a9346ca141082b8d136baa21efd8448970",
+      "components": [
+        "Diagram",
+        "OptionsTable"
+      ],
+      "assets": [
+        "api-reference/images/02f93746b877-reset-password.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/02f93746b877-reset-password.png": "02f93746b877fab11d46c821a6e0f49944c017defbb9ded2b02d6098998d1377"
+      }
+    },
+    {
+      "page": "dropins/user-auth/dictionary.mdx",
+      "url": "/dropins/user-auth/dictionary/",
+      "devsite": "api-reference/dropins/user-auth/dictionary.md",
+      "sha": "e09eae5ae9013297eb9f053431dcfd0d63a7509d",
+      "sourceHash": "37fde9a0708f05e7aec04470708c433a452237bbef5eabd16e098966044ba1a9",
+      "outputHash": "623496f85c2ab7a28e27379a25a79897e45852cd17c4c13dcc1729d13492ce01",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/events.mdx",
+      "url": "/dropins/user-auth/events/",
+      "devsite": "api-reference/dropins/user-auth/events.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "aa9b8da315ec0d202d630d8564ee870450fe8e2ca5b028a56bf858e8343d8b95",
+      "outputHash": "f8926dc766780e46a91eb0df6df299d565f4210dd8e4619255eef12db36ae330",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/functions.mdx",
+      "url": "/dropins/user-auth/functions/",
+      "devsite": "api-reference/dropins/user-auth/functions.md",
+      "sha": "139aa28c8fae67be325059498160d311885ac963",
+      "sourceHash": "923601adf72ba320b6194228d24d566a0a316871d2bf4005520bd1b863f7ba28",
+      "outputHash": "2a8a56306b15d4a8e0acd20d8df99bf4a6f76474ce0eb5443b72c952e88be45a",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/index.mdx",
+      "url": "/dropins/user-auth/",
+      "devsite": "api-reference/dropins/user-auth/index.md",
+      "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
+      "sourceHash": "6048df27afd400174a3125e7d947428735ba90f9f66e4a6ebd827f1034175b7f",
+      "outputHash": "ea6506c2db26ee76ad34a1020018246d6ee3764429d9bfcee3105eadd8b80c04",
+      "components": [
+        "Badge"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/initialization.mdx",
+      "url": "/dropins/user-auth/initialization/",
+      "devsite": "api-reference/dropins/user-auth/initialization.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "47699d10f30bf65a759388d401846e9599c15c54e76b4820842ee5617883b4e0",
+      "outputHash": "90570c10e7b9c1b67cdcec61b53b1d5448f6a259110ee8add2eeaf28c4f711cc",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/quick-start.mdx",
+      "url": "/dropins/user-auth/quick-start/",
+      "devsite": "api-reference/dropins/user-auth/quick-start.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "3616d35028df5e2371c49c254dad855d2c9440f0635508c5b77a453c0d7ca331",
+      "outputHash": "c9cced5d71b20a7cec7d37f2ae02e625f9c2055b2d068dc8435016ff0f571652",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/recaptcha.mdx",
+      "url": "/dropins/user-auth/recaptcha/",
+      "devsite": "api-reference/dropins/user-auth/recaptcha.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "19c71b84552c5c22279e29286f6802de7a4cfd0123e286fcc9fe2b709d6ecce7",
+      "outputHash": "b2ae2f60e1e606c1c84676f52149693282734fd9583d483ec9b6b09d948b60a5",
+      "components": [
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/slots.mdx",
+      "url": "/dropins/user-auth/slots/",
+      "devsite": "api-reference/dropins/user-auth/slots.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "cb588f7e01e365d65d87fec0f30f24c99d3cd0a4ce9efa7ca76c8c3b394f4520",
+      "outputHash": "eed7b7cf3945485018494594ce479dfb704e862a6087b70cbc07d08b169626d9",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/user-auth/styles.mdx",
+      "url": "/dropins/user-auth/styles/",
+      "devsite": "api-reference/dropins/user-auth/styles.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "cdca56c63134c08d1a7b352a3b7f490272be9de1d737828b4241fca2e29272f4",
+      "outputHash": "bf4aead8d5527db16e969e295fe27057d4e824bfdae4673895f076a2066e2201",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3657,7 +3889,7 @@
       "devsite": "releases/2025-08.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "1ff3b6ae8f69a2b065b1d810ae624a6be83362f10c328f7d8edb6c5531c5e334",
-      "outputHash": "4030935fd5f267c4e4c9934f83dce1a25fc9f6260493dd52f874f8002a3958f2",
+      "outputHash": "2dea5dd42f0fa38c768bee6cdbe48c937680988f65bf16730ca9cb946c021843",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3668,7 +3900,7 @@
       "devsite": "releases/2025-10.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "4c03b932c95326eacd4ef01b523165dd0ba0331f08b3d9ef239933eaa8f15ef5",
-      "outputHash": "67da572559cb2321a966151c3624ee95c41cae20e75bb9a183baa71dae05eec5",
+      "outputHash": "9547d882d7dfe5135ae21e5473202b8a201538b681c41c5db25ead12b501d4f7",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3679,7 +3911,7 @@
       "devsite": "releases/2026-01.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "f8c93300f85fd41517189db49dbe3e817feb800f6d90067ee0c48f428901f993",
-      "outputHash": "cf6a35b9ce243e627bfaed39fcb021f1b6c0f01d9d0c19f3a39e6dc34b85eb25",
+      "outputHash": "614566a918741f5b132ba0b6489574549e730e71589d6141758458e421f4a8d4",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3690,7 +3922,7 @@
       "devsite": "releases/2026-02.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "c041d376759fb28b9d85f18e6e2e3a1714b39dca6be83438c4d58ea5d0d443d8",
-      "outputHash": "5c55cf296a8ea3eace853f5ff63ff3bf98d45bcce0c6305b2e4aba4c737e39dd",
+      "outputHash": "3c83132e00218b77721585cefab1a752728cdee5d57e1953cfa1e4a5c9e80e24",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3701,7 +3933,7 @@
       "devsite": "releases/2026-03.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "2584a319da579ae2b90728d2697ba98d5a49006fc08ab2dabfb774472f7860f1",
-      "outputHash": "faaf902c68344d4464f2604ace8dcce7cc5ce127da769bb04c6f09aca5777eb6",
+      "outputHash": "4670320761df13d9de81c0258da5cb363e7b26d521a37e7d8f917142fba281be",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3712,7 +3944,7 @@
       "devsite": "releases/2026-04.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "3dd869aad24d47bf09131396eb017e9ab6590c46c23c64042bcc575d7116bd04",
-      "outputHash": "9fb48f0eb8312adf8a21f73dcb324ccae19ea2a5035e79b07ca9ac54619a9d31",
+      "outputHash": "ad2c252c7729829ffaf11c671278c8220792f718363d7e2156eb90872d9affec",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3723,7 +3955,7 @@
       "devsite": "releases/2026-06.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
-      "outputHash": "f1605bbbfda3a2958f791129ed7698d96e9a10bd899ba94b544b0664a66413d5",
+      "outputHash": "e6eb12d68f556577bfc0b57e6a7b17f3c6f131431918ee0f494086212b9efc26",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3734,7 +3966,7 @@
       "devsite": "releases/2026-07.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
-      "outputHash": "be24220bf52eb34e4798d5877ef8d7488f54b6c0553702dde2452df088ce5bea",
+      "outputHash": "37de877988ac6c34d76e512638f495c8c85f4007a4a4811fc99ddc25f066b9f6",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3745,7 +3977,7 @@
       "devsite": "releases/2026-09.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
-      "outputHash": "a6f1bdddc90a215f7d8896658950ffb98afdcefaf4ccac241465ae8734c8b377",
+      "outputHash": "c4d6897d21a9555a9955dd5d8f6fe2384e51f2ac8625a98f44b54ac1b0228b2b",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3756,7 +3988,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "ce63c7b13d07554a8ea5ca16e0151b398cb4bf47c25b3bfd06a953d9954bb85f",
+      "outputHash": "a78f8526dc0ee7b3ab43f13ae0b9bd80b3d937a17cc83d8a7270c2b7faf45a02",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3987,7 +4219,7 @@
       "devsite": "releases/changelog/user-authentication.md",
       "sha": "02d6d873731640ecd39a5bd7c75fd7f48e8ad69b",
       "sourceHash": "d0856fcfda8a5c6a99f6438f1c11c8a8bcb74975ab0d0e6fb41bae7c645c4115",
-      "outputHash": "242933cb54c32af1b60287590d01aaccd4066ce7d126443479692e4fe752f7e3",
+      "outputHash": "b4f99e3d2b6bc791f3742cec150da4645d0282c65b2e40e245669da11e4bd665",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4311,7 +4543,7 @@
       "devsite": "developers/dropins/styling/index.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "92e5851048548715cdb8731623761d81678c3d0bf417d5618136045af6907b9c",
-      "outputHash": "b36f9b3c054348fdaa81ee930cd596c0e577358e0165d6a01eaa9f5442501335",
+      "outputHash": "fdf77ace9beee8674f66cd6da70de9e628626f032b7aa3b8253707c210d21193",
       "components": [
         "Callouts",
         "ColorTokenList",

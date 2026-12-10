@@ -1,0 +1,167 @@
+---
+title: User Auth Data & Events
+description: Learn about the events used by the User Auth drop-in and the data
+  available within those events.
+---
+
+# User Auth Data & Events
+
+The **User Auth** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+
+## Events reference
+
+[//]: # "EVENTS_TABLE_START"
+
+| Event                                                                | Direction | Description                                                      |
+| -------------------------------------------------------------------- | --------- | ---------------------------------------------------------------- |
+| [authenticated](#authenticated-emits)                                | Emits     | Emitted when the user's authentication state changes.            |
+| [auth/adobe-commerce-optimizer](#authadobe-commerce-optimizer-emits) | Emits     | Emitted when Adobe Commerce Optimizer data is loaded or updated. |
+| [auth/error](#autherror-emits)                                       | Emits     | Emitted when an error occurs.                                    |
+| [auth/group-uid](#authgroup-uid-emits)                               | Emits     | Emitted when the customer group UID is set or changes.           |
+| [auth/permissions](#authpermissions-emits)                           | Emits     | Emitted when permissions are updated.                            |
+
+[//]: # "EVENTS_TABLE_END"
+
+## Event details
+
+The following sections provide detailed information about each event, including its direction, event payload, and usage examples.
+
+### `authenticated` (emits)
+
+Emitted when the user's authentication state changes — on login, logout, token verification, and session expiration.
+
+#### Event payload
+
+```typescript
+boolean
+```
+
+The payload is `true` when the user is authenticated and `false` when they are not.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('authenticated', (isAuthenticated) => {
+  if (isAuthenticated) {
+    // User is logged in — load personalised content, redirect, etc.
+  } else {
+    // User is logged out — clear state, redirect to login, etc.
+  }
+});
+```
+
+### `auth/adobe-commerce-optimizer` (emits)
+
+Emitted when Adobe Commerce Optimizer data is loaded or updated.
+
+#### Event payload
+
+```typescript
+AdobeCommerceOptimizerModel
+```
+
+See [`AdobeCommerceOptimizerModel`](#adobecommerceoptimizermodel) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('auth/adobe-commerce-optimizer', (payload) => {
+  console.log('auth/adobe-commerce-optimizer event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `auth/error` (emits)
+
+Emitted when an error occurs.
+
+#### Event payload
+
+```typescript
+{ source: string; type: string; error: Error | string }
+```
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('auth/error', (payload) => {
+  console.log('auth/error event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `auth/group-uid` (emits)
+
+Emitted when the customer group UID is set or changes.
+
+#### Event payload
+
+```typescript
+string
+```
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('auth/group-uid', (payload) => {
+  console.log('auth/group-uid event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `auth/permissions` (emits)
+
+Emitted when permissions are updated.
+
+#### Event payload
+
+```typescript
+PermissionsModel
+```
+
+See [`PermissionsModel`](#permissionsmodel) for full type definition.
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('auth/permissions', (payload) => {
+  console.log('auth/permissions event received:', payload);
+  // Add your custom logic here
+});
+```
+
+## Data Models
+
+The following data models are used in event payloads for this drop-in.
+
+### AdobeCommerceOptimizerModel
+
+Used in: [`auth/adobe-commerce-optimizer`](#authadobe-commerce-optimizer-emits).
+
+```ts
+interface AdobeCommerceOptimizerModel {
+  priceBookId: string;
+}
+```
+
+### PermissionsModel
+
+Used in: [`auth/permissions`](#authpermissions-emits).
+
+```ts
+interface PermissionsModel {
+  all?: boolean;
+  admin?: boolean;
+  [key: string]: boolean;
+}
+```

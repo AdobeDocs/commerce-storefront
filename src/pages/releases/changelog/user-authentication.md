@@ -147,4 +147,4 @@ June 25, 2025
 
 [//]: # "USF-2338"
 
-You can now customize the user experience after a successful password reset request. A new `onSuccessCallback` method is available in the [`UpdatePassword`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-auth/containers/update-password/) container, allowing developers to override the default notification banner. Use this callback to redirect users, display a custom modal, or implement any other custom behavior upon a successful password reset request.
+You can now customize the user experience after a successful password reset request. A new `onSuccessCallback` method is available in the [`UpdatePassword`](../../api-reference/dropins/user-auth/containers/update-password.md) container, allowing developers to override the default notification banner. Use this callback to redirect users, display a custom modal, or implement any other custom behavior upon a successful password reset request.

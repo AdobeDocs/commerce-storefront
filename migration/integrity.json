@@ -913,6 +913,86 @@
       "errors": []
     },
     {
+      "page": "dropins/user-auth/containers/auth-combine.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/containers/reset-password.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/containers/sign-in.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/containers/sign-up.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/containers/success-notification.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/containers/update-password.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/recaptcha.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/user-auth/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/wishlist/containers/index.mdx",
       "pass": true,
       "errors": []

@@ -12,7 +12,7 @@ The Payment Services drop-in uses the [event bus](https://experienceleague.adobe
 
 | Event                                                                                           | Direction | Description                                                                                                                                                                                                                                                                         |
 | ----------------------------------------------------------------------------------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [authenticated](#authenticated-listens)                                                         | Listens   | Fired by the [User Auth](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-auth/events/) drop-in when the user's authentication state changes. Used to determine whether the shopper is a guest customer.                                                |
+| [authenticated](#authenticated-listens)                                                         | Listens   | Fired by the [User Auth](../user-auth/events.md) drop-in when the user's authentication state changes. Used to determine whether the shopper is a guest customer.                                                                                                                   |
 | [cart/data](#cartdata-listens)                                                                  | Listens   | Fired by the [Cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/events/) drop-in when cart data is available or changes. Used by various payment method containers to retrieve the cart ID and other cart data.                                    |
 | [checkout/initialized](#checkoutinitialized-listens)                                            | Listens   | Fired by the [Checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/events/) drop-in when the checkout page is first loaded. Used as a fallback by the `GooglePay` container when `checkout/updated` has not yet been received.                |
 | [checkout/updated](#checkoutupdated-listens)                                                    | Listens   | Fired by the [Checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/events/) drop-in when the checkout state is updated. Read by the `GooglePay` container at button click time to determine the selected shipping method and billing address. |
@@ -25,7 +25,7 @@ The following sections provide detailed information about each event, including 
 
 ### `authenticated` (listens)
 
-Fired by the [User Auth](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-auth/events/#authenticated-emits) drop-in when the user's authentication state changes. Used to determine whether the shopper is a guest customer.
+Fired by the [User Auth](../user-auth/events.md#authenticated-emits) drop-in when the user's authentication state changes. Used to determine whether the shopper is a guest customer.
 
 #### Event payload
 
