@@ -7,7 +7,7 @@
       "devsite": "developers/ai-tools/boilerplate-skills.md",
       "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
       "sourceHash": "4e84096e164cfaa42f2b5017ca3852780c3e45f4dbd3379338296b314843d571",
-      "outputHash": "2e6c0701b8a352d8b73848ef640068b22fecfaa7d0878751cea53f7c5f21eeb3",
+      "outputHash": "37ab8ede07c2217a6a767ca5469e98ecc62a04a3a46f735ee7e2956993129c03",
       "components": [],
       "assets": [
         "developers/images/2d37cce40063-aio-cli-commerce-skills-select.png"
@@ -96,6 +96,45 @@
         "developers/images/1d74ef15c3ff-diagram.mmd": "01efcc2a3918d9e6b844afaf4de38fa99ffd601770ddee9972c11aa27aeeeb89",
         "developers/images/1d74ef15c3ff-diagram.png": "ec560969b4358dcd38394c4f66e8894eeb832f3ce9a6c3e6b057b00f00d0fe35"
       }
+    },
+    {
+      "page": "boilerplate/index.mdx",
+      "url": "/boilerplate/",
+      "devsite": "developers/boilerplate/index.md",
+      "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
+      "sourceHash": "f10dece9a090a5b8808a8b18855d8868365af3e41f1f7227e32ace352b18a889",
+      "outputHash": "21ec2de950da98fe1cc2626035550f74a26b540531717a9182cbe0e9f79fee3b",
+      "components": [
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "boilerplate/universal-editor.mdx",
+      "url": "/boilerplate/universal-editor/",
+      "devsite": "developers/boilerplate/universal-editor.md",
+      "sha": "c53e8728a3ef95c1dab1fc11e8b705b3cd028894",
+      "sourceHash": "8817d4c66cfae146e5fbc289dd9f9f55ff0005d97ac6d4c211cc3e0ad9b22ed3",
+      "outputHash": "c238bae6a993b8e02084f57fb261032ec65c0ae8458e68ba2fcef172aefb8b44",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "boilerplate/updates.mdx",
+      "url": "/boilerplate/updates/",
+      "devsite": "developers/boilerplate/updates.md",
+      "sha": "b7affa68b0d2f90617da8dd496e691e007088d4d",
+      "sourceHash": "9fd7db2e71a45773c751f0fad070c6a09e077bcfb48c40a116afc0db28e62639",
+      "outputHash": "5f6479666bd34dd8e1a25fe2231f5275752b1054d30280836620ba1340636918",
+      "components": [
+        "Option",
+        "Options",
+        "Term"
+      ],
+      "assets": [],
+      "assetHashes": {}
     },
     {
       "page": "commerce-backend/aem-assets-configuration.mdx",
@@ -2922,7 +2961,7 @@
       "devsite": "api-reference/dropins/product-details/containers/product-details.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "aa90d5695aae86e7f5f5e6e29973a4c09754b531facfa7b3eb3f781940e912a2",
-      "outputHash": "091188a542022f0b25fc63837e9d9a1821a4de86fd40a00627272671b433f35e",
+      "outputHash": "9eac1dbc81d0eba9db6249e476c3b28999a6570c8367b279e6ea1cb6022e42c1",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3106,7 +3145,7 @@
       "devsite": "api-reference/dropins/product-details/slots.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "6eb35f452c968346d527774d798da80ede075f7cf538d37d27191c8a93b980af",
-      "outputHash": "27e56106bd3a6affb1f9b5aec2b823926d4f7530520fbb5030697554bd212476",
+      "outputHash": "9f880b6d8c8730996f2b1c43647d1b8fd1929de03a828e6481fa041bee7c00fb",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3929,7 +3968,7 @@
       "devsite": "api-reference/dropins/user-auth/recaptcha.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "19c71b84552c5c22279e29286f6802de7a4cfd0123e286fcc9fe2b709d6ecce7",
-      "outputHash": "011e761cc4543011f249a3758eb680bc230d3b9c80f9bc04ffc9ebcfcad9b4ef",
+      "outputHash": "4debebb3f108d55f9210d12345c4dd3cb3fc8f2559a04388ee055b2c10e871ca",
       "components": [
         "Tasks"
       ],
@@ -4212,7 +4251,7 @@
       "devsite": "developers/index.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "b01329f38f5bd0b13e613f4c0a04f6e4cd090dd8b408035e0a3ca7a73a2e6985",
-      "outputHash": "9cd55fd5418b647229f94ec93a3c1cd91ad78f62cfb3a32c705f7d2f0f4bfe05",
+      "outputHash": "a15a7b45ad7e70e91634cc7e0a2ce8b242ffb05946be812bf02798b46530ef3d",
       "components": [
         "Diagram"
       ],
@@ -4373,7 +4412,7 @@
       "devsite": "developers/production/consent.md",
       "sha": "b7affa68b0d2f90617da8dd496e691e007088d4d",
       "sourceHash": "b5b45cfe71f7f303fbe399644dbd8ca6cb643803a950572d01a3ee0d078e818d",
-      "outputHash": "304f7f370cc4a10cb7ea39a2a4c7ac3efadcf2b896ed7be96c8db9a1e74befa6",
+      "outputHash": "61c7163d75e2c16d97f5c39425af0969942ab363e345efd6c260d9648f19442d",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4420,7 +4459,7 @@
       "devsite": "developers/launch-checklist.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "7d84a1527f1174934d02e8e423226a89906ff9c25745af6282ce48e95a11949f",
-      "outputHash": "1097504eb267b618db76c5e9b2c0020438a0df6bcf095271da7a7a87ff6c1498",
+      "outputHash": "9bb3bc722c1c986190338e32868ab445f4552e8820725abf64aa29e8fc494338",
       "components": [
         "Checklist"
       ],
@@ -5622,7 +5661,7 @@
       "devsite": "authors/getting-started/visual-editing/index.md",
       "sha": "0f94b1bc21205310c80d58038b1867ea3f68a582",
       "sourceHash": "c527c2dfee3dbe12107cd13639ebadc042894d74d5cf256dda5628ed6378e6b8",
-      "outputHash": "e0b41556f5fa2725d3c8a7076be5e0b55a2a9088b11d66b1ea495b4149bf99f1",
+      "outputHash": "3989254d07235dd003aa0a26e7e163f94500b5f3d908f2ef61a1f806a35b36a3",
       "components": [
         "Term"
       ],
@@ -5710,7 +5749,7 @@
       "devsite": "authors/getting-started/visual-editing/universal-editor.md",
       "sha": "0f94b1bc21205310c80d58038b1867ea3f68a582",
       "sourceHash": "4091bd438d1b95300eb7cac514696c16a74461d5dae1808c9a2fe89174b5536c",
-      "outputHash": "348f2ac250400c7301dd331b58601e91f0a4981118c97cf1f4feb039e3162ce2",
+      "outputHash": "9be1ebdf09cd0d237ef46f65e3f8ddf4e30716c3efb39719ab0843d8d2f2c1df",
       "components": [],
       "assets": [],
       "assetHashes": {}

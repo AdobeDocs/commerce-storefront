@@ -24,5 +24,5 @@ For new storefronts, use [Experience Workspace](./experience-workspace.md) inste
 
 ## More help on this topic
 
-- [Universal Editor for developers (deprecated)](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/universal-editor/) — Define how custom blocks appear in the editor.
+- [Universal Editor for developers (deprecated)](../../../developers/boilerplate/universal-editor.md) — Define how custom blocks appear in the editor.
 - [Setup Universal Editor (DA.live)](https://docs.da.live/developers/guides/setup-universal-editor) — Check editor requirements, configuration, and editing behavior.

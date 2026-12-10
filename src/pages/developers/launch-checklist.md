@@ -172,14 +172,14 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Confirm your launch date with Adobe and notify your CTA, CSE, or AM so they can coordinate support during the go-live.
 - [ ] Record the P1 support hotline number: US (+1) 800-497-0335, then select the menu number for Adobe Commerce.
 - [ ] Train your team to open a support ticket before calling the P1 hotline.
-- [ ] Check for the latest boilerplate changes and update your project accordingly. See [Monitor boilerplate changes](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/#monitor-boilerplate-changes).
+- [ ] Check for the latest boilerplate changes and update your project accordingly. See [Monitor boilerplate changes](./boilerplate/updates.md#monitor-boilerplate-changes).
 - [ ] Confirm that a disaster recovery plan exists and has been tested.
 - [ ] After launch, verify Lighthouse scores on the production domain.
 - [ ] After launch, monitor Google Search Console for indexing and crawl errors.
 - [ ] After launch, monitor 404 reports and add redirects for high-traffic legacy URLs.
 - [ ] After launch, confirm that MarTech and analytics data appears on production.
 - [ ] Ask your Adobe Customer Technical Advisor (CTA), Customer Service Engineer (CSE), or Account Manager (AM) to enable high-SLA monitoring.
-- [ ] Establish a process to track and upgrade boilerplate and extension packages to current versions. Start from [Updates](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/updates/) and [Release Information](../releases/index.md).
+- [ ] Establish a process to track and upgrade boilerplate and extension packages to current versions. Start from [Updates](./boilerplate/updates.md) and [Release Information](../releases/index.md).
 
 ## Documentation
 

@@ -15,7 +15,7 @@ The module also provides an API that allows merchants to integrate `reCAPTCHA` p
 
 ### Using the Commerce Boilerplate?
 
-The `reCAPTCHA` module is implemented in the [Commerce Boilerplate](https://experienceleague.adobe.com/boilerplate) within the `/scripts/initializers/index.js` file. The boilerplate calls `setEndpoint`, `enableLogger`, and `setConfig` during app initialization. If your form is part of a drop-in component, `reCAPTCHA` is already configured. You only need to call `initReCaptcha` and `verifyReCaptcha` in your form.
+The `reCAPTCHA` module is implemented in the [Commerce Boilerplate](../../../developers/boilerplate/index.md) within the `/scripts/initializers/index.js` file. The boilerplate calls `setEndpoint`, `enableLogger`, and `setConfig` during app initialization. If your form is part of a drop-in component, `reCAPTCHA` is already configured. You only need to call `initReCaptcha` and `verifyReCaptcha` in your form.
 
 <InlineAlert slots="heading, text1" variant="warning" />
 

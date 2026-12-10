@@ -79,7 +79,7 @@ Then try [Make your first change](./getting-started/first-change.md) to update a
 
 ## More help on this topic
 
-- [Find your code](https://experienceleague.adobe.com/en/tools/commerce-storefront/boilerplate/#find-your-code): Locate the files for your change.
+- [Find your code](./boilerplate/index.md#find-your-code): Locate the files for your change.
 - [Developer how-tos](../how-tos/index.md#how-tos-for-developers): Find instructions for a specific change.
 - [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/): Follow how content, code, and Commerce data work together.
 - [Install the AI tools](./getting-started/ai.md): Set up tools for AI-assisted changes.
