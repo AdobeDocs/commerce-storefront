@@ -57,7 +57,7 @@
       "devsite": "developers/dropins/creating.md",
       "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
       "sourceHash": "11ab67abbc7f2b6261f6dc729eac687ca0dff64d48181c9e4490415ed202b710",
-      "outputHash": "f2852910701fefee6d55621d560ac5c5b70967803e9722a7b195eff9d1b27fe0",
+      "outputHash": "33b20bf86c38b8dca2f828de4307edc3a256af0b1dc4901413577df603ffc84f",
       "components": [
         "Diagram",
         "ExternalLink",
@@ -251,7 +251,7 @@
       "devsite": "api-reference/dropins-b2b/company-management/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "2500dbeb2d1a5edac178a471466bfc2e4ea37fd86194fb4df36004c8dec4be9b",
-      "outputHash": "e313a1fff764e70e46f598054bcf52ea483ae01a56125d02ae41d65477411d4e",
+      "outputHash": "bd01d7278529e63d9453ba5945c157acf38129ef8f73d9c9edac96569b92b895",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -363,7 +363,7 @@
       "devsite": "api-reference/dropins-b2b/company-switcher/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "d4e0f6761b7b88b13422615b7100bd9f10449204edaf3da0ab1d83ba1325ac54",
-      "outputHash": "fe1a6c8d827b99d2f7e2a4dfec3d7b4153359b9a6d92632f7b68b92b9b42a278",
+      "outputHash": "3a2318655a701c8edf96d84dc403fa3dd793cf680f8df6e8818d80101d3a2c3f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -607,7 +607,7 @@
       "devsite": "api-reference/dropins-b2b/purchase-order/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "a3599557558edcd9f117c744f2abd14a1a3a1e80fc589103e1e7d29cdbb2832b",
-      "outputHash": "b7337a2d6357f36cee78d991ca03c81a738e4bd82c6564e1540e8c56ddb7bf81",
+      "outputHash": "a5dfddd3e3c2c2ad809b4eba7a6711931e7d341401ac4869fdb8bd7f59965e27",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -776,7 +776,7 @@
       "devsite": "api-reference/dropins-b2b/quick-order/events.md",
       "sha": "8abac9326e4bf3510b85fbcecd5c7d22711f98fe",
       "sourceHash": "402eb1223699349cdd032d47f79d1c91438406233d18b5d89df0e976bd943406",
-      "outputHash": "565a805c13f21ca4188fe0cd78deb1b970f32ccac8183950a93c05cd78e4b4bc",
+      "outputHash": "e97e8d963ac70ee4c05aee062861da445ecdbcb13a879baa109c5a4e0b98461b",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -798,7 +798,7 @@
       "devsite": "api-reference/dropins-b2b/quick-order/index.md",
       "sha": "f102cfa2417c5133b1a8809332b28f22d058c8b7",
       "sourceHash": "18e361da4d14939844207c40e3f44b933149e65c93b1e50310a880ba094130a9",
-      "outputHash": "bee3cbcdacffd204361daec2b21e553ede487aa5960c7d46a40d8e435c149b3b",
+      "outputHash": "9065f96f879d750f1bb43fad4d8d682268ec50eeb12a7c7bb9db1785d008aa85",
       "components": [
         "Badge",
         "Diagram"
@@ -1047,7 +1047,7 @@
       "devsite": "api-reference/dropins-b2b/quote-management/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "92d258fc3a2fa5087c6395a7c358237af43b82de208bcf271c086b842ce4c17e",
-      "outputHash": "426ac7625474b7d2c15074984140b92b9c4be2d6cfdb585943d644dc2346ae03",
+      "outputHash": "8a9fa968c4377bfac6450f523f816d5f7c61596c7cd2937f73859b3a494fb791",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1231,7 +1231,7 @@
       "devsite": "api-reference/dropins-b2b/requisition-list/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "025c5fd9bdfae454bdd6654c1a7c9304b7c2ad2ac2afe8d3cebe3be24ee65ee0",
-      "outputHash": "0b22a5f0f40dc5e8607a3564c99f69857f0cd88f836c7b25aa79c5a235c2cf5e",
+      "outputHash": "8da7cd0be56a75ee27454a0a4f4d1b209bb5bd9b4727f03e3dc36b16721c84e4",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1537,7 +1537,7 @@
       "devsite": "api-reference/dropins/cart/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "e46e76b0a55b58951bc3128f82328337672d905dc29692019d88a7458c413632",
-      "outputHash": "71165220e943310abfcbf8281e7f8e5925d129e50d1b47ad5c8fd02a70ea43d8",
+      "outputHash": "1c634710b92a6dd153185ff1f100131248dc9e322ba4d9c166bb31c94be0b78c",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1826,7 +1826,7 @@
       "devsite": "api-reference/dropins/checkout/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "f979b4b5c2b6762188d24500abfcb9cd23d637fc9034d8ddf2e123d571abb688",
-      "outputHash": "7b1b373685d605cb9b8cda26ea078fc88743de47bb7d291bdf7e7cec0b0f7ae7",
+      "outputHash": "e4c1d22b8ab613820564cb44ce18f698f85e4775ba02be8fe5b5dbb87657fe20",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1837,7 +1837,7 @@
       "devsite": "api-reference/dropins/checkout/extending.md",
       "sha": "e5f8f94a9814b3ed55c42cf606ba37780b479bd6",
       "sourceHash": "34b2b46aace230bb2f2602fa298bed489d68254659ea072f87aa882291871347",
-      "outputHash": "e453d07cba5739e142b8ac3cf626a26b871a6a8a61283b64f2e52913dd2c7eb4",
+      "outputHash": "91bb2bca8b9fb274fc2833e343289f8fd562ec58ab247b6d89d5e7581b4f0d0f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2190,7 +2190,7 @@
       "devsite": "api-reference/dropins/order/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "ec6c7226a7b3deb3defb268f1ce09199630b2edc34d0882c1e69295097dd5e49",
-      "outputHash": "d98e0d2c8eb8212407be40bf24d876e0cb3b1314303a6a37a16aa3ad9cb65369",
+      "outputHash": "27f07473eeeff7b02381f974937453243801a02ea8c8a0cb5b9412db712c6d57",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2359,7 +2359,7 @@
       "devsite": "api-reference/dropins/payment-services/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "8776aec37dd236c051485abe210e664c07760382e27956bf29794c532f3ed46e",
-      "outputHash": "4eb6a4233c7b9774a0c554b81f401077f89be5834c62d59db72a8f8d46d4b9e4",
+      "outputHash": "f65f9d76d05fbaee782b8dede414c766b582d90d130f3ff6a1ec6ed22dbef952",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2477,7 +2477,7 @@
       "devsite": "api-reference/dropins/personalization/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "ea3a37253bde393d608d2f5b54acf8bab3c72a2fa5d5d10d035ea95f1c3ceebe",
-      "outputHash": "feacc3a5c155bec938eed9219b118d507b934a820f23a2ea41483dc19fe61150",
+      "outputHash": "10574edd6037f0121eb837f07748a8c8ec96ef3b27a4e862be043aaa3f0dba38",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2726,7 +2726,7 @@
       "devsite": "api-reference/dropins/product-details/events.md",
       "sha": "15ec560a4171eaac0b448a7ee05e93812d7933b7",
       "sourceHash": "8bd1aa4340c54c7dab17d20720ce92f211397fe2da0f6c5ef7b694a06c161626",
-      "outputHash": "df26f56da829d5b5e4f898a8f43c2f4ab993d47e06aad2f038b28e6bade83d42",
+      "outputHash": "62455908ffcf7ccd0ac8cd57fc6848d417c416b47d9f63469b74cf642ff9ae03",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2898,7 +2898,7 @@
       "devsite": "api-reference/dropins/product-discovery/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "44b8479b844a8a3689e3d8181514d35715e06238b952c1df2760c621c580552a",
-      "outputHash": "ca03aaeaad8d4d404e7dcfd912b0a5f5955d050424f758a77bcfc49b337bb660",
+      "outputHash": "48ed944a01a49530d4967fe53eea591a7f216eec544b1588ede206a09c3e00f7",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3028,7 +3028,7 @@
       "devsite": "api-reference/dropins/recommendations/events.md",
       "sha": "09fcf33e758a44ad54c28784168100726373d088",
       "sourceHash": "19afdb7a5e1e28e57e0cd12c0966c493988b24d1e5dc9990410c3d9ca48ec2ea",
-      "outputHash": "b0137db23adc98135d53f03ea0e2603613a7a444fbf0ce87edb36a7efc65b967",
+      "outputHash": "90fcedc1c02d8221ebc7a2ade7c6621c7250bef6e776fa61d0e9221c6a40438c",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3314,7 +3314,7 @@
       "devsite": "api-reference/dropins/user-account/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "789397d705038c905f66e4dcc9420d981bd759177740dfee292e12ddb3729239",
-      "outputHash": "dbc765fedf07b38e8daccdd4fa50d8f67280e298d25a9125d00d463d9d5e559c",
+      "outputHash": "03806703b2770ecee753412065e3c3206f2718b56dc8239800660e627535d4dc",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3554,7 +3554,7 @@
       "devsite": "api-reference/dropins/user-auth/events.md",
       "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
       "sourceHash": "aa9b8da315ec0d202d630d8564ee870450fe8e2ca5b028a56bf858e8343d8b95",
-      "outputHash": "f8926dc766780e46a91eb0df6df299d565f4210dd8e4619255eef12db36ae330",
+      "outputHash": "23c65a3d98e2e2b804ac36972a10bfb5293c647823f0e08f5c9eb0fd38521118",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3740,7 +3740,7 @@
       "devsite": "api-reference/dropins/wishlist/events.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "132fc493a9e0cfd13b3a64993d8d51386c6e4a4d3944a09b56feb119dfd5d5fc",
-      "outputHash": "614c2363ef1aaead09e8e2d940c2c1cb21ceeafd96ede8cc4c21ac0a516bc35d",
+      "outputHash": "84bde90ea6ffdc626b56f10ebd8a84620ac214d03681e5ba4c6557cf23998848",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5106,7 +5106,7 @@
       "devsite": "api-reference/index.md",
       "sha": "bd65cbea963ed55a70990861e98b9102e36af96c",
       "sourceHash": "5347bd38e2d25df657a73b3a0823c3f1f1ac83230095db2519a857190dc5e901",
-      "outputHash": "a83a0165d97f300085b5e2397382f1d961e56ca1d39c09310762d4a7986f483c",
+      "outputHash": "c5645f6d43f144c157d4a315c2bd82a8da6e75b041a1c8ad94a7ade65232ac70",
       "frontmatter": {
         "projectBlocks": "blocks/project-blocks.js"
       },
@@ -5782,11 +5782,115 @@
       "devsite": "api-reference/sdk/index.md",
       "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
       "sourceHash": "2c7c1acf24b0e3ea57e455d129e950d4e345ae193a9fc1b37d8127a46125f8b9",
-      "outputHash": "04d6dd6509c5fc8171e1567e0436028cf87833df4c33b2009609e24e0a9ce90c",
+      "outputHash": "358606b3ba28037353d9e4ac5dc30b2c436b0ce1688bd0f129af391434c2a9f8",
       "components": [
         "CardGrid",
         "LinkCard"
       ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/events.mdx",
+      "url": "/sdk/reference/events/",
+      "devsite": "api-reference/sdk/reference/events.md",
+      "sha": "1a40959b2a78681d4a946a4a99520d26cd06e8de",
+      "sourceHash": "ba7b52f35e05931baff23535864d26ff41ed52a2b9b8171549aa470cd9f7a822",
+      "outputHash": "b7ea2753ee7bc320ac22f3c50b0bd9300cabc9d311289dda1b005ec4ef480e82",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/graphql.mdx",
+      "url": "/sdk/reference/graphql/",
+      "devsite": "api-reference/sdk/reference/graphql.md",
+      "sha": "1a40959b2a78681d4a946a4a99520d26cd06e8de",
+      "sourceHash": "7559e51523c5b129217ebb8693334b1a92812dae68374915e41827c0a64f0735",
+      "outputHash": "8924a58b615f1e0daa7f5fdfd555fae0ea792a9f2128a6aefefea089b5d3efdd",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/index.mdx",
+      "url": "/sdk/reference/",
+      "devsite": "api-reference/sdk/reference/index.md",
+      "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
+      "sourceHash": "0f47d87e5ee429306c995c0f98758d0d812b2155edd344226a89c9111b93cf0f",
+      "outputHash": "ae2721ba26e270fea80804f8fac17b7847307ee54f77d18f628550cb1f04ff13",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/initializer.mdx",
+      "url": "/sdk/reference/initializer/",
+      "devsite": "api-reference/sdk/reference/initializer.md",
+      "sha": "1a40959b2a78681d4a946a4a99520d26cd06e8de",
+      "sourceHash": "0b442e4e75b740ce78c99a94949a7c31f78ea8159f7b89dd5a20ddb595e8d1cd",
+      "outputHash": "dd16827d41547be9b80ca79e7d222b537e784276baa880f17b6c7cb87016344e",
+      "components": [
+        "Badge"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/links.mdx",
+      "url": "/sdk/reference/links/",
+      "devsite": "api-reference/sdk/reference/links.md",
+      "sha": "e79c902a62d9ce81b24ea1de69bbcc9ae84ee3f4",
+      "sourceHash": "6159ad3f976f0dfdac69d4dda1489fc79fa1be424ae2c1fb8f009c99790379b4",
+      "outputHash": "b1c05d8adb0390c862e8cb87b47bc1734bdea582ecac21412b15810a3294fc00",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/recaptcha.mdx",
+      "url": "/sdk/reference/recaptcha/",
+      "devsite": "api-reference/sdk/reference/recaptcha.md",
+      "sha": "3f218f7ed1225473481f633cac1835b972b398ab",
+      "sourceHash": "ff831cb4ea6672f8ab6e3cfd826eade9211c6bfc5f67d22a1a301e4a0387b547",
+      "outputHash": "58cf3c2097d9e66d1c01fb5babcb1e813816b5ae86285d9537e343a6d8a9398f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/render.mdx",
+      "url": "/sdk/reference/render/",
+      "devsite": "api-reference/sdk/reference/render.md",
+      "sha": "1a40959b2a78681d4a946a4a99520d26cd06e8de",
+      "sourceHash": "6e1ead760acead3190c83d7941747be14cf38ba6b87535c1b16e8231607921bc",
+      "outputHash": "0c383e27568be60317710d0ecd5ee641f4385508ea1c02767c567be865f0f1e6",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/slots.mdx",
+      "url": "/sdk/reference/slots/",
+      "devsite": "api-reference/sdk/reference/slots.md",
+      "sha": "3ee17ad7eb67c92b5b28a9425bff7d06b3bb76be",
+      "sourceHash": "01bf42f497281a6a006ceda01082e60940c7b6c19ad54e23a1df7b3e1432bcbb",
+      "outputHash": "f43e205939a350a4dc9c0d1ec6905c9cb3e2d6f18b80b0af2e6d52cc6f90fd29",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "sdk/reference/VComponent.mdx",
+      "url": "/sdk/reference/vcomponent/",
+      "devsite": "api-reference/sdk/reference/vcomponent.md",
+      "sha": "b4947760618e8aa07404283dc263879e5ee77543",
+      "sourceHash": "b0a4ffab2b0befef6320396ddf3dc7c5b16e49474f835263efeb6005b59d4391",
+      "outputHash": "c39e38ca14d0b9939e74abe3ddd3034b86f1f350c74826ef5455fac28f0662d0",
+      "components": [],
       "assets": [],
       "assetHashes": {}
     },

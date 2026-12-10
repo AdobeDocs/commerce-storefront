@@ -6,7 +6,7 @@ description: Learn about the events used by the Company Management drop-in and
 
 # Company Management Events and Data
 
-The **Company Management** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+The **Company Management** drop-in uses the [event bus](../../sdk/reference/events.md) to emit and listen to events for communication between drop-ins and external integrations.
 
 ## Events reference
 

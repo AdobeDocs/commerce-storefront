@@ -15,7 +15,7 @@ The drop-in delivers two core features:
 
 The drop-in consists of four containers: **QuickOrderCsvUpload**, **QuickOrderItems**, and **QuickOrderMultipleSku** for the Quick Order page, and **QuickOrderVariantsGrid** for Grid Ordering on the PDP. The Quick Order workflow suits buyers who need to add known products quickly without navigating catalog pages.
 
-Containers communicate via the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events), ensuring loose coupling and flexible extensibility. Any container can be replaced with a custom implementation that follows the defined event contracts. By default, Quick Order does not enforce additional permissions or access restrictions beyond your storefront's existing authentication.
+Containers communicate via the [event bus](../../sdk/reference/events.md), ensuring loose coupling and flexible extensibility. Any container can be replaced with a custom implementation that follows the defined event contracts. By default, Quick Order does not enforce additional permissions or access restrictions beyond your storefront's existing authentication.
 
 The Quick Order page is implemented in the [commerce-b2b-quick-order block](https://github.com/hlxsites/aem-boilerplate-commerce/blob/b2b/blocks/commerce-b2b-quick-order/commerce-b2b-quick-order.js). Grid Ordering is integrated into the [product-details block](https://github.com/hlxsites/aem-boilerplate-commerce/blob/b2b/blocks/product-details/product-details.js).
 
@@ -47,7 +47,7 @@ The following table provides an overview of the Adobe Commerce features that the
 - **[Initialization](./initialization.md)** — Configure the initializer with language definitions and store config (`quickOrderActive`).
 - **[Containers](./containers/index.md)** — **QuickOrderCsvUpload**, **QuickOrderItems**, **QuickOrderMultipleSku** (Quick Order page); **QuickOrderVariantsGrid** (Grid Ordering on PDP). Covers container configuration and how the containers work together.
 - **[Functions](./functions.md)** — API functions (for example, `getStoreConfig`) for store configuration.
-- **[Events](./events.md)** — Event bus usage: `quick-order/add-items`, `quick-order/loading`, `quick-order/add-to-cart`, `quick-order/add-to-cart-error`, `cart/product/added`. See [Event bus reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events).
+- **[Events](./events.md)** — Event bus usage: `quick-order/add-items`, `quick-order/loading`, `quick-order/add-to-cart`, `quick-order/add-to-cart-error`, `cart/product/added`. See [Event bus reference](../../sdk/reference/events.md).
 - **[Slots](./slots.md)** — Customize `ProductPrice`, `ProductOptions`, `AddAllToCartButton`, and search slots. See [Extending drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
 - **[Dictionary](./dictionary.md)** — i18n keys for labels and messages. See [Dictionary customization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
 - **[Styles](./styles.md)** — CSS classes for the block and containers. See [Styling](../../../developers/dropins/styling/index.md).

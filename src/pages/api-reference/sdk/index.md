@@ -28,7 +28,7 @@ Browse the buttons, inputs, cards, and other UI building blocks you render into 
 
 Color, typography, spacing, shape, and grid tokens that keep components on-brand.
 
-[Reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/)
+[Reference](./reference/index.md)
 
 Core APIs for events, rendering, initialization, slots, GraphQL, and reCAPTCHA.
 

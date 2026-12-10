@@ -139,4 +139,4 @@ If the `build.mjs` script references a fragment that the drop-in component does 
 
 ### Extending drop-in components
 
-See the [GraphQL Extensibility API](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/graphql/) and [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/) documentation to learn more about how to extend the API for a drop-in component.
+See the [GraphQL Extensibility API](../../sdk/reference/graphql.md) and [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/) documentation to learn more about how to extend the API for a drop-in component.

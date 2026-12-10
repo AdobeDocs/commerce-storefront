@@ -6,7 +6,7 @@ description: Learn about the events used by the Quick Order drop-in and the data
 
 # Quick Order Data & Events
 
-The **Quick Order** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to coordinate containers (**QuickOrderCsvUpload**, **QuickOrderItems**, **QuickOrderMultipleSku**) and to integrate with the Cart drop-in. Events coordinate adding items, loading states, and add-to-cart success or error handling.
+The **Quick Order** drop-in uses the [event bus](../../sdk/reference/events.md) to coordinate containers (**QuickOrderCsvUpload**, **QuickOrderItems**, **QuickOrderMultipleSku**) and to integrate with the Cart drop-in. Events coordinate adding items, loading states, and add-to-cart success or error handling.
 
 ## Events reference
 
