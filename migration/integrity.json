@@ -1938,6 +1938,21 @@
       "errors": []
     },
     {
+      "page": "package-archive/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "package-archive/v247.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "package-archive/v248.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "reference/dropins-ai-tools/index.mdx",
       "pass": true,
       "errors": []
