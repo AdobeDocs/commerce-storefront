@@ -33,6 +33,11 @@
       "errors": []
     },
     {
+      "page": "dropins-b2b/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/cart/containers/cart-summary-grid.mdx",
       "pass": true,
       "errors": []
