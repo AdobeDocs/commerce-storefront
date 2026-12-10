@@ -18,7 +18,7 @@ Each drop-in has a dedicated styles page with practical customization examples. 
 - [Payment Services styles](../../../api-reference/dropins/payment-services/styles.md)
 - [Personalization styles](../../../api-reference/dropins/personalization/styles.md)
 - [Product Details styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-details/styles/)
-- [Product Discovery styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-discovery/styles/)
+- [Product Discovery styles](../../../api-reference/dropins/product-discovery/styles.md)
 - [Recommendations styles](../../../api-reference/dropins/recommendations/styles.md)
 - [User Account styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-account/styles/)
 - [User Auth styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/user-auth/styles/)
