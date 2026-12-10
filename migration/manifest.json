@@ -98,6 +98,92 @@
       }
     },
     {
+      "page": "commerce-backend/aem-assets-configuration.mdx",
+      "url": "/setup/configuration/aem-assets-configuration/",
+      "devsite": "developers/configuration/aem-assets-configuration.md",
+      "sha": "b6a58b41cfb267b626ade1ef982ba9576536ef63",
+      "sourceHash": "fe6e450323719501c0c83dbc357bc184ff7ab2da691aab29873bf73b409406e5",
+      "outputHash": "600fab302252f4172c8ff578ecc6ebb73225483005aa48bb1a0a2f1b54ff30f6",
+      "components": [
+        "Option",
+        "Options",
+        "OptionsTable"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/commerce-picker-configuration.mdx",
+      "url": "/setup/configuration/commerce-picker/",
+      "devsite": "developers/configuration/commerce-picker.md",
+      "sha": "b6a58b41cfb267b626ade1ef982ba9576536ef63",
+      "sourceHash": "2629c9de9dc2d7305eb20ffffdd4f026edaa1762219d969684c89ee9955db9c6",
+      "outputHash": "6c4d6739b53b55518d69da17c750a7cf0e6943166c7120ded7fcba0236324778",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/content-delivery-network.mdx",
+      "url": "/setup/configuration/content-delivery-network/",
+      "devsite": "developers/configuration/content-delivery-network.md",
+      "sha": "e382bfb0f882bdbcaee5710daa5df67d4d3d5ae4",
+      "sourceHash": "aa0913dfae2c996c1581d113d64e22ccba842e25981f2e35bb7263a46430475b",
+      "outputHash": "07349b999d0c30dc39c48343c404b263dc22d777b4e73ef5defeb186342b52a4",
+      "components": [
+        "Badge"
+      ],
+      "assets": [
+        "developers/images/c47830c4b854-backend-config-example.png",
+        "developers/images/3c8cf941d425-commerce-base-url.png"
+      ],
+      "assetHashes": {
+        "developers/images/c47830c4b854-backend-config-example.png": "c47830c4b85427668f5ebed115ee5702455239be0f249d0e2f3003cfc17e0b44",
+        "developers/images/3c8cf941d425-commerce-base-url.png": "3c8cf941d4252a0aad2d5357f0b6e29fbf82cf85b70822331c5c4c17873f68f2"
+      }
+    },
+    {
+      "page": "commerce-backend/cors-setup.mdx",
+      "url": "/setup/configuration/cors-setup/",
+      "devsite": "developers/configuration/cors-setup.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "cb9aff8b302bafe89d6e8ddd6fbdd09bb9ea4dbbe767f7be357c50c9bd56946e",
+      "outputHash": "be273ef8e0345a1fdcd090cfe7832b93cf5ece25ad1dccf81708204164e15164",
+      "components": [
+        "Badge",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/cors-troubleshooting.mdx",
+      "url": "/setup/configuration/cors-troubleshooting/",
+      "devsite": "developers/configuration/cors-troubleshooting.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "d936f868aef5673b2e0c3c8f5571de173a35a13c2af60786a2c29b364b549b4d",
+      "outputHash": "9d8cc5744bb1bba03b97807aa2196b24523497dc7f71b857d9b3d3fce06238d0",
+      "components": [
+        "Badge",
+        "Option",
+        "Options"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/data-export-validation.mdx",
+      "url": "/setup/discovery/data-export-validation/",
+      "devsite": "developers/configuration/data-export-validation.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "ae02ed338e56df03f740aebd219095d5e912c1657791f41f11e1f461dd765157",
+      "outputHash": "f75954a23fe5d084adf74695b7d79b656f62d785ba82be58c20000757e71ebee",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "commerce-backend/enrichment-configuration.mdx",
       "url": "/setup/configuration/enrichment/",
       "devsite": "developers/configuration/enrichment.md",
@@ -110,6 +196,109 @@
         "Task",
         "Tasks"
       ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/gated-content.mdx",
+      "url": "/setup/configuration/gated-content/",
+      "devsite": "developers/configuration/gated-content.md",
+      "sha": "834addc3ecd7081d9fb6d390918fd173dbfbdb6e",
+      "sourceHash": "14d1bd9d1265529432b6080b638381d64a3afb49b1a0f135d77e41f1ce46a753",
+      "outputHash": "1f09a16bb64623335c433a34259c0c0ddc7cddcd18c6563e05f94e9042023546",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "developers/images/6fc9656ebee4-gated-content.svg",
+        "developers/images/7d853796c67d-gated-content.png"
+      ],
+      "assetHashes": {
+        "developers/images/6fc9656ebee4-gated-content.svg": "6fc9656ebee4cb65c2a4db33c64e1ff7e989018fe1c81e3a9e112d755392bd26",
+        "developers/images/7d853796c67d-gated-content.png": "7d853796c67df83812edbb0f3493347eaf3a8f2c2f58d78af5022a88d1cd01cc"
+      }
+    },
+    {
+      "page": "commerce-backend/index.mdx",
+      "url": "/setup/configuration/",
+      "devsite": "developers/configuration/index.md",
+      "sha": "6a78300fd9ff82fccdf66dd5771875b3d2a59926",
+      "sourceHash": "114ccaf9ed6cfeca0ebb9a80aa2e29be774f3b4c9f152aae1a6721c2021d5cff",
+      "outputHash": "33c85324ef5b6510b2a759349e68ffeae93155a84c25567c11c9f445bb83d3a3",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/multistore-setup.mdx",
+      "url": "/setup/configuration/multistore-setup/",
+      "devsite": "developers/configuration/multistore-setup.md",
+      "sha": "4f7085a2df8a6edd3db008df99cd575e1871eae3",
+      "sourceHash": "5dfb1dd2f0780b6562c71a812647d619d392d4fa4b5e260bb5c553e3ba9f7e10",
+      "outputHash": "874fe39047f9418887c5d31c272ef40081a2d14d82b997132ffa3a7aa8298996",
+      "components": [
+        "FileTree",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/price-book-setup.mdx",
+      "url": "/setup/configuration/price-book-setup/",
+      "devsite": "developers/configuration/price-book-setup.md",
+      "sha": "6c885c83a615a00518e9401d881b3b83ac1d343f",
+      "sourceHash": "25a3c35c5ca5930a9e04f700eb673c57faf5ce0e5be8b3cf4c38a175d810d758",
+      "outputHash": "c878b5ff73f581295964866e70e0166d3e5a02344074189d8bc846ea0b34c409",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/b2b.mdx",
+      "url": "/setup/configuration/storefront-compatibility/b2b/",
+      "devsite": "developers/configuration/compatibility-package/b2b.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "1dedb023e903cff411e38cb7c09504a3ba92c148a3cf329f1dc0a75a53b6fe6e",
+      "outputHash": "fc7088fa556e0b56664ebfa4f713ed38c742ef2e089ea58be73a5fe8bab9e362",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/index.mdx",
+      "url": "/setup/configuration/storefront-compatibility/",
+      "devsite": "developers/configuration/compatibility-package/index.md",
+      "sha": "e4e0ef936c998ed998eaa00f63a88be2288625d0",
+      "sourceHash": "445ce555eab55fa83f9c99647870910e7d6066bee74c3a7ac75f8c94d95b2284",
+      "outputHash": "6f0a058290d6ec21d3fb26af62e33e247fce72d2f55e578f2db67778bcedf77f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/install.mdx",
+      "url": "/setup/configuration/storefront-compatibility/install/",
+      "devsite": "developers/configuration/compatibility-package/install.md",
+      "sha": "6fdbcca6a6ce3643c3fca1eed2cb09292b21ded9",
+      "sourceHash": "b7ec785374abd3ca037e538cc044dfe310799d6a4b39dafce071c932ec6fdbf0",
+      "outputHash": "56d297fd0e0fac20a6b871a050e11f4ab838243158650c6b59d3cc7cbf2ea3fd",
+      "components": [
+        "TabItem",
+        "Tabs"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/v249.mdx",
+      "url": "/setup/configuration/storefront-compatibility/v249/",
+      "devsite": "developers/configuration/compatibility-package/v249.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "6335df65a6f9f30efe6e0ad70ccddd491a1de8e1393e3f84b72ac5e7748ed9f7",
+      "outputHash": "8af566df913bc3622e4268dc00f5fcb8b06cb4ec2f95653a770b09320f1a9823",
+      "components": [],
       "assets": [],
       "assetHashes": {}
     },
@@ -2534,7 +2723,7 @@
       "devsite": "api-reference/dropins/payment-services/installation.md",
       "sha": "4523c0c3d9f9691c0cdf4c3da6c332c41b440eee",
       "sourceHash": "86d01227e0fa5fa5e25deacb46ef6c7bd14344561e2281610807df3fd95f7157",
-      "outputHash": "770f597983f29c33da64b1b108b0f3ee61d0dcb55512fa3f816241b18dd68988",
+      "outputHash": "3c6d7b9fd396f1c6bc2784fcf55963bd0b89d19024d55f0950e88a8955eb9ff0",
       "components": [
         "Badge",
         "Task",
@@ -2895,7 +3084,7 @@
       "devsite": "api-reference/dropins/product-details/initialization.md",
       "sha": "6b055ea3e8a1f052492ebced43eac61eb43f1a09",
       "sourceHash": "4adea09a32e2de5c9b20cfcf6cdceef0f595ff049e434bb68ce30c08b119a5a3",
-      "outputHash": "10b29eb90a9828282f0241c1beaa013f62b469148ec146f61b274f6def70d70a",
+      "outputHash": "3735365a6409ce81c05298860a1c82a0f92ee71ae3d3dba7607bd30e16caf78e",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3915,7 +4104,7 @@
       "devsite": "api-reference/dropins/wishlist/multistore.md",
       "sha": "851a6547283fc6a660602861c35844d988923e9c",
       "sourceHash": "99cc339be26407924e157d5249f9a03076204950a75ce85b68f9a882a98a691e",
-      "outputHash": "3b88c8731950f8bd3871b202fbea1d570e6f6d4ec306291a02926f39cce0f4d0",
+      "outputHash": "1578402535bcfc0b54319571ea784f26748b4cc8415b9d7257bdbfd660a0ad88",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3981,7 +4170,7 @@
       "devsite": "developers/getting-started/create-storefront.md",
       "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
       "sourceHash": "75f1d6b787ec7ac193a88722f3da5133b7efbd195518b5b4062c32bf271bc080",
-      "outputHash": "d81752687dfd774c6ce0308d92a6b3829e04fb7e54139eca7191f5106db27d52",
+      "outputHash": "326917e520422f6959417a8397b3d5a1a2f15277102093c45878820161e7fb22",
       "components": [
         "Callouts",
         "Diagram",
@@ -4076,6 +4265,23 @@
       "assetHashes": {}
     },
     {
+      "page": "how-tos/luma-bridge.mdx",
+      "url": "/setup/discovery/luma-bridge/",
+      "devsite": "developers/configuration/luma-bridge.md",
+      "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
+      "sourceHash": "32730774ffabd43e50078941c6b0f5482aa6d3e161d405d84fcb15cd7e60948f",
+      "outputHash": "9cfe12590331172582f6387ebfa4db3c29654e91d471f409d809cbb083e38ba9",
+      "components": [
+        "Badge"
+      ],
+      "assets": [
+        "developers/images/10c5933d2a4e-luma-bridge-demo.png"
+      ],
+      "assetHashes": {
+        "developers/images/10c5933d2a4e-luma-bridge-demo.png": "10c5933d2a4e55bf89b23bef14aa8f07c706f022cf906a0bc9e12c19ebb57703"
+      }
+    },
+    {
       "page": "how-tos/vaulted-cards-in-checkout.mdx",
       "url": "/how-tos/vaulted-cards-in-checkout/",
       "devsite": "how-tos/vaulted-cards-in-checkout.md",
@@ -4104,7 +4310,7 @@
       "devsite": "developers/launch-checklist.md",
       "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
       "sourceHash": "7d84a1527f1174934d02e8e423226a89906ff9c25745af6282ce48e95a11949f",
-      "outputHash": "b9b0117b743ec0a16187ebb0418820c5c072d30fe5883d41d737954fadfca077",
+      "outputHash": "9077a9d44d74ca7e24b4866219d0896289161c70c51cb3ab70ad6559d1b7f545",
       "components": [
         "Checklist"
       ],
@@ -4117,7 +4323,7 @@
       "devsite": "developers/dropins/licensing/index.md",
       "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
       "sourceHash": "5590f1352b205759f6f5244a81413f4e79af811c3c2d9842f1c1dc94f4cb0850",
-      "outputHash": "670a2fe995c472529805f44484eeb06701faa2581f98ce03c9d2084536c61ff8",
+      "outputHash": "4fd5494fc5c896ac22f22d55d21ab935a3e465cc936c9acebde4208e966a04b1",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4139,7 +4345,7 @@
       "devsite": "developers/dropins/localization/commerce-tasks.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "ec8ca537f0799bec33421d342aba9f312dd29b7692c2f8f5c1c15486abefe4f5",
-      "outputHash": "6629af9641b121df7d8668df91cee83588f171ad5eadbfdb788090e6c30ee900",
+      "outputHash": "5acefa70cccec419fbfb20c089b64827cc2c5b1fd1a21bed07eea620e43f8f26",
       "components": [
         "Task",
         "Tasks"
@@ -4194,7 +4400,7 @@
       "devsite": "developers/dropins/localization/linking.md",
       "sha": "1d12eb48d5ee49e1e12fc9a84a109685e836f1df",
       "sourceHash": "4375da9fcb3c9f6f647963e10288da45274c3430fab78d5bd7caf5e9af3caf45",
-      "outputHash": "5744a34e7273a9305a213186e8a2ca0cdeb6480aa3511274c1e2c36d3ace7593",
+      "outputHash": "f386a8bb461184a2a7925dba0fedb30f6009b62916629a49bd91a9124b18a71d",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5217,7 +5423,7 @@
       "devsite": "authors/publishing/sitemaps.md",
       "sha": "6b055ea3e8a1f052492ebced43eac61eb43f1a09",
       "sourceHash": "e5e9c67cf150b2c8697053860e6be4a185b1a8f88d022984c34c06e511fca199",
-      "outputHash": "f33ec9b444c1b7194c3d4bbace6c40fee88968999559ec4344d510e78e4e221d",
+      "outputHash": "c4ea1747ff6af7565ff92ba3f623c24c7e066963ea7ffa34ab42664b1fef3ef2",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5258,7 +5464,7 @@
       "devsite": "authors/getting-started/create-content.md",
       "sha": "613c3285c1a468c64be479982e5f9bd04c59050f",
       "sourceHash": "341b905271d4897db0975bd7db3700ef55e60d07e7d6c0d3f4d71a75ace9aaa0",
-      "outputHash": "eed15fe88cffe84b3481f9ffab9e90c1e6f9fc6ec3f1cedff7b02a01efd960de",
+      "outputHash": "e7e6b9c6c261d33e519fcf1f4f05539ff5fcda01ad9bfef32306d89bcd81e35b",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5327,7 +5533,7 @@
       "devsite": "authors/getting-started/visual-editing/commerce-picker.md",
       "sha": "d9d3e0ecb9ab242aaede6c7aff05f7d10f54416b",
       "sourceHash": "edcff99bec74ac214589bb2d9c1ed06a1969677710dd7c6c25bb17d838d58895",
-      "outputHash": "ba8af24de0f4d5796f09915b617d3d1678c7d6878a2c5894d00036782aef8dd8",
+      "outputHash": "42882fa9512aa7710d2bf7e3db619ac727f5550d9eb55d3a449d1291ba6a3660",
       "components": [
         "Diagram"
       ],
@@ -5344,7 +5550,7 @@
       "devsite": "api-reference/package-archive/index.md",
       "sha": "d1725401ce095bf265b85ca5b9518d75ffc3cf19",
       "sourceHash": "c0011817165dbb0cace6eb8f153fbf6debc14b87553acdeef73514a75da12ccc",
-      "outputHash": "73f7c900405a3b0e89b2b21d141f4c33ffd5b8d92b2223110a5fe8295b7a4b71",
+      "outputHash": "e3be4dd95a844084774677b87b91def32ce985782773ab77288b34eaf0c53788",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5355,7 +5561,7 @@
       "devsite": "api-reference/package-archive/v247.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "6caf9b4eb5d7c3c1a2fbd69689cea32cfdd2cd3d0271f7a0591d90d552b3c342",
-      "outputHash": "dd6721453a292159c6e7fca571c81b648087a8cedd5d1478c36c9042aa2f700a",
+      "outputHash": "7906eb7374697aace086efe2e1470d129f71b868dbc20afb433bdf4fb2ff4f94",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5366,7 +5572,7 @@
       "devsite": "api-reference/package-archive/v248.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "00041de8f98849672d85796fe7a7fa227d9cb7abfeb9e8d5875f11ca313efb55",
-      "outputHash": "c6147478f7cdecb20a94683a6a2229a44e731c21dcf9a1d9dd170737fee18242",
+      "outputHash": "76d001983987f6f06999d931046023ceb465985c6c2510edd35ba094576d0ab1",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5388,7 +5594,7 @@
       "devsite": "api-reference/index.md",
       "sha": "bd65cbea963ed55a70990861e98b9102e36af96c",
       "sourceHash": "5347bd38e2d25df657a73b3a0823c3f1f1ac83230095db2519a857190dc5e901",
-      "outputHash": "c7b0e9039a10009727c6d5cdb3226da73b9421c50efabf7c8cdac73813379973",
+      "outputHash": "2ddf03238ed3b7d92e55a8366115cb6ee92d5eeaf9aa3c2f4da23536fd443363",
       "frontmatter": {
         "projectBlocks": "blocks/project-blocks.js"
       },
@@ -5501,7 +5707,7 @@
       "devsite": "releases/2026-06.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
-      "outputHash": "b1e156ca967d176f009b62aab4d949c2d36bdabe2edea9e9f7b0a1f3592d6e27",
+      "outputHash": "20f7d9fd6741d6539f6f8b241b584ba5b8ad6d6836ecfdb14243a6e3464dac28",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5512,7 +5718,7 @@
       "devsite": "releases/2026-07.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
-      "outputHash": "da829e7d36972b72bcf92b27d2ac7fd4e172e8c762d958d804486e287fcb4a9d",
+      "outputHash": "f8ecf2d8978f64265bb81d63bcb63a4db5804cb572cca8f9b07e4e3ec14f7e28",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5523,7 +5729,7 @@
       "devsite": "releases/2026-09.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
-      "outputHash": "68651b256d67834f6529732a92bb078e10b35b1048de3174da366fa69436c902",
+      "outputHash": "9dd7fb77e8cd26aa0df9d6608c6334763f89df464413aacdfdae9ef904bf0707",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -5534,7 +5740,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "547d6ae1b8be76b1ce0acf762b9fa883e6b28ff074c98f8f6a9c137250f3570f",
+      "outputHash": "66be84cd1634716a4a819bd3180e8941aae8b2e090e5cea4d04bac2208ba3d69",
       "components": [],
       "assets": [],
       "assetHashes": {}

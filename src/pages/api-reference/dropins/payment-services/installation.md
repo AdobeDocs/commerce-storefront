@@ -62,7 +62,7 @@ Contact your sales representative to register the sandbox domain with Apple.
 
 *SaaS only*
 
-Set up a [URL rewrite](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/content-delivery-network/#url-rewrites) at the CDN level to make the domain verification file directly accessible at [https://your-production-domain.com/.well-known/apple-developer-merchantid-domain-association](https://your-production-domain.com/.well-known/apple-developer-merchantid-domain-association), without redirects.
+Set up a [URL rewrite](../../../developers/configuration/content-delivery-network.md#url-rewrites) at the CDN level to make the domain verification file directly accessible at [https://your-production-domain.com/.well-known/apple-developer-merchantid-domain-association](https://your-production-domain.com/.well-known/apple-developer-merchantid-domain-association), without redirects.
 
 ### Register production domain
 

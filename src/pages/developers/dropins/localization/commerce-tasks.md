@@ -47,7 +47,7 @@ See [Labeling and Localization](./labeling.md) for how these placeholder files w
 
 Ensure that your translated content aligns with the multistore folder structure and store view configuration.
 
-1. Review your [multistore setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/multistore-setup/) to confirm:
+1. Review your [multistore setup](../../configuration/multistore-setup.md) to confirm:
    - Store view codes in Adobe Commerce Admin
    - Folder structure on Edge Delivery Services (for example, `/en/`, `/fr/`, `/fr-ca/`, `/en-ca/`)
    - Store view headers in `config.json`
@@ -150,7 +150,7 @@ This prevents automatic localization, keeping the link at `/en/` regardless of l
 
 **Solutions**:
 
-- Verify that locale folders match your [multistore setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/multistore-setup/) folder structure
+- Verify that locale folders match your [multistore setup](../../configuration/multistore-setup.md) folder structure
 - Check that store view headers in `config.json` match the locale paths
 - Example: `/fr/` folder should have `"Magento-Store-View-Code": "fr"` in its config
 - Clear CDN cache and test in an incognito window

@@ -47,4 +47,4 @@ If your configuration file is at a different path from `/config.json`, modify th
 
 ### Note
 
-Before the picker can browse your catalog, ask your developer to complete [Commerce Picker configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-picker/) (a one-time `config.json` edit).
+Before the picker can browse your catalog, ask your developer to complete [Commerce Picker configuration](../../../developers/configuration/commerce-picker.md) (a one-time `config.json` edit).

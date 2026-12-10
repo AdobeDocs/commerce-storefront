@@ -5,7 +5,7 @@ description: Learn how to programmatically manage localized links in the boilerp
 
 # Localizing links
 
-The storefront automatically adjusts internal links for [multiple stores and languages](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/multistore-setup/), so shoppers stay in their chosen locale as they navigate.
+The storefront automatically adjusts internal links for [multiple stores and languages](../../configuration/multistore-setup.md), so shoppers stay in their chosen locale as they navigate.
 
 <InlineAlert slots="heading, text1" variant="info" />
 

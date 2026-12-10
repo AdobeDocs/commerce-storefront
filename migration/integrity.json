@@ -38,7 +38,77 @@
       "errors": []
     },
     {
+      "page": "commerce-backend/aem-assets-configuration.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/commerce-picker-configuration.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/content-delivery-network.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/cors-setup.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/cors-troubleshooting.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/data-export-validation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "commerce-backend/enrichment-configuration.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/gated-content.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/multistore-setup.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/price-book-setup.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/b2b.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/install.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "commerce-backend/storefront-compatibility/v249.mdx",
       "pass": true,
       "errors": []
     },
@@ -1569,6 +1639,11 @@
     },
     {
       "page": "how-tos/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/luma-bridge.mdx",
       "pass": true,
       "errors": []
     },

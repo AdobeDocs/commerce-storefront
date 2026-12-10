@@ -78,7 +78,7 @@ Use [Backend options](https://experienceleague.adobe.com/en/tools/commerce-store
 
 The steps below apply to every backend unless a note says otherwise. Backend-specific detail starts at [Link your repository to Commerce data](#link-your-repository-to-commerce-data).
 
-Use a known product to confirm catalog synchronization. For Adobe Commerce Optimizer, check [Data Sync](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/data-sync). If the project uses Adobe Commerce Optimizer Connector, also review [Connector troubleshooting](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/troubleshooting/troubleshooting-scenarios). For Catalog Service or Live Search configurations, use [Data export validation](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/discovery/data-export-validation/).
+Use a known product to confirm catalog synchronization. For Adobe Commerce Optimizer, check [Data Sync](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/data-sync). If the project uses Adobe Commerce Optimizer Connector, also review [Connector troubleshooting](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/troubleshooting/troubleshooting-scenarios). For Catalog Service or Live Search configurations, use [Data export validation](../configuration/data-export-validation.md).
 
 If this Commerce project already has a working Edge Delivery storefront, reuse its repository and content source. Continue with [Run your storefront locally](./run-locally.md) rather than importing or recreating the project.
 
