@@ -88,6 +88,61 @@
       "assetHashes": {}
     },
     {
+      "page": "dropins-b2b/company-switcher/containers/company-switcher.mdx",
+      "url": "/dropins-b2b/company-switcher/containers/company-switcher/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/containers/company-switcher.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "199b6ef0a08cf792953566088a1931fda34345a6db176756c80f076450119267",
+      "outputHash": "17f0e338ebc842e01647ed45b898e1bab0b5dfa801b04dd4fa2ecc2a32765d68",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/containers/index.mdx",
+      "url": "/dropins-b2b/company-switcher/containers/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/containers/index.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "a4a88a1e85976741143df36f19fd375f0028aaa8c84c9aa11c10c81400ec115f",
+      "outputHash": "ed99ebcd769895ac0f12c2e189a3db8a658ccbb41412fb87d33ce58b7c0802fa",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/dictionary.mdx",
+      "url": "/dropins-b2b/company-switcher/dictionary/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/dictionary.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "0a17fd9059c16b62438a4c90de83334062290ffbda8bf5890a26adb451d9892b",
+      "outputHash": "9a54fc873dadd0b901ae07c004557f2969bc72ca5436a24649634fcee8dae6b1",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/events.mdx",
+      "url": "/dropins-b2b/company-switcher/events/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/events.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "d4e0f6761b7b88b13422615b7100bd9f10449204edaf3da0ab1d83ba1325ac54",
+      "outputHash": "fe1a6c8d827b99d2f7e2a4dfec3d7b4153359b9a6d92632f7b68b92b9b42a278",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/functions.mdx",
+      "url": "/dropins-b2b/company-switcher/functions/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/functions.md",
+      "sha": "139aa28c8fae67be325059498160d311885ac963",
+      "sourceHash": "2aa8b079aa1396eeb610231e1a77b0d1e0f3e6c333afaf38c57bbbb83181ce9c",
+      "outputHash": "580d6c398c6bfbbe447c02a4094d238ece799b86aac00f2d10b7f397bfc6e446",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "dropins-b2b/company-switcher/index.mdx",
       "url": "/dropins-b2b/company-switcher/",
       "devsite": "api-reference/dropins-b2b/company-switcher/index.md",
@@ -97,6 +152,50 @@
       "components": [
         "Badge"
       ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/initialization.mdx",
+      "url": "/dropins-b2b/company-switcher/initialization/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/initialization.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "eef4de0224c5226e4110642ff30d0a8b818a7bca5e05389a2b94eed4a7de6d4c",
+      "outputHash": "67f78a0aa46fb916968624ae699c1f29aa96be67e1154798006eb6fcd3f79883",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/quick-start.mdx",
+      "url": "/dropins-b2b/company-switcher/quick-start/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/quick-start.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "ac6e5f684115df1fa4825f9a9cd86a123caf6750035380775c96595cb55e3e05",
+      "outputHash": "b19d2822cb3815f1914b9e0f8b5950406683fc6ef6879d555a395f454fbae405",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/slots.mdx",
+      "url": "/dropins-b2b/company-switcher/slots/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/slots.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "28faa78cae1c5cbd985b6c4910d681aa0547e97fe1f6364eec979c9ba3357e1d",
+      "outputHash": "1b92a463bf1e17d2da3733f96cc0426542bba6d7f2a4ea83fbdc609724176aab",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins-b2b/company-switcher/styles.mdx",
+      "url": "/dropins-b2b/company-switcher/styles/",
+      "devsite": "api-reference/dropins-b2b/company-switcher/styles.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "a34305317ef3bf575ea60a9eb621358b2c6a2b6322f902a419342266f5102a84",
+      "outputHash": "b305b2dbf8459966bf59ddf69a1998490f4915fa2ced90362973ab58d0b160d4",
+      "components": [],
       "assets": [],
       "assetHashes": {}
     },

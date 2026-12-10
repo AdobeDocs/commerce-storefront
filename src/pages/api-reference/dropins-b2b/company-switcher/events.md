@@ -1,0 +1,156 @@
+---
+title: Company Switcher Events and Data
+description: Learn about the events used by the Company Switcher drop-in and the
+  data available within those events.
+---
+
+# Company Switcher Events and Data
+
+The **Company Switcher** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+
+## Events reference
+
+[//]: # "EVENTS_TABLE_START"
+
+| Event                                                              | Direction         | Description                                                                 |
+| ------------------------------------------------------------------ | ----------------- | --------------------------------------------------------------------------- |
+| [checkout/initialized](#checkoutinitialized-listens)               | Listens           | Fired by Checkout (`checkout`) when the component completes initialization. |
+| [checkout/updated](#checkoutupdated-listens)                       | Listens           | Fired by Checkout (`checkout`) when the component state is updated.         |
+| [company/updated](#companyupdated-listens)                         | Listens           | Fired by Company (`company`) when the component state is updated.           |
+| [companyContext/changed](#companycontextchanged-emits-and-listens) | Emits and listens | Emitted when a change occurs.                                               |
+
+[//]: # "EVENTS_TABLE_END"
+
+## Event details
+
+The following sections provide detailed information about each event, including its direction, event payload, and usage examples.
+
+### `checkout/initialized` (listens)
+
+Fired by Checkout (`checkout`) when the component completes initialization.
+
+#### Event payload
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('checkout/initialized', (payload) => {
+  console.log('checkout/initialized event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `checkout/updated` (listens)
+
+Fired by Checkout (`checkout`) when the component state is updated.
+
+#### Event payload
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('checkout/updated', (payload) => {
+  console.log('checkout/updated event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `company/updated` (listens)
+
+Fired by Company (`company`) when the component state is updated.
+
+#### Event payload
+
+```typescript
+{
+  company: {
+  id: string;
+  name: string;
+  email: string;
+  legalAddress: {
+  street: string[];
+  city: string;
+  region: {
+  region: string;
+  regionCode: string;
+  regionId: number;
+}
+  countryCode: string;
+  postcode: string;
+  telephone: string;
+}
+  companyAdmin: {
+  id: string;
+  firstname: string;
+  lastname: string;
+  email: string;
+}
+  salesRepresentative: {
+  firstname: string;
+  lastname: string;
+  email: string;
+}
+  availablePaymentMethods: Array<{
+  code: string;
+  title: string;
+  }>;
+  availableShippingMethods: Array<{
+  code: string;
+  title: string;
+  }>;
+  canEditAccount: boolean;
+  canEditAddress: boolean;
+  permissionsFlags: {
+  canViewAccount: boolean;
+  canEditAccount: boolean;
+  canViewAddress: boolean;
+  canEditAddress: boolean;
+  canViewContacts: boolean;
+  canViewPaymentInformation: boolean;
+  canViewShippingInformation: boolean;
+}
+  customerRole: {
+  id: string;
+  name: string;
+  permissions: any[];
+}
+  customerStatus: string;
+}
+}
+```
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('company/updated', (payload) => {
+  console.log('company/updated event received:', payload);
+  // Add your custom logic here
+});
+```
+
+### `companyContext/changed` (emits and listens)
+
+Emitted when a change occurs.
+
+#### Event payload
+
+```typescript
+string | null
+```
+
+#### Example
+
+```js
+import { events } from '@dropins/tools/event-bus.js';
+
+events.on('companyContext/changed', (payload) => {
+  console.log('companyContext/changed event received:', payload);
+  // Add your custom logic here
+});
+```
