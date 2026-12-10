@@ -1366,7 +1366,173 @@
       "devsite": "api-reference/dropins/index.md",
       "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
       "sourceHash": "8943410a500dd34307dd1e1ec8b06e4535415416ac0f3845c1ea8e63c8447c0b",
-      "outputHash": "6b225c0562bfdd33d43d9bc4c02316f20fba8289eb9d1cb379a0097e9e1e396b",
+      "outputHash": "d9b06b89a7d76fe95b6201c0a24f25cb9b539911194767eb0a59c7c6ff25d939",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/containers/apple-pay.mdx",
+      "url": "/dropins/payment-services/containers/apple-pay/",
+      "devsite": "api-reference/dropins/payment-services/containers/apple-pay.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "a09264b1b57ee35a84408acc51fad000924d676b080b3b946d2fc57dffabfc6d",
+      "outputHash": "ce5e001729c02eb111fef88abe7c6454d314250a36c0478462a13157194991ed",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/containers/credit-card.mdx",
+      "url": "/dropins/payment-services/containers/credit-card/",
+      "devsite": "api-reference/dropins/payment-services/containers/credit-card.md",
+      "sha": "eb0de16e19e95e1b1a4719b0ab2eafaf5df2bf28",
+      "sourceHash": "2f23b11f66e47518293c0e5535f499cc9a11ab6e70056b4358723e68c703d74b",
+      "outputHash": "a3dce3647a8d533f2df92bbe341b71aa430584c599c1936345071078bf142dba",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "api-reference/images/7b2dd531e0ee-vault-card-checkbox.png"
+      ],
+      "assetHashes": {
+        "api-reference/images/7b2dd531e0ee-vault-card-checkbox.png": "7b2dd531e0eef0c2d2bafa38f3222c0d24f14e077c2b09238d330f6f2db1bd5d"
+      }
+    },
+    {
+      "page": "dropins/payment-services/containers/google-pay.mdx",
+      "url": "/dropins/payment-services/containers/google-pay/",
+      "devsite": "api-reference/dropins/payment-services/containers/google-pay.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "750392b4c98a7419874a2f0fedf67c5f0eb1cd6824334f9ef4a92fe002f18053",
+      "outputHash": "48555955efb2cabdccaf13b126c9bc773fcaa7759e6951a12527e4dc864d7135",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/containers/index.mdx",
+      "url": "/dropins/payment-services/containers/",
+      "devsite": "api-reference/dropins/payment-services/containers/index.md",
+      "sha": "eb0de16e19e95e1b1a4719b0ab2eafaf5df2bf28",
+      "sourceHash": "a89059be6d71e63222e91c5f3b08d3f103383bc721a94b6721d359c6ba6b7356",
+      "outputHash": "90182040a912c76cabdef1d0806c541d38afee872220dc4f63b8533b477ad6b7",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/containers/paypal-buttons.mdx",
+      "url": "/dropins/payment-services/containers/paypal-buttons/",
+      "devsite": "api-reference/dropins/payment-services/containers/paypal-buttons.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "ed90bb20c575c78f2191a97f2a2f7991bf5d2375016eddcf960cddcea99ec41f",
+      "outputHash": "5fe792cf7efd827cd251348a930ed4643b1e6719e9afb9fa2ea90b49335d9f2f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/containers/vaulted-credit-card.mdx",
+      "url": "/dropins/payment-services/containers/vaulted-credit-card/",
+      "devsite": "api-reference/dropins/payment-services/containers/vaulted-credit-card.md",
+      "sha": "eb0de16e19e95e1b1a4719b0ab2eafaf5df2bf28",
+      "sourceHash": "bcd628728b296960e9ca2310640f8675eae72b349f49a6b393255a418028d5ec",
+      "outputHash": "0f36274a3826e6c54db14d0495a787472e5a9b71ebf1a015044585d80f14946c",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/dictionary.mdx",
+      "url": "/dropins/payment-services/dictionary/",
+      "devsite": "api-reference/dropins/payment-services/dictionary.md",
+      "sha": "b7a3b37315ac32fab33f307c5ca5588e471341e1",
+      "sourceHash": "7fb277b8be3f8a758deae0a32d53bc009a18d2c5e1e17b9cd091d3a9851b5f54",
+      "outputHash": "a336bb06bb417ce47f11236c3a2f7a587acaa0a8c6e47a4a6d123d5238d5b5cf",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/events.mdx",
+      "url": "/dropins/payment-services/events/",
+      "devsite": "api-reference/dropins/payment-services/events.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "8776aec37dd236c051485abe210e664c07760382e27956bf29794c532f3ed46e",
+      "outputHash": "3089a034cdc995b590a8273176c9df8817df477afcb201c524d15064f04fd779",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/functions.mdx",
+      "url": "/dropins/payment-services/functions/",
+      "devsite": "api-reference/dropins/payment-services/functions.md",
+      "sha": "e4cdbb273f69281f1049040275b35cf4dc0d40ef",
+      "sourceHash": "7ccae104628cb272651106749f8ba42fa79f34e5824d3738039d7f84c94716b1",
+      "outputHash": "489d10b5b8ca522d5b0eb8896a15db99d682e65fb13303a8073a3996106100a4",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/index.mdx",
+      "url": "/dropins/payment-services/",
+      "devsite": "api-reference/dropins/payment-services/index.md",
+      "sha": "eb0de16e19e95e1b1a4719b0ab2eafaf5df2bf28",
+      "sourceHash": "82a321540a61c3980dea42960f6eb2fb8f0f96b534ed1ae2531de7227386feb6",
+      "outputHash": "2b1b0be86abb406200f4f4a9bd1b1717abd5dd01389a0f705b784d03eafce8ca",
+      "components": [
+        "Badge"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/initialization.mdx",
+      "url": "/dropins/payment-services/initialization/",
+      "devsite": "api-reference/dropins/payment-services/initialization.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "bb406b390a4020aae0f5917961f092dc2e6292e33ef8b03d8bacd1b59646cb3b",
+      "outputHash": "ff9207adfba53809828c6b393f91e0a1d26a03abb659973387ebd621df7b500d",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/installation.mdx",
+      "url": "/dropins/payment-services/installation/",
+      "devsite": "api-reference/dropins/payment-services/installation.md",
+      "sha": "4523c0c3d9f9691c0cdf4c3da6c332c41b440eee",
+      "sourceHash": "86d01227e0fa5fa5e25deacb46ef6c7bd14344561e2281610807df3fd95f7157",
+      "outputHash": "770f597983f29c33da64b1b108b0f3ee61d0dcb55512fa3f816241b18dd68988",
+      "components": [
+        "Badge",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/slots.mdx",
+      "url": "/dropins/payment-services/slots/",
+      "devsite": "api-reference/dropins/payment-services/slots.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "4d689f11ad41867f2e7cbf82d353d36aa8cd1ba1f01f5096774dc9d759ffe8fa",
+      "outputHash": "1d18af9f59d30a69ed16f3616c912eb275895ebe875c7e1c0914ce3e4279380a",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/payment-services/styles.mdx",
+      "url": "/dropins/payment-services/styles/",
+      "devsite": "api-reference/dropins/payment-services/styles.md",
+      "sha": "8b896030c0b9ad6dfb32e400e510d7e6c60caa20",
+      "sourceHash": "27087e5965e3554acea5fbc1fe0efdfe983aefae22299103b613ee2c6d8e682f",
+      "outputHash": "34c9ba4965c31891058fb015326eaa3e4c8e92e9be2edc48fd0ac2a8353778d7",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -1680,7 +1846,7 @@
       "devsite": "how-tos/vaulted-cards-in-checkout.md",
       "sha": "6ee24b8770a8e42e86a672f3cec170646f70ecdc",
       "sourceHash": "c3fb17ae905479e95789827731a40b1c848bf4090c782ac82958373c145712d9",
-      "outputHash": "ca7f1791644b24c766853e6ac593aecf44093a7da86988e6f92e5c5d097840fb",
+      "outputHash": "0cc965231a7cb335163d2d4dc913440a1ffd2c87648c5fd4080d8643ab2a4a01",
       "components": [
         "Card",
         "CardGrid",
@@ -2899,7 +3065,7 @@
       "devsite": "releases/2025-10.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "4c03b932c95326eacd4ef01b523165dd0ba0331f08b3d9ef239933eaa8f15ef5",
-      "outputHash": "e21e70436523ac91cbe510fbeb09efa9d5b29f3a1c3d5e0cdfb6958ec0808313",
+      "outputHash": "b9fed52697f988480edd2849d3cc26eaf45e69d298c30754030e101016df078b",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2910,7 +3076,7 @@
       "devsite": "releases/2026-01.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "f8c93300f85fd41517189db49dbe3e817feb800f6d90067ee0c48f428901f993",
-      "outputHash": "0319a4d989e18ff093030abe27bbf8d8a0e3a3680d22a59ff25302d53070bc71",
+      "outputHash": "c7de808bc09073fbb6a79953cf51f56b265974def6f5023d855734cb0c2e9101",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2921,7 +3087,7 @@
       "devsite": "releases/2026-02.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "c041d376759fb28b9d85f18e6e2e3a1714b39dca6be83438c4d58ea5d0d443d8",
-      "outputHash": "b616e0315f22b64c4615fa992b25f63bbd669f09a69ea089a0ccf5f333f3bd78",
+      "outputHash": "56f6d69804e690f4c54468ae6a3b773cbed1856428ae4ec861b7883308e5ed27",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2932,7 +3098,7 @@
       "devsite": "releases/2026-03.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "2584a319da579ae2b90728d2697ba98d5a49006fc08ab2dabfb774472f7860f1",
-      "outputHash": "a1856a55ebed30ecd9f3968c5cdb71585fe0a1f0ef267539ec1ff7faf9fe7576",
+      "outputHash": "89c8da8ea829d866347b4f48d9c495120111a6d7a7e1f4f6af27961d2da9693a",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2943,7 +3109,7 @@
       "devsite": "releases/2026-04.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "3dd869aad24d47bf09131396eb017e9ab6590c46c23c64042bcc575d7116bd04",
-      "outputHash": "cf5a9f11462b87a0ddb47b9b23dca671a15f825d28b29cd12ceae0e1b245da33",
+      "outputHash": "83757decc0d518cc9e182d7f7918111f75a8e7ba0e4b07dd33023e9f8c94fce7",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2954,7 +3120,7 @@
       "devsite": "releases/2026-06.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "892a806e4f89a5e851d0d324ef769f826a3d2a71b1b5e250a4b19e0806fad77f",
-      "outputHash": "ebab80873d763b5aa5da2aa7e6c17f9a6cd5f86a8375d4107db21fe466781753",
+      "outputHash": "849fd1977d502075c58ce05c64e680f1c611c79b451a7a2da64c27f3102e4ad9",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2965,7 +3131,7 @@
       "devsite": "releases/2026-07.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "43d8922812423bc918ee4ee4c2d0e827b32c4300ae9c35080299c7a72ff51ae9",
-      "outputHash": "3e680c740300f7489da934c3bea2d158af114313bb8e7590137d019c59da4669",
+      "outputHash": "2ddc9599721134bc9bb73b3a4cf352f7ba07248428026a3f46dee834e9240167",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2976,7 +3142,7 @@
       "devsite": "releases/2026-09.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "62f78e5c2b8b5c8b86b9516ee22691ab3f3f99e76879d4cb19a24a78b4350550",
-      "outputHash": "7741598c65dc6be5ca33c7599b15add77782d591ec949735e1cf2f492a5f83f4",
+      "outputHash": "9ba2c7fa2017c0015fbcb5f4e70df68afe4b54d0245dc08a322eb4f26a0ff6c2",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -2987,7 +3153,7 @@
       "devsite": "releases/2026-10.md",
       "sha": "7d2dca51a25dccb0240e75d8b610ef8de88bd827",
       "sourceHash": "40c38b1a0c6b21485e87287869032ce24275f5522dc8fc141d9f58bd543a0716",
-      "outputHash": "94caa872b35466c1c2c5166bab0222ff58ae8bf2f457deaabac2aab2ac05519d",
+      "outputHash": "36bc9cdb547b21e44ad0afebcdcbfe85d254b01a47a0705f2bc3c23d44ffbe9f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3086,7 +3252,7 @@
       "devsite": "releases/changelog/payment-services.md",
       "sha": "eb0de16e19e95e1b1a4719b0ab2eafaf5df2bf28",
       "sourceHash": "7a4ccdb524daea9e83046a8d0476824bd2f9987487520e9c717ea42d069ac0c0",
-      "outputHash": "5886f349eb07a96c306662b825b53378945e9ded7cf580721c12b63500481838",
+      "outputHash": "4b377480213222182be5b0858934f7562703875494d622e159dc60c828b4a589",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3542,7 +3708,7 @@
       "devsite": "developers/dropins/styling/index.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "92e5851048548715cdb8731623761d81678c3d0bf417d5618136045af6907b9c",
-      "outputHash": "9f5aa08f64fb157f8e0b24f5af239c588dddc8440899c15e2c72819cfd1e2629",
+      "outputHash": "df66ba7495f71eda319e563467edfcd4348a3f011866cfbae3ab930d90514d6f",
       "components": [
         "Callouts",
         "ColorTokenList",

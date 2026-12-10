@@ -15,7 +15,7 @@ Each drop-in has a dedicated styles page with practical customization examples. 
 - [Cart styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/styles/)
 - [Checkout styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/styles/)
 - [Order styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/order/styles/)
-- [Payment Services styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/payment-services/styles/)
+- [Payment Services styles](../../../api-reference/dropins/payment-services/styles.md)
 - [Personalization styles](../../../api-reference/dropins/personalization/styles.md)
 - [Product Details styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-details/styles/)
 - [Product Discovery styles](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/product-discovery/styles/)
