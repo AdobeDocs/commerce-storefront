@@ -83,11 +83,9 @@ module.exports = {
 **Troubleshooting:**\
 If `npx` is not found, ensure Node.js and npm are installed.
 
-<InlineAlert slots="heading, text1, text2" variant="info" />
+<InlineAlert slots="heading, text1" variant="info" />
 
-### Tip
-
-More Info
+### More Info
 
 For more details on *Elsie CLI* commands and their usage, visit this documentation page: [Elsie CLI](../../api-reference/sdk/cli.md).
 
@@ -448,11 +446,9 @@ provider.render(Container, {
 })($my_container);
 ```
 
-<InlineAlert slots="heading, text1, text2" variant="info" />
+<InlineAlert slots="heading, text1" variant="info" />
 
-### Tip
-
-More Info
+### More Info
 
 For more details on the usage of *event bus*, *initializers*, and *render*, visit this documentation page: [SDK documentation](../../api-reference/sdk/reference/index.md).
 
