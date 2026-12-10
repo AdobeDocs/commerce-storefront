@@ -57,7 +57,7 @@
       "devsite": "developers/dropins/creating.md",
       "sha": "208204ad41650fbe5c40d303fc34df1afda82c40",
       "sourceHash": "11ab67abbc7f2b6261f6dc729eac687ca0dff64d48181c9e4490415ed202b710",
-      "outputHash": "33b20bf86c38b8dca2f828de4307edc3a256af0b1dc4901413577df603ffc84f",
+      "outputHash": "53e317c14dfbe584e58889d9c55d5472d695bccdd53b2192d42209cc3753460b",
       "components": [
         "Diagram",
         "ExternalLink",
@@ -3611,7 +3611,7 @@
       "devsite": "api-reference/dropins/user-auth/recaptcha.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "19c71b84552c5c22279e29286f6802de7a4cfd0123e286fcc9fe2b709d6ecce7",
-      "outputHash": "b2ae2f60e1e606c1c84676f52149693282734fd9583d483ec9b6b09d948b60a5",
+      "outputHash": "011e761cc4543011f249a3758eb680bc230d3b9c80f9bc04ffc9ebcfcad9b4ef",
       "components": [
         "Tasks"
       ],
@@ -3853,6 +3853,27 @@
         "developers/images/1136211ce3bd-create-repo.webp": "1136211ce3bd7dae92b40862e281d6f0b03160214a2dbf2671f61fab1213faa9",
         "developers/images/00b9cbbdad75-code-sync.webp": "00b9cbbdad75262abebecef869fb47d9f50a6adbd0ff49cfcd0bcc761db64b29",
         "developers/images/cf91a5408509-site-creator.png": "cf91a5408509911c1ac216e972be5a2ec0c8be5b15e2c6b7def4a04d5d298e81"
+      }
+    },
+    {
+      "page": "get-started/index.mdx",
+      "url": "/get-started/",
+      "devsite": "developers/index.md",
+      "sha": "d05f9564f5d05d152630def8a2753f76d910a2fd",
+      "sourceHash": "b01329f38f5bd0b13e613f4c0a04f6e4cd090dd8b408035e0a3ca7a73a2e6985",
+      "outputHash": "a595192d427a5cf0b07c371c5cd0e61e93499745cff51f91f35eeb9d49fa07df",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "developers/images/3d65e9f9e37b-developer-life.png",
+        "developers/images/a0866a84bdfc-developer-page-anatomy.png",
+        "developers/images/6bcbbe4cda56-developer-what-you-own.png"
+      ],
+      "assetHashes": {
+        "developers/images/3d65e9f9e37b-developer-life.png": "3d65e9f9e37b838bfaaa7d61a5b46f0d410efe2e3d82bf909723cb723347140f",
+        "developers/images/a0866a84bdfc-developer-page-anatomy.png": "a0866a84bdfc4ad8528c4e22c43b5c84b8c2754785a28708b9bfd5d0eac41d3d",
+        "developers/images/6bcbbe4cda56-developer-what-you-own.png": "6bcbbe4cda5697cab448977fbab57f0996eb0e0d5eac58a75f65c85bf0549d20"
       }
     },
     {

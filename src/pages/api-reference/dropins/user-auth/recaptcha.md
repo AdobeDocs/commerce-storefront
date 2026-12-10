@@ -11,19 +11,15 @@ The module also provides an API that allows merchants to integrate `reCAPTCHA` p
 
 [Google reCAPTCHA](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/captcha/security-google-recaptcha) in the *Admin Systems Guide* describes how to configure Adobe Commerce.
 
-<InlineAlert slots="heading, text1, text2" variant="info" />
+<InlineAlert slots="heading, text1" variant="info" />
 
-### Note
-
-Using the Commerce Boilerplate?
+### Using the Commerce Boilerplate?
 
 The `reCAPTCHA` module is implemented in the [Commerce Boilerplate](https://experienceleague.adobe.com/boilerplate) within the `/scripts/initializers/index.js` file. The boilerplate calls `setEndpoint`, `enableLogger`, and `setConfig` during app initialization. If your form is part of a drop-in component, `reCAPTCHA` is already configured. You only need to call `initReCaptcha` and `verifyReCaptcha` in your form.
 
-<InlineAlert slots="heading, text1, text2" variant="warning" />
+<InlineAlert slots="heading, text1" variant="warning" />
 
-### Caution
-
-Mixed reCAPTCHA types
+### Mixed reCAPTCHA types
 
 All forms must use the same reCAPTCHA type, either all v3 or all Enterprise. If the Commerce Admin configuration has some forms configured with v3 and others with Enterprise, the module will log a warning and **disable reCAPTCHA entirely**. Update your Commerce Admin configuration so all forms use the same type.
 

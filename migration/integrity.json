@@ -1493,6 +1493,11 @@
       "errors": []
     },
     {
+      "page": "get-started/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/create-commerce-page.mdx",
       "pass": true,
       "errors": []

@@ -3,7 +3,7 @@
 
 - pages:
     - [Storefront](index.md)
-    - [Developers](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/)
+    - [Developers](developers/index.md)
     - [Authors](authors/index.md)
     - [How-tos](how-tos/index.md)
     - [API Reference](api-reference/index.md)
@@ -11,8 +11,8 @@
 
 - subPages:
     - [Storefront](index.md)
-    - [Developers](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/)
-      - [Getting started](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/)
+    - [Developers](developers/index.md)
+      - [Getting started](developers/index.md)
         - [Create a storefront](developers/getting-started/create-storefront.md)
         - [Run your storefront locally](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/run-locally/)
         - [Make your first change](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/first-change/)
