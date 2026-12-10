@@ -21,7 +21,7 @@ Submits payment for the selected credit or debit card. What it does depends on t
 - With `CREDIT_CARD`, validates and submits the rendered [CreditCard](./containers/credit-card.md) form.
 - With `VAULT`, submits the selected saved card without requiring a new-card form. Use [VaultedCreditCard](./containers/vaulted-credit-card.md) to display the saved card details.
 
-Wait for the Payment Services drop-in to finish initializing before calling this function. The latest [checkout/updated](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/events/#checkoutupdated-emits-and-listens) event must contain `selectedPaymentMethod.code`. If no update has fired, the function uses [checkout/initialized](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/checkout/events/#checkoutinitialized-emits-and-listens) instead. The function reads the cart ID from the latest [cart/data](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/events/#cartdata-emits-and-listens) event, which must have fired at least once before calling this function.
+Wait for the Payment Services drop-in to finish initializing before calling this function. The latest [checkout/updated](../checkout/events.md#checkoutupdated-emits-and-listens) event must contain `selectedPaymentMethod.code`. If no update has fired, the function uses [checkout/initialized](../checkout/events.md#checkoutinitialized-emits-and-listens) instead. The function reads the cart ID from the latest [cart/data](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/events/#cartdata-emits-and-listens) event, which must have fired at least once before calling this function.
 
 ```ts
 function submitCreditCard(): Promise<void>

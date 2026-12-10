@@ -1,0 +1,142 @@
+---
+title: Extending the checkout drop-in component
+description: Learn about different methods to extend the checkout drop-in component.
+---
+
+# Extending the checkout drop-in component
+
+The checkout drop-in component follows the Adobe Commerce out-of-process extensibility (OOPE) pattern, which requires components to be flexible and extensible. When the checkout drop-in component lacks a specific feature, it provides mechanisms that allow developers to easily expand and customize its functionality.
+
+## GraphQL API
+
+To extend the data payload of the drop-in, developers must use the GraphQL Extensibility API. This API allows developers to extend existing GraphQL operations to meet additional data requirements without increasing code complexity or negatively impacting performance. The API provides a flexible and efficient way to customize GraphQL fragments by integrating build-time modifications into the storefront's development pipeline.
+
+GraphQL fragments are reusable pieces of GraphQL that developers can use to extend or customize the API for a drop-in component. Drop-in components expose the list of fragments that can be extended in the `fragments.ts` file. If the drop-in component does not expose these fragments, the build process fails when you install the application because it cannot locate the fragment you want to extend.
+
+The checkout drop-in component exposes the following fragments:
+
+**fragments.ts**
+
+```js
+export {
+  BILLING_CART_ADDRESS_FRAGMENT,
+  SHIPPING_CART_ADDRESS_FRAGMENT,
+} from '@/checkout/api/graphql/CartAddressFragment.graphql';
+export { CHECKOUT_DATA_FRAGMENT } from '@/checkout/api/graphql/CheckoutDataFragment.graphql';
+export { CUSTOMER_FRAGMENT } from '@/checkout/api/graphql/CustomerFragment.graphql';
+export {
+  NEGOTIABLE_QUOTE_BILLING_ADDRESS_FRAGMENT,
+  NEGOTIABLE_QUOTE_SHIPPING_ADDRESS_FRAGMENT,
+} from '@/checkout/api/graphql/NegotiableQuoteAddressFragment.graphql';
+export { NEGOTIABLE_QUOTE_FRAGMENT } from '@/checkout/api/graphql/NegotiableQuoteFragment.graphql';
+export {
+  AVAILABLE_PAYMENT_METHOD_FRAGMENT,
+  SELECTED_PAYMENT_METHOD_FRAGMENT,
+} from '@/checkout/api/graphql/PaymentMethodFragment.graphql';
+export {
+  AVAILABLE_SHIPPING_METHOD_FRAGMENT,
+  ESTIMATE_SHIPPING_METHOD_FRAGMENT,
+  SELECTED_SHIPPING_METHOD_FRAGMENT,
+} from '@/checkout/api/graphql/ShippingMethodFragment.graphql';
+```
+
+The fragment names above match the symbols exported from `@dropins/storefront-checkout` (for example, the package `fragments` entry). The `@/checkout/...` import paths reflect the checkout drop-in source layout; in your storefront, point `build.mjs` at the same fragment names using whatever `fragments.ts` path and re-exports your scaffold provides.
+
+The `ESTIMATE_SHIPPING_METHOD_FRAGMENT` applies to the `estimateShippingMethods` mutation. Pair it with the `EstimateShippingModel` initializer model when you need to transform extended fields from the shipping estimate response. `AVAILABLE_SHIPPING_METHOD_FRAGMENT` and `SELECTED_SHIPPING_METHOD_FRAGMENT` cover cart shipping methods on the main checkout flow.
+
+### Extend or customize a fragment
+
+To make GraphQL fragments extensible in the drop-in component, you must first update the GraphQL fragment that the drop-in uses to request the additional field. You accomplish this by modifying the `build.mjs` script located at the root of your storefront project.
+
+The `build.mjs` script automatically generates a new GraphQL query for the checkout drop-in component when you run the install command. This generated query includes the additional data that you specified in your fragment extensions.
+
+#### Example 1: Adding new information
+
+The merchant wants to extend the customer information by adding the gender and date of birth data.
+
+**build.mjs**
+
+```js
+/* eslint-disable import/no-extraneous-dependencies */
+import { overrideGQLOperations } from '@dropins/build-tools/gql-extend.js';
+
+overrideGQLOperations([
+  {
+    npm: '@dropins/storefront-checkout',
+    operations: [
+      `
+      fragment CUSTOMER_FRAGMENT on Customer {
+        gender
+        date_of_birth
+      }
+      `,
+    ],
+  },
+]);
+```
+
+After extending the API, you must extend the models and transformers during the initialization phase if data transformation is required. You accomplish this by modifying the `/scripts/initializers/checkout.js` script.
+
+**/scripts/initializers/checkout.js**
+
+```js
+// Initialize checkout
+await initializeDropin(async () => {
+  // Register the checkout component with models extensibility
+  const models = {
+    CustomerModel: {
+      transformer: (data) => ({
+        gender: ((gender) => {
+          switch (gender) {
+            case 1:
+              return "Male";
+            case 2:
+              return "Female";
+            case 3:
+              return "Not Specified";
+            default:
+              return "";
+          }
+        })(data?.gender),
+        dateOfBirth: data?.date_of_birth,
+      }),
+    },
+  };
+
+  // Register initializers
+  return initializers.mountImmediately(initialize, {
+    models
+  });
+})();
+```
+
+#### Example 2: Removing information
+
+The merchant wants to remove the selected payment method data.
+
+**build.mjs**
+
+```js
+/* eslint-disable import/no-extraneous-dependencies */
+import { overrideGQLOperations } from '@dropins/build-tools/gql-extend.js';
+
+overrideGQLOperations([
+  {
+    npm: '@dropins/storefront-checkout',
+    skipFragments: ['SELECTED_PAYMENT_METHOD_FRAGMENT'],
+    operations: [],
+  },
+]);
+```
+
+<InlineAlert slots="heading, text1" variant="warning" />
+
+### Extending fragments
+
+If the `build.mjs` script references a fragment that the drop-in component does not expose, the application build process fails.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Extending drop-in components
+
+See the [GraphQL Extensibility API](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/graphql/) and [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/) documentation to learn more about how to extend the API for a drop-in component.

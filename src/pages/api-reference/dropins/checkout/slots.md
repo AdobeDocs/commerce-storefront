@@ -1,0 +1,347 @@
+---
+title: Checkout Slots
+description: Customize UI sections in the Checkout drop-in using slots.
+---
+
+# Checkout Slots
+
+The Checkout drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. For default properties available to all slots, see [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
+
+| Container                                         | Slots                               |
+| ------------------------------------------------- | ----------------------------------- |
+| [`LoginForm`](#loginform-slots)                   | `Heading`, `Preferences`, `Title`   |
+| [`PaymentMethods`](#paymentmethods-slots)         | `Methods`, `StoredMethods`, `Title` |
+| [`PlaceOrder`](#placeorder-slots)                 | `Content`                           |
+| [`ShippingMethods`](#shippingmethods-slots)       | `ShippingMethodItem`, `Title`       |
+| [`TermsAndConditions`](#termsandconditions-slots) | `Agreements`                        |
+
+## LoginForm slots
+
+The slots for the `LoginForm` container allow you to customize its appearance and behavior.
+
+```typescript
+interface LoginFormProps {
+  slots?: {
+    Heading?: SlotProps<{
+      authenticated: boolean;
+    }>;
+    Preferences?: SlotProps<{
+      email: string;
+      isEmailValid: boolean;
+      isAuthenticated: boolean;
+    }>;
+    Title?: SlotProps<Record<string, never>>;
+  };
+}
+```
+
+### Heading slot
+
+The Heading slot allows you to customize the heading section of the `LoginForm` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import { LoginForm } from '@dropins/storefront-checkout/containers/LoginForm.js';
+
+await provider.render(LoginForm, {
+  slots: {
+    Heading: (ctx) => {
+      // Your custom implementation
+      const element = document.createElement('div');
+      element.innerText = 'Custom Heading';
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```
+
+### Preferences slot
+
+The Preferences slot allows you to add custom marketing preference fields within the login form. This slot enables merchants to add their own consent options (such as newsletter subscriptions, SMS updates, or promotional offers) based on their specific business needs and compliance requirements.
+
+The slot receives a context with the following properties:
+
+- `email` - The current email address entered by the user
+- `isEmailValid` - A boolean indicating whether the email address is valid
+- `isAuthenticated` - A boolean indicating whether the user is authenticated
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import { LoginForm } from '@dropins/storefront-checkout/containers/LoginForm.js';
+
+await provider.render(LoginForm, {
+  slots: {
+    Preferences: (ctx) => {
+      if (!ctx.isEmailValid || ctx.isAuthenticated) return;
+
+      const element = document.createElement('div');
+      element.innerHTML = `
+        <label>
+          <input type="checkbox" name="newsletter" />
+          Subscribe to our newsletter
+        </label>
+      `;
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```
+
+### Title slot
+
+The Title slot allows you to replace the default section heading rendered by the `LoginForm` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import { LoginForm } from '@dropins/storefront-checkout/containers/LoginForm.js';
+
+await provider.render(LoginForm, {
+  slots: {
+    Title: (ctx) => {
+      const heading = document.createElement('h2');
+      heading.textContent = 'Sign in to continue';
+      ctx.replaceWith(heading);
+    }
+  }
+})(block);
+```
+
+## PaymentMethods slots
+
+The slots for the `PaymentMethods` container allow you to customize its appearance and behavior.
+
+```typescript
+interface PaymentMethodsProps {
+  slots?: {
+    Methods?: PaymentMethodHandlers;
+    StoredMethods?: StoredPaymentMethodHandlers;
+    Title?: SlotProps<Record<string, never>>;
+  };
+}
+```
+
+### Methods slot
+
+The Methods slot allows you to register custom payment method handlers, replacing or augmenting the built-in payment method UI. Pass an object whose keys are payment method codes and values are handler functions.
+
+### StoredMethods slot
+
+The `StoredMethods` slot registers handlers that render saved payment methods. The container retrieves saved methods for signed-in customers when at least one handler is registered. Without these handlers, it does not fetch or display saved methods.
+
+Pass an object keyed by payment handler code. Each handler supports these options:
+
+| Option      | Type                                   | Description                                                                                                                              |
+| ----------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `render`    | `SlotProps<StoredMethodRenderContext>` | Renders an individual saved payment method.                                                                                              |
+| `tokenCode` | `string`                               | Matches the saved method's `code`. Defaults to the handler's key when omitted.                                                           |
+| `enabled`   | `boolean`                              | Overrides whether the handler is enabled. When omitted, the handler is enabled only if its key matches an available payment method code. |
+
+The render context includes:
+
+| Property      | Type                                | Description                                                     |
+| ------------- | ----------------------------------- | --------------------------------------------------------------- |
+| `cartId`      | `string`                            | Current cart ID, or an empty string if no cart ID is available. |
+| `details`     | `string \| undefined`               | Saved payment details passed to the renderer.                   |
+| `publicHash`  | `string \| undefined`               | Identifier for the saved payment method.                        |
+| `selected`    | `boolean`                           | Whether this saved method is selected.                          |
+| `replaceHTML` | `(domElement: HTMLElement) => void` | Replaces the slot content with the supplied element.            |
+
+For a complete Payment Services integration using this slot, see [Vaulted cards in checkout](../../../how-tos/vaulted-cards-in-checkout.md#render-vaulted-card-options).
+
+### Title slot
+
+The Title slot allows you to replace the default section heading rendered by the `PaymentMethods` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import { PaymentMethods } from '@dropins/storefront-checkout/containers/PaymentMethods.js';
+
+await provider.render(PaymentMethods, {
+  slots: {
+    Title: (ctx) => {
+      const heading = document.createElement('h2');
+      heading.textContent = 'How would you like to pay?';
+      ctx.replaceWith(heading);
+    }
+  }
+})(block);
+```
+
+## PlaceOrder slots
+
+The slots for the `PlaceOrder` container allow you to customize its appearance and behavior.
+
+```typescript
+interface PlaceOrderProps {
+  slots?: {
+    Content?: SlotProps<ContentSlotContext>;
+  };
+}
+```
+
+### Content slot
+
+The Content slot allows you to customize the content section of the `PlaceOrder` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import { PlaceOrder } from '@dropins/storefront-checkout/containers/PlaceOrder.js';
+
+await provider.render(PlaceOrder, {
+  slots: {
+    Content: (ctx) => {
+      // Your custom implementation
+      const element = document.createElement('div');
+      element.innerText = 'Custom Content';
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```
+
+## ShippingMethods slots
+
+The slots for the `ShippingMethods` container allow you to fully replace the default shipping method UI with a custom implementation.
+
+```typescript
+interface ShippingMethodsProps {
+  slots?: {
+    ShippingMethodItem?: SlotProps<{
+      method: ShippingMethod;
+      isSelected: boolean;
+      onSelect: () => void;
+    }>;
+    Title?: SlotProps<Record<string, never>>;
+  };
+}
+```
+
+### ShippingMethodItem slot
+
+The ShippingMethodItem slot allows you to replace the default RadioButton or ToggleButton UI for each shipping method with a completely custom element. Use `ctx.replaceWith()` to provide your own UI and `ctx.onRender()` to update it when the context changes.
+
+The slot receives a `ShippingMethodItemContext` with the following properties:
+
+- `method` - The shipping method data (`ShippingMethod` model with carrier, amount, title, and so on.)
+- `isSelected` - Whether this method is currently selected
+- `onSelect` - Callback that selects this shipping method and triggers the API call to set it on the cart
+
+The internal presentation component that renders the list also accepts a `busy` flag (see the checkout drop-in `ShippingMethods` UI props) when the flow is waiting on pending checkout updates or a shipping estimate. That state is not part of `ShippingMethodItemContext`.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import ShippingMethods from '@dropins/storefront-checkout/containers/ShippingMethods.js';
+
+function buildShippingMethodCard(ctx) {
+  const { method, isSelected } = ctx;
+  const price = method.amount.value === 0
+    ? 'FREE'
+    : `$${method.amount.value.toFixed(2)}`;
+
+  const card = document.createElement('label');
+  card.className = `custom-shipping-card ${isSelected ? 'custom-shipping-card--selected' : ''}`;
+  card.innerHTML = `
+    <input type="radio" name="shipping-method" value="${method.value}"
+      ${isSelected ? 'checked' : ''} style="display:none" />
+    <div>
+      <strong>${method.carrier.title}</strong>
+      <span>${method.title}</span>
+      <span>${price}</span>
+    </div>
+  `;
+
+  card.querySelector('input').addEventListener('change', () => {
+    ctx.onSelect();
+  });
+
+  return card;
+}
+
+await provider.render(ShippingMethods, {
+  slots: {
+    ShippingMethodItem: (ctx) => {
+      const card = buildShippingMethodCard(ctx);
+      ctx.replaceWith(card);
+
+      ctx.onRender((updatedCtx) => {
+        card.className = `custom-shipping-card ${updatedCtx.isSelected ? 'custom-shipping-card--selected' : ''}`;
+        card.querySelector('input').checked = updatedCtx.isSelected;
+      });
+    },
+  },
+})(block);
+```
+
+### Title slot
+
+The Title slot allows you to replace the default section heading rendered by the `ShippingMethods` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import ShippingMethods from '@dropins/storefront-checkout/containers/ShippingMethods.js';
+
+await provider.render(ShippingMethods, {
+  slots: {
+    Title: (ctx) => {
+      const heading = document.createElement('h3');
+      heading.textContent = 'Choose a delivery option';
+      ctx.replaceWith(heading);
+    }
+  }
+})(block);
+```
+
+## TermsAndConditions slots
+
+The slots for the `TermsAndConditions` container allow you to customize its appearance and behavior.
+
+```typescript
+interface TermsAndConditionsProps {
+  slots?: {
+    Agreements?: SlotProps<{
+    appendAgreement: SlotMethod<{
+    name: string;
+    mode: AgreementMode;
+    translationId?: string;
+    text?: string;
+    }>;
+    }>;
+  };
+}
+```
+
+### Agreements slot
+
+The Agreements slot allows you to customize the agreements section of the `TermsAndConditions` container.
+
+#### Example
+
+```js
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+import { TermsAndConditions } from '@dropins/storefront-checkout/containers/TermsAndConditions.js';
+
+await provider.render(TermsAndConditions, {
+  slots: {
+    Agreements: (ctx) => {
+      // Your custom implementation
+      const element = document.createElement('div');
+      element.innerText = 'Custom Agreements';
+      ctx.appendChild(element);
+    }
+  }
+})(block);
+```

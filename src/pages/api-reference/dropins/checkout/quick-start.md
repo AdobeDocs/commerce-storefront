@@ -1,0 +1,68 @@
+---
+title: Checkout Quick Start
+description: Quick reference and getting started guide for the Checkout drop-in.
+---
+
+# Checkout Quick Start
+
+The Checkout drop-in component provides a customizable UI for the checkout process. The checkout component is designed to be integrated into your storefront and provides a seamless checkout experience for customers.
+
+## Prerequisites
+
+Since the checkout component relies on containers from several other drop-in components, you must install and configure those components before you can use the checkout component.
+
+The [Commerce boilerplate template](https://github.com/hlxsites/aem-boilerplate-commerce) includes all of the necessary drop-in components and configurations to help you get started quickly, so Adobe recommends relying on the boilerplate instead of installing, configuring, and integrating the drop-in components individually.
+
+## Admin configuration
+
+Before you can use the checkout component on your storefront, you must enable and configure [payment providers](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments) and [checkout options](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-process) in the Adobe Commerce Admin.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Note
+
+The checkout [overview](./index.md) provides a summary of supported Adobe Commerce features.
+
+## Quick example
+
+The Checkout drop-in is included in the [Commerce boilerplate](https://github.com/hlxsites/aem-boilerplate-commerce). This example shows the basic pattern:
+
+```js
+// 1. Import initializer (handles all setup)
+import '../../scripts/initializers/checkout.js';
+
+// 2. Import the container you need
+import AddressValidation from '@dropins/storefront-checkout/containers/AddressValidation.js';
+
+// 3. Import the provider
+import { render as provider } from '@dropins/storefront-checkout/render.js';
+
+// 4. Render in your block
+export default async function decorate(block) {
+  await provider.render(AddressValidation, {
+    // Configuration options - see Containers page
+  })(block);
+}
+```
+
+**New to drop-ins?** See the [Connect a drop-in](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/quick-start/) guide for complete step-by-step instructions.
+
+## Quick reference
+
+**Import paths:**
+
+- Initializer: `import '../../scripts/initializers/checkout.js'`
+- Containers: `import ContainerName from '@dropins/storefront-checkout/containers/ContainerName.js'`
+- Provider: `import { render } from '@dropins/storefront-checkout/render.js'`
+
+**Package:** `@dropins/storefront-checkout`
+
+**Example container:** `AddressValidation`
+
+## Learn more
+
+- [Containers](./containers/index.md) - Available UI components and configuration options
+- [Initialization](./initialization.md) - Customize initializer settings and data models
+- [Functions](./functions.md) - Control drop-in behavior programmatically
+- [Events](./events.md) - Listen to and respond to drop-in state changes
+- [Slots](./slots.md) - Extend containers with custom content

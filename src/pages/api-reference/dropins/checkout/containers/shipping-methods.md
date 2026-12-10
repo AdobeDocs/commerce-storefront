@@ -1,0 +1,156 @@
+---
+title: ShippingMethods container
+description: Configure the ShippingMethods container to manage and display
+  available shipping methods during checkout.
+---
+
+# ShippingMethods container
+
+The `ShippingMethods` container is designed to manage and display the selection of available shipping methods during the checkout process. You can configure it to handle the selection of shipping methods, display the available shipping methods, and manage the main slot for the shipping methods.
+
+This container includes internal business logic to hide itself if the cart is empty or virtual.
+
+Finally, if an error is thrown selecting a shipping method, a callback function is provided in order to handle that error in the integration layer; a rollback will be performed to the last valid shipping method selected by the user.
+
+## ShippingMethods configurations
+
+The `ShippingMethods` container provides the following configuration options:
+
+| Option            | Type     | Req? | Description                                                                                                                                                                                                                                                                                                  |
+| ----------------- | -------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| displayTitle (\*) | boolean  | No   | Displays the container title (default value is true).                                                                                                                                                                                                                                                        |
+| active            | boolean  | No   | Activates/deactivates the container (default value is true).                                                                                                                                                                                                                                                 |
+| autoSync          | boolean  | No   | Synchronizes/does not synchronize the container local state with the backend (default value is true).                                                                                                                                                                                                        |
+| onCartSyncError   | function | No   | A function that takes a ShippingMethod object and an error as arguments. It is called when the setShippingMethods() API throws an error when a shipping method is selected to be stored to the backend.                                                                                                      |
+| onSelectionChange | function | No   | A function that takes a ShippingMethod object as an argument. It is called when a shipping method is selected.                                                                                                                                                                                               |
+| slots (\*)        | object   | No   | Object with the title to be displayed on the \`ShippingMethods\` container and optional \`ShippingMethodItem\` slot for a fully custom row per method (icons, descriptions, badges, layout) while keeping selection behavior. See \[ShippingMethods slots]\(/dropins/checkout/slots/#shippingmethods-slots). |
+| UIComponentType   | string   | No   | String with the UI component type to be used as selector (default value is 'RadioButton').                                                                                                                                                                                                                   |
+
+(\*) Properties inherited from `TitleProps`
+
+These configuration options are implementing the `ShippingMethodsProps` interface:
+
+### ShippingMethodsProps interface
+
+The `ShippingMethods` container receives an object as a parameter which implements the `ShippingMethodsProps` interface with the following properties:
+
+```ts
+interface CartSyncError {
+  method: ShippingMethod;
+  error: Error;
+}
+
+/** Context for the ShippingMethodItem slot (published `ShippingMethodItemContext`). */
+export interface ShippingMethodItemContext {
+  method: ShippingMethod;
+  isSelected: boolean;
+  onSelect: () => void;
+}
+
+export interface ShippingMethodsProps extends HTMLAttributes<HTMLDivElement>, TitleProps {
+  active?: boolean;
+  autoSync?: boolean;
+  onCartSyncError?: (error: CartSyncError) => void;
+  onSelectionChange?: (method: ShippingMethod) => void;
+  UIComponentType?: UIComponentType;
+  slots?: {
+    ShippingMethodItem?: SlotProps<ShippingMethodItemContext>;
+  } & TitleProps['slots'];
+}
+```
+
+- The `displayTitle (*)` property is inherited from the `TitleProps` interface. It is used to determine whether to display the title.
+- Set the `active` property to *true* to have the container in reactive mode (it is visible and responds to system events). If it is set to *false*, the container is deactivated (it does not subscribe to system events and is not rendered).
+- Set the `autoSync` property to *true* to automatically synchronize the container state changes with the backend via API calls. If it is set to *false* the container does not automatically synchronize its state, but still maintains local updates.
+- The `onCartSyncError` property is a handler used to perform actions called when a shipping method is selected and the setShippingMethods() API throws an error. It could be used in the integration layer by the merchant to show errors.
+- The `onSelectionChange` property is a handler used to perform actions called when a shipping method is selected.
+- The `UIComponentType` property is a string containing the name of the UI component type to be used as a selector for each shipping method. The available UI components are: `ToggleButton` or `RadioButton`.
+- The `slots (*)` property is inherited from the `TitleProps` interface. It is an object that contains the following properties:
+  - Use the `Title (*)` property to render a custom title. This property is inherited from `TitleProps` interface.
+  - Use the `ShippingMethodItem` property to fully replace the default UI for each shipping method (for example, add an icon, description, or badge next to the price). The slot context provides `method`, `isSelected`, and `onSelect` per `ShippingMethodItemContext`. See [ShippingMethods slots](../slots.md#shippingmethods-slots) for details, including how `busy` relates to the internal presentation component rather than the slot context.
+
+### ShippingMethod model
+
+Each shipping method is represented by the following model:
+
+```ts
+type ShippingMethod = {
+  amount: Money;
+  carrier: {
+    code: string;
+    title: string;
+  };
+  code: string;
+  title: string;
+  value: string;
+  amountExclTax?: Money;
+  amountInclTax?: Money;
+  originalAmount?: Money;
+};
+```
+
+## Strikethrough pricing
+
+The `ShippingMethods` container supports displaying strikethrough pricing for discounted shipping methods. When a shipping method includes an `originalAmount` field, the component automatically displays the original price crossed out next to the discounted price, making promotional shipping offers more visible to customers.
+
+To enable this feature, merchants must:
+
+1. **Extend the GraphQL schema on the backend** to add an `original_amount` field to the `AvailableShippingMethod` type with `value` and `currency` subfields.
+
+2. **Extend the checkout GraphQL fragment** to request the `original_amount` field by modifying the `build.mjs` script:
+
+**build.mjs**
+
+```js
+import { overrideGQLOperations } from '@dropins/build-tools/gql-extend.js';
+
+overrideGQLOperations([
+  {
+    npm: '@dropins/storefront-checkout',
+    operations: [
+      `
+      fragment CHECKOUT_DATA_FRAGMENT on Cart {
+        shipping_addresses {
+          available_shipping_methods {
+            original_amount {
+              value
+              currency
+            }
+          }
+        }
+      }
+      `,
+    ],
+  },
+]);
+```
+
+When the `original_amount` field is present in the GraphQL response, the component automatically renders it with a strikethrough style next to the discounted price.
+
+## Example
+
+The following example renders the `ShippingMethods` container on a checkout page. It includes configurations to hide the title, show a message if the chosen shipping method is `Best Way` (Table Rate), and show an error message in case there was an issue saving the selected shipping method to the backend.
+
+```ts
+import ShippingMethods from '@dropins/storefront-checkout/containers/ShippingMethods.js';
+import { render as CheckoutProvider } from '@dropins/storefront-checkout/render.js';
+
+const $delivery = checkoutFragment.querySelector('.checkout__delivery');
+
+CheckoutProvider.render(ShippingMethods, {
+  displayTitle: false,
+  onCartSyncError: ({ method, error }) => {
+    const shippingMsg = document.createElement('div');
+    shippingMsg.style.color = 'red';
+    shippingMsg.innerText = `Error selecting the Shipping Method ${method.code} for the carrier ${method.carrier.title}: ${error.message}`;
+    $delivery.appendChild(shippingMsg);
+  },
+  onSelectionChange: (method) => {
+    if (method.carrier.code === 'tablerate' && method.code === 'bestway') {
+      const shippingMsg = document.createElement('div');
+      shippingMsg.innerText = 'Shipping method not available for Canary Islands';
+      $delivery.appendChild(shippingMsg);
+    }
+  },
+})($delivery),
+```

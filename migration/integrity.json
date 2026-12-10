@@ -558,6 +558,136 @@
       "errors": []
     },
     {
+      "page": "dropins/checkout/containers/address-validation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/bill-to-shipping-address.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/estimate-shipping.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/login-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/merged-cart-banner.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/out-of-stock.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/payment-methods.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/payment-on-account.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/place-order.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/purchase-order.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/server-error.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/shipping-methods.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/containers/terms-and-conditions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/error-handling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/event-handling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/extending.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/checkout/utilities.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/container-slots.mdx",
       "pass": true,
       "errors": []
