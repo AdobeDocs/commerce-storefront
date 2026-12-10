@@ -1,0 +1,39 @@
+---
+title: PurchaseOrderCommentsList Container
+description: Learn about the PurchaseOrderCommentsList container in the Purchase
+  Order drop-in.
+---
+
+# PurchaseOrderCommentsList Container
+
+Displays the list of comments associated with a purchase order in chronological order.
+
+## Configuration
+
+The `PurchaseOrderCommentsList` container provides the following configuration options:
+
+| Parameter             | Type      | Req? | Description                                                                                                                                                                       |
+| --------------------- | --------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `withHeader`          | `boolean` | No   | When true, displays the header section. Set to false when embedding the container within a layout that provides its own header.                                                   |
+| `withWrapper`         | `boolean` | No   | When true, wraps the container in a styled wrapper. Set to false for custom styling or when the container is embedded within another styled component.                            |
+| `visibleRecordsLimit` | `number`  | No   | Maximum number of comments to display initially. Additional comments can be revealed with a 'Show More' action. Use this to prevent overwhelming users with long comment threads. |
+| `className`           | `string`  | No   | Additional CSS classes to apply to the container for custom styling.                                                                                                              |
+
+## Slots
+
+This container does not expose any customizable slots.
+
+## Usage
+
+The following example demonstrates how to use the `PurchaseOrderCommentsList` container:
+
+```js
+import { render as provider } from '@dropins/storefront-purchase-order/render.js';
+import { PurchaseOrderCommentsList } from '@dropins/storefront-purchase-order/containers/PurchaseOrderCommentsList.js';
+
+await provider.render(PurchaseOrderCommentsList, {
+  withHeader: true,
+  withWrapper: true,
+  visibleRecordsLimit: 0,
+})(block);
+```
