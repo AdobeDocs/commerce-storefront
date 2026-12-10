@@ -38,4 +38,4 @@ drop-in component.
 
 ### Looking for the documentation?
 
-See the [text-based](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/configure-cart-summary/) version of this how-to video for step-by-step instructions and code samples.
+See the [text-based](../../../how-tos/configure-cart-summary.md) version of this how-to video for step-by-step instructions and code samples.

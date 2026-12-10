@@ -64,4 +64,4 @@ Transform your address verification service output to `CartAddressInput` format 
 
 ## Example
 
-For a complete walkthrough, see the [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/) how-to.
+For a complete walkthrough, see the [Validate a shipping address](../../../../how-tos/validate-shipping-address.md) how-to.

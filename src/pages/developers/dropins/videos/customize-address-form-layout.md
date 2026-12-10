@@ -59,8 +59,8 @@ This video is beneficial for:
 See the text-based versions of this how-to video for step-by-step instructions and code
 samples.
 
-- [Address verification](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/address-integration/)
+- [Address verification](../../../how-tos/address-integration.md)
 
-- [Customize the address form layout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/customize-layout/)
+- [Customize the address form layout](../../../how-tos/customize-layout.md)
 
 - [User account sidebar](../../../api-reference/dropins/user-account/sidebar.md)

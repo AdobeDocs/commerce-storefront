@@ -21,11 +21,11 @@ Company Address Book is a B2B feature, not a standalone drop-in. It is delivered
 
 The feature spans multiple components:
 
-| Area               | Component                                                                                                                         | What it controls                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Company Management | [CompanyProfile container](./containers/company-profile.md)                                                                       | Company-level settings that enable shared addresses and optional one-time shipping addresses.      |
-| User Account       | [Addresses container](../../dropins/user-account/containers/addresses.md)                                                         | Buyer view and management of addresses when company address book is enabled.                       |
-| Checkout           | [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/) | Checkout address behavior when buyers choose a saved address or enter a one-time shipping address. |
+| Area               | Component                                                                    | What it controls                                                                                   |
+| ------------------ | ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Company Management | [CompanyProfile container](./containers/company-profile.md)                  | Company-level settings that enable shared addresses and optional one-time shipping addresses.      |
+| User Account       | [Addresses container](../../dropins/user-account/containers/addresses.md)    | Buyer view and management of addresses when company address book is enabled.                       |
+| Checkout           | [Validate a shipping address](../../../how-tos/validate-shipping-address.md) | Checkout address behavior when buyers choose a saved address or enter a one-time shipping address. |
 
 The Company Address Book feature is intended for organizations where addresses belong to the business rather than to individual buyers, such as warehouses, branch offices, and legal billing addresses.
 
@@ -391,4 +391,4 @@ Use this checklist before release:
 - [Company Management overview](./index.md)
 - [CompanyProfile container](./containers/company-profile.md)
 - [Addresses container](../../dropins/user-account/containers/addresses.md)
-- [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/)
+- [Validate a shipping address](../../../how-tos/validate-shipping-address.md)

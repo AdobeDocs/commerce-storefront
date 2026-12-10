@@ -29,4 +29,4 @@ Learn how to implement a Buy Online, Pick Up In Store (BOPIS) checkout flow.
 
 ### Looking for the documentation?
 
-See the [text-based](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/buy-online-pickup-in-store/) version of this how-to video for step-by-step instructions and code samples.
+See the [text-based](../../../how-tos/buy-online-pickup-in-store.md) version of this how-to video for step-by-step instructions and code samples.

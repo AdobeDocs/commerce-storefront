@@ -45,7 +45,7 @@ await provider.render(Breadcrumbs, {
 })(document.querySelector('.breadcrumbs'));
 ```
 
-On a storefront, the product and category pages already render this trail, so you usually customize the shipped breadcrumbs instead of mounting the component yourself. See [Breadcrumbs for PLP and PDP](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/breadcrumbs-plp-pdp/).
+On a storefront, the product and category pages already render this trail, so you usually customize the shipped breadcrumbs instead of mounting the component yourself. See [Breadcrumbs for PLP and PDP](../../../how-tos/breadcrumbs-plp-pdp.md).
 
 ## Related
 

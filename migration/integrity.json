@@ -1643,6 +1643,11 @@
       "errors": []
     },
     {
+      "page": "dropins/wishlist/how-tos/render-additional-wishlist.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/wishlist/index.mdx",
       "pass": true,
       "errors": []
@@ -1728,7 +1733,27 @@
       "errors": []
     },
     {
+      "page": "how-tos/add-buttons-to-checkout.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/add-messages-to-mini-cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/add-page-metadata.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/add-payment-method.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/add-product-lines-to-cart-summary.mdx",
       "pass": true,
       "errors": []
     },
@@ -1738,12 +1763,37 @@
       "errors": []
     },
     {
+      "page": "how-tos/address-integration.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/apply-section-styling.mdx",
       "pass": true,
       "errors": []
     },
     {
+      "page": "how-tos/automatic-category-page.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/breadcrumbs-plp-pdp.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/buy-online-pickup-in-store.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/change-labels-and-placeholders.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/configure-cart-summary.mdx",
       "pass": true,
       "errors": []
     },
@@ -1758,12 +1808,47 @@
       "errors": []
     },
     {
+      "page": "how-tos/customize-layout.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/enable-product-variation-updates-in-cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/feature-product-on-campaign-page.mdx",
       "pass": true,
       "errors": []
     },
     {
+      "page": "how-tos/federated-search.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/gift-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/instrument-add-to-cart-event.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/instrument-analytics-events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/instrument-product-page-view-event.mdx",
       "pass": true,
       "errors": []
     },
@@ -1778,12 +1863,47 @@
       "errors": []
     },
     {
+      "page": "how-tos/multi-step.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/notify-me-cta.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/order-cancellation.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/order-summary-lines.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/payment-services-my-account.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/preview-product.mdx",
       "pass": true,
       "errors": []
     },
     {
+      "page": "how-tos/search-redirects.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "how-tos/show-enrichment-content.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/sign-in-or-create-account-for-ai-agents.mdx",
       "pass": true,
       "errors": []
     },
@@ -1794,6 +1914,16 @@
     },
     {
       "page": "how-tos/test-alternate-storefront-labels.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/validate-address.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "how-tos/validate-shipping-address.mdx",
       "pass": true,
       "errors": []
     },

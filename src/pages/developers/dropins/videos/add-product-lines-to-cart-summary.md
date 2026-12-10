@@ -49,4 +49,4 @@ This video is beneficial for:
 
 ### Looking for the documentation?
 
-See the [text-based](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-lines-to-cart-summary/) version of this how-to video for step-by-step instructions and code samples.
+See the [text-based](../../../how-tos/add-product-lines-to-cart-summary.md) version of this how-to video for step-by-step instructions and code samples.

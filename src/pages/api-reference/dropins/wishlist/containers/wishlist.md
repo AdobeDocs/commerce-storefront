@@ -54,4 +54,4 @@ provider.render(Wishlist, {
   })(document.getElementById('my-list'));
 ```
 
-See [Render an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/) for the complete walkthrough.
+See [Render an additional wishlist](../../../../how-tos/render-additional-wishlist.md) for the complete walkthrough.

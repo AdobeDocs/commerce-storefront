@@ -33,4 +33,4 @@ code.
 
 See the [
 text-based
-](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/order-summary-lines/) version of this how-to video for step-by-step instructions and code samples.
+](../../../how-tos/order-summary-lines.md) version of this how-to video for step-by-step instructions and code samples.

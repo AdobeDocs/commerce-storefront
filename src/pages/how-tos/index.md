@@ -73,57 +73,57 @@ Start here when your task involves changing storefront code. Each how-to describ
 
 ### Product and category pages
 
-| How-to                                                                                                                                        | What you'll build                                                         |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [Add breadcrumbs to product and category pages](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/breadcrumbs-plp-pdp/) | Show a breadcrumb trail on category and product pages.                    |
-| [Add gift options to a product page](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/gift-options/)                   | Add gift options to the product page and save them to the cart.           |
-| [Add a Notify Me button](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/notify-me-cta/)                              | Replace Add to Cart with a Notify Me button when an item is out of stock. |
-| [Generate category pages programmatically](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/automatic-category-page/)  | Create category-page documents with a script and publish them in bulk.    |
+| How-to                                                                    | What you'll build                                                         |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Add breadcrumbs to product and category pages](./breadcrumbs-plp-pdp.md) | Show a breadcrumb trail on category and product pages.                    |
+| [Add gift options to a product page](./gift-options.md)                   | Add gift options to the product page and save them to the cart.           |
+| [Add a Notify Me button](./notify-me-cta.md)                              | Replace Add to Cart with a Notify Me button when an item is out of stock. |
+| [Generate category pages programmatically](./automatic-category-page.md)  | Create category-page documents with a script and publish them in bulk.    |
 
 ### Cart and checkout
 
-| How-to                                                                                                                                                            | What you'll build                                                                           |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [Add a custom payment method](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-payment-method/)                                        | Integrate a third-party payment provider.                                                   |
-| [Add custom product lines to the cart summary](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-product-lines-to-cart-summary/)        | Add custom lines tied to products in the cart summary.                                      |
-| [Add messages to the mini cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-messages-to-mini-cart/)                               | Show inline feedback when items are added or updated in the mini cart.                      |
-| [Add payment buttons to checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/add-buttons-to-checkout/)                               | Show PayPal, Apple Pay, or Google Pay buttons for the selected payment method.              |
-| [Configure buy online, pick up in store](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/buy-online-pickup-in-store/)                     | Build a flow that lets shoppers buy online and collect their order in a store.              |
-| [Configure the cart summary](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/configure-cart-summary/)                                     | Restyle the cart summary layout and savings display.                                        |
-| [Customize order summary lines](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/order-summary-lines/)                                     | Change the lines shown in the cart's order summary.                                         |
-| [Enable product variation updates in the cart](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/enable-product-variation-updates-in-cart/) | Let shoppers change product variations from the cart and mini cart.                         |
-| [Implement multi-step checkout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/multi-step/)                                              | Replace the default checkout with a multi-step flow.                                        |
-| [Integrate address verification](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/address-integration/)                                    | Connect a third-party address verification service.                                         |
-| [Use saved cards in checkout](./vaulted-cards-in-checkout.md)                                                                                                     | Let shoppers pay with a saved card, using the pre-release versions required by this how-to. |
-| [Validate a shipping address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-shipping-address/)                                 | Confirm a suggested address before the order is placed.                                     |
+| How-to                                                                                        | What you'll build                                                                           |
+| --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Add a custom payment method](./add-payment-method.md)                                        | Integrate a third-party payment provider.                                                   |
+| [Add custom product lines to the cart summary](./add-product-lines-to-cart-summary.md)        | Add custom lines tied to products in the cart summary.                                      |
+| [Add messages to the mini cart](./add-messages-to-mini-cart.md)                               | Show inline feedback when items are added or updated in the mini cart.                      |
+| [Add payment buttons to checkout](./add-buttons-to-checkout.md)                               | Show PayPal, Apple Pay, or Google Pay buttons for the selected payment method.              |
+| [Configure buy online, pick up in store](./buy-online-pickup-in-store.md)                     | Build a flow that lets shoppers buy online and collect their order in a store.              |
+| [Configure the cart summary](./configure-cart-summary.md)                                     | Restyle the cart summary layout and savings display.                                        |
+| [Customize order summary lines](./order-summary-lines.md)                                     | Change the lines shown in the cart's order summary.                                         |
+| [Enable product variation updates in the cart](./enable-product-variation-updates-in-cart.md) | Let shoppers change product variations from the cart and mini cart.                         |
+| [Implement multi-step checkout](./multi-step.md)                                              | Replace the default checkout with a multi-step flow.                                        |
+| [Integrate address verification](./address-integration.md)                                    | Connect a third-party address verification service.                                         |
+| [Use saved cards in checkout](./vaulted-cards-in-checkout.md)                                 | Let shoppers pay with a saved card, using the pre-release versions required by this how-to. |
+| [Validate a shipping address](./validate-shipping-address.md)                                 | Confirm a suggested address before the order is placed.                                     |
 
 ### Accounts and wishlist
 
-| How-to                                                                                                                                                         | What you'll build                                                                                                          |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [Add stored payment methods to My Account](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/payment-services-my-account/)               | Show saved Payment Services cards on the My Account page.                                                                  |
-| [Customize the address form layout](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/customize-layout/)                                 | Rearrange the fields in the account address form.                                                                          |
-| [Display an additional wishlist](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/render-additional-wishlist/)                          | Use a reference pattern for a separate list alongside the shopper's main wishlist, with Save for Later as the example.     |
-| [Sign in or create an account for AI agents](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/sign-in-or-create-account-for-ai-agents/) | Add an OAuth 2.0 handoff that returns an authorization code to an AI agent after a shopper signs in or creates an account. |
-| [Validate a saved address](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/validate-address/)                                          | Confirm a suggested address when a shopper saves it.                                                                       |
+| How-to                                                                                     | What you'll build                                                                                                          |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| [Add stored payment methods to My Account](./payment-services-my-account.md)               | Show saved Payment Services cards on the My Account page.                                                                  |
+| [Customize the address form layout](./customize-layout.md)                                 | Rearrange the fields in the account address form.                                                                          |
+| [Display an additional wishlist](./render-additional-wishlist.md)                          | Use a reference pattern for a separate list alongside the shopper's main wishlist, with Save for Later as the example.     |
+| [Sign in or create an account for AI agents](./sign-in-or-create-account-for-ai-agents.md) | Add an OAuth 2.0 handoff that returns an authorization code to an AI agent after a shopper signs in or creates an account. |
+| [Validate a saved address](./validate-address.md)                                          | Confirm a suggested address when a shopper saves it.                                                                       |
 
 ### Orders
 
-| How-to                                                                                                                      | What you'll build                              |
-| --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| [Implement order cancellation](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/order-cancellation/) | Let shoppers cancel an order after placing it. |
+| How-to                                                  | What you'll build                              |
+| ------------------------------------------------------- | ---------------------------------------------- |
+| [Implement order cancellation](./order-cancellation.md) | Let shoppers cancel an order after placing it. |
 
 ### Search
 
-| How-to                                                                                                                                  | What you'll build                                          |
-| --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [Combine content and product search results](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/federated-search/) | Show content and product results in one search experience. |
-| [Configure search redirects](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/search-redirects/)                 | Send specific search terms straight to a target page.      |
+| How-to                                                              | What you'll build                                          |
+| ------------------------------------------------------------------- | ---------------------------------------------------------- |
+| [Combine content and product search results](./federated-search.md) | Show content and product results in one search experience. |
+| [Configure search redirects](./search-redirects.md)                 | Send specific search terms straight to a target page.      |
 
 ### Analytics
 
-| How-to                                                                                                                                           | What you'll build                                                               |
-| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [Instrument analytics events](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-analytics-events/)              | Publish Adobe Client Data Layer events when you bypass or replace the drop-ins. |
-| [Publish an add-to-cart event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-add-to-cart-event/)            | Publish an add-to-cart event from a custom add-to-cart action.                  |
-| [Publish a product page view event](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-product-page-view-event/) | Publish a product-page-view event from a custom product page.                   |
+| How-to                                                                       | What you'll build                                                               |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [Instrument analytics events](./instrument-analytics-events.md)              | Publish Adobe Client Data Layer events when you bypass or replace the drop-ins. |
+| [Publish an add-to-cart event](./instrument-add-to-cart-event.md)            | Publish an add-to-cart event from a custom add-to-cart action.                  |
+| [Publish a product page view event](./instrument-product-page-view-event.md) | Publish a product-page-view event from a custom product page.                   |

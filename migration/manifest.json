@@ -581,7 +581,7 @@
       "devsite": "developers/dropins/extend-or-create.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "31edbd93adfd1e543edccd0306d811caeaf437f4d6b3ed4edf79e3413c5826e2",
-      "outputHash": "f219d385e3c6029d42d3cec6e0e926d10f57de20fc124ed55f0bed540e68fbf0",
+      "outputHash": "61d75715711f314490854b7b73e4227fb3a7ed85f3ab69c882c2272086167840",
       "components": [
         "Option",
         "Options",
@@ -610,7 +610,7 @@
       "devsite": "api-reference/dropins-b2b/company-management/company-address-book.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "147b113528015f71fbdf084bc16b6e2df9b58b8d7051d9740d3fd3c1d07b3174",
-      "outputHash": "9072f2a016ceb71f7864974915c2deb39112fe796fda3803e9c9d6a5d86bc475",
+      "outputHash": "fe7dec2af8d251c85f62e347ed7b3dc97d2182d25df6c687417616820537dbeb",
       "components": [
         "figure"
       ],
@@ -2133,7 +2133,7 @@
       "devsite": "api-reference/dropins/checkout/containers/address-validation.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "973d4a7e27c8b7742aafa1e18f47377c99e4bd06fd6f4cdd69cb2889706317cd",
-      "outputHash": "988b90f8784e8390215cf7ff8a18755aab9fb4c8b4bb64393441f6f182fd28f8",
+      "outputHash": "08dfd9ddd2f9872f01fc1597caeedd6df3d3ca69f306b5e95c9c0a93cafd5f0f",
       "components": [
         "OptionsTable"
       ],
@@ -3358,7 +3358,7 @@
       "devsite": "api-reference/dropins/product-details/slots.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "6eb35f452c968346d527774d798da80ede075f7cf538d37d27191c8a93b980af",
-      "outputHash": "476970d28f5023211891b59b5b0be3f9f320ba2bb805c588a05d78e4dd03452b",
+      "outputHash": "cdfb2450f9c97a8f006ccd4790593da824465564b7b041f7855f2cf1fcb138fb",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -3695,7 +3695,7 @@
       "devsite": "api-reference/dropins/user-account/containers/address-validation.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "154613dc37e5d5c43c9e83d726eed87a98db9249aba15b4473dc121e9b63cf5a",
-      "outputHash": "ff71ef084b26914cb4e8eea7ff38bf3603cd918c22da312668b2cbfb40b5bab6",
+      "outputHash": "50ae6f8a3860c6418aafc263f5d27688814597837f52a6f1f933df3bfeeb22b4",
       "components": [
         "OptionsTable"
       ],
@@ -4281,7 +4281,7 @@
       "devsite": "api-reference/dropins/wishlist/containers/wishlist.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "833c0b6ab38e0f8b5725e6489bfee705efdac0004e755ddea59eaea95194ef5a",
-      "outputHash": "a493e4eb5ed004ef2bb394229ba55cb3530e6e54e7d543b895496ae63889b2f9",
+      "outputHash": "63eafd4d0561141fadf46d1db3547b6fbe8b2deae8f282e71458f88f714c6549",
       "components": [
         "Diagram",
         "OptionsTable"
@@ -4310,7 +4310,7 @@
       "devsite": "api-reference/dropins/wishlist/events.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "132fc493a9e0cfd13b3a64993d8d51386c6e4a4d3944a09b56feb119dfd5d5fc",
-      "outputHash": "84bde90ea6ffdc626b56f10ebd8a84620ac214d03681e5ba4c6557cf23998848",
+      "outputHash": "8026aba7a44f9dd0c3a76c389da637fd6644e26568c2344c74236422cae48225",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4321,8 +4321,22 @@
       "devsite": "api-reference/dropins/wishlist/functions.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "47519b7cae6a1c4f1fa76b468a49c9aa2f4b18e2ec1eeb7bb654969cb5ce2c9b",
-      "outputHash": "807e6e44c33514d01acaa982c09dcb7a7663d0efe357d994fe179a9a906eb38c",
+      "outputHash": "c286ddf18d7f90f5b2468b01cd09fb8d4742590e761f8f544dae3bc5eb69f677",
       "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "dropins/wishlist/how-tos/render-additional-wishlist.mdx",
+      "url": "/how-tos/render-additional-wishlist/",
+      "devsite": "how-tos/render-additional-wishlist.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "d1ec31693c1eeda9fc308de5d7975c7018442d82d5b45071016dbfe44890520e",
+      "outputHash": "c4a01d24b9437f864acff95556cee9021e810776f8aef33cd54377cae68686e3",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
       "assets": [],
       "assetHashes": {}
     },
@@ -4400,7 +4414,7 @@
       "devsite": "developers/dropins/analytics-events.md",
       "sha": "73b7e4fbde5251f9854a0423b43dd654f6de9d0a",
       "sourceHash": "b23980abbed16871268898212fe1b086ab06ed37dfec0ea79585ed0e6ebc6de4",
-      "outputHash": "3b8b9e3a1a8285de21c2822d23eb51cb161699af416a347b2789a467fcc3794a",
+      "outputHash": "1644ec9387fbf4d8f040e593ba8185ff90d00f1de61dfcc20052221dae5bab6e",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4577,6 +4591,56 @@
       "assetHashes": {}
     },
     {
+      "page": "how-tos/add-buttons-to-checkout.mdx",
+      "url": "/how-tos/add-buttons-to-checkout/",
+      "devsite": "how-tos/add-buttons-to-checkout.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "c6602e7dbe2d4484942869efbef7ac7ca36b8a5a80477d4d7dedd88497c84d32",
+      "outputHash": "c775af9d6e5dc633f8f4223174d680ec8b311d761fea851f0754e8eb8fd0ea23",
+      "components": [
+        "Card",
+        "CardGrid",
+        "Task",
+        "Tasks",
+        "style"
+      ],
+      "assets": [
+        "how-tos/images/6a73dd5fba30-aps-checkout-credit-card.png",
+        "how-tos/images/25ad0e0c351d-aps-checkout-paypal-buttons.png",
+        "how-tos/images/e28dbd60dddc-aps-checkout-apple-pay.png",
+        "how-tos/images/aab71347597a-aps-checkout-google-pay.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/6a73dd5fba30-aps-checkout-credit-card.png": "6a73dd5fba30ee6315c8c4d4fec2eb1a7382af15ede99cf62f778f212a53e4db",
+        "how-tos/images/25ad0e0c351d-aps-checkout-paypal-buttons.png": "25ad0e0c351d29e80a6439e7337745dda21b741ce4e824467d6f14730589f7cd",
+        "how-tos/images/e28dbd60dddc-aps-checkout-apple-pay.png": "e28dbd60dddc9134f0909785ba311b085f10f90dccdce4c4c52a380fbaba09a3",
+        "how-tos/images/aab71347597a-aps-checkout-google-pay.png": "aab71347597adb870184fcf8985b157285e07fd4dc5bbc5a1b7eab1ea8fb23d6"
+      }
+    },
+    {
+      "page": "how-tos/add-messages-to-mini-cart.mdx",
+      "url": "/how-tos/add-messages-to-mini-cart/",
+      "devsite": "how-tos/add-messages-to-mini-cart.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "77444511521a2b9217162f5497327e53a7c2aef67891ccbdd46f890fa7857f23",
+      "outputHash": "9f29a67b5e4a7b2afe93eed093af395306c42c9309b2155dbcfd286c7a32905e",
+      "components": [
+        "Diagram",
+        "TabItem",
+        "Tabs",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/720912706a78-minicart-inline.png",
+        "how-tos/images/758f4aa9110d-minicart-overlay.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/720912706a78-minicart-inline.png": "720912706a78e08247b404c276710bf3c03eda4e085401ad445177c63c5dfea7",
+        "how-tos/images/758f4aa9110d-minicart-overlay.png": "758f4aa9110d81f70242b35bed83209a89ad22074f63a978433ae669be3a7139"
+      }
+    },
+    {
       "page": "how-tos/add-page-metadata.mdx",
       "url": "/how-tos/add-page-metadata/",
       "devsite": "how-tos/add-page-metadata.md",
@@ -4586,6 +4650,45 @@
       "components": [],
       "assets": [],
       "assetHashes": {}
+    },
+    {
+      "page": "how-tos/add-payment-method.mdx",
+      "url": "/how-tos/add-payment-method/",
+      "devsite": "how-tos/add-payment-method.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "272e6726d2d57a9a93a74b4826e2975b9023745d29e394ad27b05531ae7c260c",
+      "outputHash": "e0dc5fcde9178cb24fdf20aabeb871d2264e1780e057e69d6b7f3f6674fb01df",
+      "components": [
+        "TabItem",
+        "Tabs",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/add-product-lines-to-cart-summary.mdx",
+      "url": "/how-tos/add-product-lines-to-cart-summary/",
+      "devsite": "how-tos/add-product-lines-to-cart-summary.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "b8857b2e954e74ecf1b9a705e048b69b54fe0d0b46fd3dd60f640d589fb3ccd6",
+      "outputHash": "6875d3b813955e945697ff9cd1e477411e9c4ed6ccd020c4c4d2bcc7182c1e75",
+      "components": [
+        "Diagram",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/6ca9b97b448c-cart-product-line-shipping.png",
+        "how-tos/images/8fa86632625c-cart-product-line-final.png",
+        "how-tos/images/9dfba986bc7c-cart-product-line-footer.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/6ca9b97b448c-cart-product-line-shipping.png": "6ca9b97b448c0a33443cbeb6061b48a8ef60ea07c97a70cf9b8255b19c559862",
+        "how-tos/images/8fa86632625c-cart-product-line-final.png": "8fa86632625c964ea774954f0822c4c8587db713d69dcb45f3129c367690cce2",
+        "how-tos/images/9dfba986bc7c-cart-product-line-footer.png": "9dfba986bc7c4985d63f8add51e78db28b96ffda96ce98ce80009b31f71768c6"
+      }
     },
     {
       "page": "how-tos/add-supporting-content-to-product-pages.mdx",
@@ -4599,6 +4702,25 @@
       "assetHashes": {}
     },
     {
+      "page": "how-tos/address-integration.mdx",
+      "url": "/how-tos/address-integration/",
+      "devsite": "how-tos/address-integration.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "14a45d93fd9f98ec08a3a5a4f7632b91db587929c2c0ef44c354f8c0df69006b",
+      "outputHash": "4b279e02beb5838319399c4a81d7e4971e133c40368e40f19a4cae7f614fd882",
+      "components": [
+        "Diagram",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/903201342d9a-address-lookup.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/903201342d9a-address-lookup.png": "903201342d9aacfe8000a4dd10bfd20f6c923fe5683233363e488cc8a6ed86d4"
+      }
+    },
+    {
       "page": "how-tos/apply-section-styling.mdx",
       "url": "/how-tos/apply-section-styling/",
       "devsite": "how-tos/apply-section-styling.md",
@@ -4608,6 +4730,60 @@
       "components": [],
       "assets": [],
       "assetHashes": {}
+    },
+    {
+      "page": "how-tos/automatic-category-page.mdx",
+      "url": "/how-tos/automatic-category-page/",
+      "devsite": "how-tos/automatic-category-page.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "91f02b1ecae2af0227e59a2a40ee50e787ccded62099960f99b8ead49b4e01a8",
+      "outputHash": "226f285dff22c362fafbd29356fa2303e1d420cb4429fa33cf5a2219929cde81",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/breadcrumbs-plp-pdp.mdx",
+      "url": "/how-tos/breadcrumbs-plp-pdp/",
+      "devsite": "how-tos/breadcrumbs-plp-pdp.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "1337dafd772d4469ad94d159301f2903e2ce8d89be103715867c682e788f88cc",
+      "outputHash": "d8d5726c12277a29f1920f46c86a9d69c12d23592fc0f9387f1af5ff573b2e5d",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/492f449e7542-commerce-breadcrumbs.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/492f449e7542-commerce-breadcrumbs.png": "492f449e75423463d4b8a4f3a7f56473feaecc8ed93702c976aa0e14ee461626"
+      }
+    },
+    {
+      "page": "how-tos/buy-online-pickup-in-store.mdx",
+      "url": "/how-tos/buy-online-pickup-in-store/",
+      "devsite": "how-tos/buy-online-pickup-in-store.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "57cef8526510594e03d469379bc75a05e1bbe9cf7e6b0504d45a2100045fcb31",
+      "outputHash": "367577131fc2025b3b16e143edcaa41c685a52a6722b53edb0cac1ca073839ba",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/26addc0046c1-bopis-content-fragment.png",
+        "how-tos/images/0eb03ba9a163-bopis-toggle-buttons.png",
+        "how-tos/images/cf82e07150f5-bopis-render-pickup-locations.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/26addc0046c1-bopis-content-fragment.png": "26addc0046c186d1f6f822b9393b937e55704b29cd6954d66d68b36bb717c599",
+        "how-tos/images/0eb03ba9a163-bopis-toggle-buttons.png": "0eb03ba9a1632d4c902450844a294b73bec2e50aac0bb43e5a62b7bf145f2af3",
+        "how-tos/images/cf82e07150f5-bopis-render-pickup-locations.png": "cf82e07150f52faf7443393feb85f443f30ffabaae61eeb67c8b420196310677"
+      }
     },
     {
       "page": "how-tos/change-labels-and-placeholders.mdx",
@@ -4623,6 +4799,33 @@
       ],
       "assets": [],
       "assetHashes": {}
+    },
+    {
+      "page": "how-tos/configure-cart-summary.mdx",
+      "url": "/how-tos/configure-cart-summary/",
+      "devsite": "how-tos/configure-cart-summary.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "c53d38d6fa9fcbc54a6129d003d45df7e9a6a510fcfb2d60a8a58f8b3dead2f8",
+      "outputHash": "9378ed9a7143c7d40e3f56fa911380eef934cad3104f6bb7be9ddfb089754f57",
+      "components": [
+        "Diagram",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/53d13ea14a3f-cart-summary-stepper.png",
+        "how-tos/images/342dcb4ae4fd-cart-summary-dropdown.png",
+        "how-tos/images/95a1e4cc4c23-cart-summary-percentage.png",
+        "how-tos/images/aabc3c3b6dd4-cart-summary-total.png",
+        "how-tos/images/87dacec02829-cart-table.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/53d13ea14a3f-cart-summary-stepper.png": "53d13ea14a3f377514c2c7d7ec9a657226988a104852147ddfd5581e93e74589",
+        "how-tos/images/342dcb4ae4fd-cart-summary-dropdown.png": "342dcb4ae4fd83ccc8e72b6c300c60bcfc66a9cfaeda379f97acf319ccc394b2",
+        "how-tos/images/95a1e4cc4c23-cart-summary-percentage.png": "95a1e4cc4c23fcba2296a3260ff794ad50dc57ab0102c4575a30cf89ed5b0d1c",
+        "how-tos/images/aabc3c3b6dd4-cart-summary-total.png": "aabc3c3b6dd41f5c62ebad512d81eacc6948d8c6326c22a0a4c5564fb9eb0696",
+        "how-tos/images/87dacec02829-cart-table.png": "87dacec0282941d47a4caaf28ccb875462297140a818107508c4a3e77ad08007"
+      }
     },
     {
       "page": "how-tos/create-commerce-page.mdx",
@@ -4657,6 +4860,49 @@
       }
     },
     {
+      "page": "how-tos/customize-layout.mdx",
+      "url": "/how-tos/customize-layout/",
+      "devsite": "how-tos/customize-layout.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "43caf8ef4ad169df1b5644f5c2fca8c5ddb8b20012b06fb0d05bf417a6504f86",
+      "outputHash": "cb7ced2ca9c9f11301d06a659a6c63c992f5b71945a448a4732232a023a79791",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "how-tos/images/adde7edba15d-initial-form-layout.png",
+        "how-tos/images/6daa22b06794-two-column-layout.png",
+        "how-tos/images/d74d50302fdb-mixed-layout.png",
+        "how-tos/images/5ec81899fbf5-three-column-layout.png",
+        "how-tos/images/90666d566c97-address-form-two-column.png",
+        "how-tos/images/863448cc0319-address-form-one-column.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/adde7edba15d-initial-form-layout.png": "adde7edba15d603193ae1a6ed502b0a069c931dd43fbeb8c0bd7d3abc15fe755",
+        "how-tos/images/6daa22b06794-two-column-layout.png": "6daa22b06794c1ed3862f33d6c8cd2bb1795f69f6c7ec953df4baca31e8adcbd",
+        "how-tos/images/d74d50302fdb-mixed-layout.png": "d74d50302fdb20336a49f29b5a2e751b60098fd046d858556fe55cb4161e1513",
+        "how-tos/images/5ec81899fbf5-three-column-layout.png": "5ec81899fbf56cb8d01fd3d02f04b907ed817624f98f4ece82fae309ccc8eeb6",
+        "how-tos/images/90666d566c97-address-form-two-column.png": "90666d566c97cb5aa6bf9cc3458a4f1668b7feec06ce310d81d1bc2aa19b1a08",
+        "how-tos/images/863448cc0319-address-form-one-column.png": "863448cc031928a59eebbb7fa1c675cacc1c64acfa9e77c15897f5aaebb306c0"
+      }
+    },
+    {
+      "page": "how-tos/enable-product-variation-updates-in-cart.mdx",
+      "url": "/how-tos/enable-product-variation-updates-in-cart/",
+      "devsite": "how-tos/enable-product-variation-updates-in-cart.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "41a6247ccb4b71b8a90123b5f2624d05d3bdf1cc3de1d5fac83294206a40a70f",
+      "outputHash": "050e80daefa003594af75dd4261a31beba86812c53906cf0d91178c171a3a5be",
+      "components": [
+        "TabItem",
+        "Tabs",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "how-tos/feature-product-on-campaign-page.mdx",
       "url": "/how-tos/feature-product-on-campaign-page/",
       "devsite": "how-tos/feature-product-on-campaign-page.md",
@@ -4668,13 +4914,104 @@
       "assetHashes": {}
     },
     {
+      "page": "how-tos/federated-search.mdx",
+      "url": "/how-tos/federated-search/",
+      "devsite": "how-tos/federated-search.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "4b0458b4ed4de8eebd4dc2409b5a3cd145b6e4468ef252d9f4f8042ea0e25f03",
+      "outputHash": "0dadd20a9435e8494cb019ce9900d587b11c0cec10ef597a73a8dbe26565df27",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/febbe7ae1ff0-federated-search-content-index.png",
+        "how-tos/images/d9bbb457a019-federated-search-content-example.png",
+        "how-tos/images/9c175558e180-federated-search-search-example.png",
+        "how-tos/images/92ee68083018-federated-search-products-tab.png",
+        "how-tos/images/71ff1febaf01-federated-search-content-tab.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/febbe7ae1ff0-federated-search-content-index.png": "febbe7ae1ff0ca62f6e732ffe3800b0717eec4af26f922357b177a5980fc1af6",
+        "how-tos/images/d9bbb457a019-federated-search-content-example.png": "d9bbb457a0192a44ee3fa7818025838ed8e552805c5c903901db62fb83e8cfc3",
+        "how-tos/images/9c175558e180-federated-search-search-example.png": "9c175558e18076f362fb481a9766e43d9da5779a2619c2175eb3b1c487ba93d3",
+        "how-tos/images/92ee68083018-federated-search-products-tab.png": "92ee6808301881f34e49a7feb9222b5278ce40c8416adf089931d2714d353d48",
+        "how-tos/images/71ff1febaf01-federated-search-content-tab.png": "71ff1febaf0197ef48212593c142babe82223d1308c30f3757774d3a5064715f"
+      }
+    },
+    {
+      "page": "how-tos/gift-options.mdx",
+      "url": "/how-tos/gift-options/",
+      "devsite": "how-tos/gift-options.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "e81a757efc78cf743f81ebb2fb02a701c1859e55b76c7844dbef41158c54daba",
+      "outputHash": "bd5b0de6daf73743dd9f170c8dee183ab6c1580ad22c6754f3c0bbdc6009b622",
+      "components": [
+        "Diagram",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/d5ef1ada04e4-pdp-gift-options-default.png",
+        "how-tos/images/a4f6b94038ca-pdp-gift-options-selected.png",
+        "how-tos/images/6f770b78d658-pdp-gift-options-cart.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/d5ef1ada04e4-pdp-gift-options-default.png": "d5ef1ada04e4e8d5ff7cc51bbc47fb0cff083e6d456e5666c6bf3c959ca589b9",
+        "how-tos/images/a4f6b94038ca-pdp-gift-options-selected.png": "a4f6b94038caf61e8860aaebf17eb91a1ffc89fd14c2279fbd27b0588ad632e0",
+        "how-tos/images/6f770b78d658-pdp-gift-options-cart.png": "6f770b78d658530fb7635665b5eb71a977fd77c5fe83e9a44abc387e6ef1bab5"
+      }
+    },
+    {
       "page": "how-tos/index.mdx",
       "url": "/how-tos/",
       "devsite": "how-tos/index.md",
       "sha": "a9553d4856660a675ca49701529630e3abd9e541",
       "sourceHash": "2b19e58090d69d1f806c068d18157a0f16798d1087ba883099d9d1c765e3a7ec",
-      "outputHash": "f920e4525816ab151f317bd0a4c04df30fbf3289796e327bdda3f420f6b70e72",
+      "outputHash": "bf51e61f7436646995468975725c5c349097730c07b7cc85887a69c860a032a6",
       "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/instrument-add-to-cart-event.mdx",
+      "url": "/how-tos/instrument-add-to-cart-event/",
+      "devsite": "how-tos/instrument-add-to-cart-event.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "0fa4b9079533d1812c36eb0c7d487ff05865e77250e33e0a9825b2826ddf9695",
+      "outputHash": "0cb2d87b73946794d4f269bef8b1c38dda9a6a965866adacdad3aea7e5e328c6",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/instrument-analytics-events.mdx",
+      "url": "/how-tos/instrument-analytics-events/",
+      "devsite": "how-tos/instrument-analytics-events.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "5f8e377d74ca18608c9395d1fc981109e9212963acd77d1913463e03513bd25e",
+      "outputHash": "8ae2618657b259e390cc4560b23a6b23425597b97e06e78edc88257443652934",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/instrument-product-page-view-event.mdx",
+      "url": "/how-tos/instrument-product-page-view-event/",
+      "devsite": "how-tos/instrument-product-page-view-event.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "044761823e85feef32ba36ef445e1b4ab024cdc9d0036eaf80d78a81598be434",
+      "outputHash": "9ed038dfe958d1fe1181e4be1df8ebdf21ecd869dddf35b85fc140dbddf47973",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
       "assets": [],
       "assetHashes": {}
     },
@@ -4701,7 +5038,7 @@
       "devsite": "how-tos/manual-category-page.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "15b52579679b16c853b0713c2506180838e4c2342ccefd8af03744a4f6caa997",
-      "outputHash": "a4eecb08c3a68ef1218489dde2f90b51c89ebf518aa38fd1ab86ec868c368329",
+      "outputHash": "5ba351b0e1026586aaf7819df6c6662ae77ebc13b7f493817056a79923aa5fef",
       "components": [
         "Task",
         "Tasks"
@@ -4716,6 +5053,98 @@
       }
     },
     {
+      "page": "how-tos/multi-step.mdx",
+      "url": "/how-tos/multi-step/",
+      "devsite": "how-tos/multi-step.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "615c11169edd932af5ac2944edc1467ff032fe6cb00caaca8ff9ba6026e08db1",
+      "outputHash": "0b03e218e62bf1b3ad3cce0be7b4e3402563ef6f2caa9bc225f4141527d9d7ff",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/notify-me-cta.mdx",
+      "url": "/how-tos/notify-me-cta/",
+      "devsite": "how-tos/notify-me-cta.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "7b518d254bf2c6d736ab0d44d7fa6fb74d6631ff26af2380d7c3b4ea1e9346db",
+      "outputHash": "ef916a3ede9fd6fdde1a3a53bdf943786b4651b79950abcf806335d497a7da40",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/order-cancellation.mdx",
+      "url": "/how-tos/order-cancellation/",
+      "devsite": "how-tos/order-cancellation.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "4f6a3befe5550e68166b75d3b41a39af59ed62e6bb133e5e9427e3fe3f2b415a",
+      "outputHash": "712825c7585cb1e2988eaf8dc46187b3cbd792952f67604e6b253bfac7855ed0",
+      "components": [
+        "Diagram",
+        "OptionsTable",
+        "Task",
+        "Tasks"
+      ],
+      "assets": [
+        "how-tos/images/efa5271e8bc9-cancellation-prerequisites.png",
+        "how-tos/images/ef0b67274366-cancellation-order-history.png",
+        "how-tos/images/aab3c72e0296-cancellation-form.png",
+        "how-tos/images/7851d41d7f87-cancellation-performed.png",
+        "how-tos/images/b3c72e14601f-cancellation-requested.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/efa5271e8bc9-cancellation-prerequisites.png": "efa5271e8bc96cbd0276ef323c456fa6ddf8bdfef98a62171c4d0bd202697dad",
+        "how-tos/images/ef0b67274366-cancellation-order-history.png": "ef0b6727436698861f41176c370c47a472dae5a9ca275f1ddcfa9ac829267d59",
+        "how-tos/images/aab3c72e0296-cancellation-form.png": "aab3c72e0296788679d78763c55d9b4c293e3092e1d700945395f418cd5b7e60",
+        "how-tos/images/7851d41d7f87-cancellation-performed.png": "7851d41d7f876689fc7a7efa724acd4dac263be4aaacb532fd25eea0eab93526",
+        "how-tos/images/b3c72e14601f-cancellation-requested.png": "b3c72e14601f0bce86964db8b8f809f021b1eb1adf6a253a7776169e14af0dae"
+      }
+    },
+    {
+      "page": "how-tos/order-summary-lines.mdx",
+      "url": "/how-tos/order-summary-lines/",
+      "devsite": "how-tos/order-summary-lines.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "c7cb209a8a689146a274953f3a9cda54847189077b9712624c17e261c10269f7",
+      "outputHash": "03a8c1f783908aa5e1900639ce32fcf13f9d6fd9a051a53bf8e392bcd3953686",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "how-tos/images/7f3afb36947f-cart-originally.png",
+        "how-tos/images/ae27f06ff1a6-cart-after-remove-item.png",
+        "how-tos/images/d5d95135cbe9-cart-after-reorder-items.png",
+        "how-tos/images/7c1b2d144f62-cart-after-group-items.png",
+        "how-tos/images/c975ed7b07e0-cart-after-add-item.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/7f3afb36947f-cart-originally.png": "7f3afb36947f3f6ada7ca4709410b631a220ac55fc4c668ebd320bebb6cdc120",
+        "how-tos/images/ae27f06ff1a6-cart-after-remove-item.png": "ae27f06ff1a69a97fe11203c21a53df47340fadf7be9f4fdaa3efaae283165c9",
+        "how-tos/images/d5d95135cbe9-cart-after-reorder-items.png": "d5d95135cbe994631ddd43b992b9a6bcd2a9891858f03970b86c0909d91e49cb",
+        "how-tos/images/7c1b2d144f62-cart-after-group-items.png": "7c1b2d144f62928ad134a2b8a93e3add1b69f6bec87d191101e5fbf66efc24c9",
+        "how-tos/images/c975ed7b07e0-cart-after-add-item.png": "c975ed7b07e01134578242cc145b021d524f2a6e3fa80b05b1bfde2477d93cb2"
+      }
+    },
+    {
+      "page": "how-tos/payment-services-my-account.mdx",
+      "url": "/how-tos/payment-services-my-account/",
+      "devsite": "how-tos/payment-services-my-account.md",
+      "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
+      "sourceHash": "ce08db0a5fbe669909194c1f2ec83f6cc74ca2c932d95745b17debc0221a5448",
+      "outputHash": "17475c359cc2e45f13b1f8735aa909d1eb78b1c7ac587c34cf5510d97ba4153f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "how-tos/preview-product.mdx",
       "url": "/how-tos/preview-product/",
       "devsite": "how-tos/preview-product.md",
@@ -4727,12 +5156,37 @@
       "assetHashes": {}
     },
     {
+      "page": "how-tos/search-redirects.mdx",
+      "url": "/how-tos/search-redirects/",
+      "devsite": "how-tos/search-redirects.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "1df1d1d86c8c3b026b623d9d7c651c192fed792765d7a173429ed24790041aad",
+      "outputHash": "3916d9cffacfe53e5cb554d29a25769c755d661a7922383dc81f42696bdad2b1",
+      "components": [
+        "Task",
+        "Tasks"
+      ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "how-tos/show-enrichment-content.mdx",
       "url": "/how-tos/show-enrichment-content/",
       "devsite": "how-tos/show-enrichment-content.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "890396eeb11c4dc7d7f650a08eab517a9e5d81f8e8f92e41e8c6961de2206c69",
       "outputHash": "97a40ddf0523dcc42bb1ebb8c4df074769401f484425b236c648124d7f0246f2",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "how-tos/sign-in-or-create-account-for-ai-agents.mdx",
+      "url": "/how-tos/sign-in-or-create-account-for-ai-agents/",
+      "devsite": "how-tos/sign-in-or-create-account-for-ai-agents.md",
+      "sha": "10c495bd8a73fce5143b134b2cbb8f78754d20fa",
+      "sourceHash": "792d2b3b2b604da7f995c7fb40219ef1695e37356e421b545dc905191db18995",
+      "outputHash": "59f193bc8b1399a5a7c1aeac5370c484344b562b9a4deb0c206b8af5327690b8",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -4766,12 +5220,46 @@
       }
     },
     {
+      "page": "how-tos/validate-address.mdx",
+      "url": "/how-tos/validate-address/",
+      "devsite": "how-tos/validate-address.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "0ccd64baac0909abb0efb55939d5286e3e8c100ade9ca07ad56e29ae86d46295",
+      "outputHash": "51d3d8dab6324734680989a53d0d3e91c9e607cbd540d5e338608f029bcc5130",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "how-tos/images/1ac1163b1991-address-validation.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/1ac1163b1991-address-validation.png": "1ac1163b199138e922882e1c7cd8a1f937adaf5ba2ffa2d5011d1b907d3585ca"
+      }
+    },
+    {
+      "page": "how-tos/validate-shipping-address.mdx",
+      "url": "/how-tos/validate-shipping-address/",
+      "devsite": "how-tos/validate-shipping-address.md",
+      "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
+      "sourceHash": "576760d997f4804dba6c585a52cfff431d63e0454a690e7c020bc4058420d7ba",
+      "outputHash": "a736375673499bffa92b9cb76659740d2ad9e9d3a029c22961c6d7fc30f1feb6",
+      "components": [
+        "Diagram"
+      ],
+      "assets": [
+        "how-tos/images/320085090504-address-validation.png"
+      ],
+      "assetHashes": {
+        "how-tos/images/320085090504-address-validation.png": "32008509050463c8cbfa18d9ffcabea8dadd5adc920f64c4bc4feff9fa40e5a1"
+      }
+    },
+    {
       "page": "how-tos/vaulted-cards-in-checkout.mdx",
       "url": "/how-tos/vaulted-cards-in-checkout/",
       "devsite": "how-tos/vaulted-cards-in-checkout.md",
       "sha": "6ee24b8770a8e42e86a672f3cec170646f70ecdc",
       "sourceHash": "c3fb17ae905479e95789827731a40b1c848bf4090c782ac82958373c145712d9",
-      "outputHash": "7a3540cd82b7b0e02cc861dd377fee9f1b5433152be9dac55813327bf76ce725",
+      "outputHash": "5a39bc265536845163bb5d354d1b1628b6cce663c55fc658d4ca16bfd4456d94",
       "components": [
         "Card",
         "CardGrid",
@@ -4813,7 +5301,7 @@
       "devsite": "developers/production/seo/aem-prerender.md",
       "sha": "e86ff37634cc6ccbf9652d8783be50cbf0f60dde",
       "sourceHash": "19d933d3962edc2cfbf4155d57b03b9d4f60a92be0e2c9ae9239d6c4bd7ac45b",
-      "outputHash": "e25e9526cf55868b76dc0af4993e00f3736e9a2bcfac4b01c9f3edb8ebd6c569",
+      "outputHash": "7d86035f1800b655f444b42044be0e118c35e52b68398770de67da56ee9e3186",
       "components": [
         "Diagram",
         "LinkCard",
@@ -4879,7 +5367,7 @@
       "devsite": "developers/production/seo/indexing.md",
       "sha": "2bdb79139315ae0c12649bf337b685c07c3c6239",
       "sourceHash": "4c42f6f7b4195f812c7b73d13a7913a7ad69c661160b2f2feb8277a560cdff7a",
-      "outputHash": "6ad6958c0674175af251e52605923db1145d89828a5b32bff05f9500c0fef05d",
+      "outputHash": "7f153e35abb23cc2b1e3a73cb35def08422a86502fbbbc2301bc63963b4e96c1",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -6148,7 +6636,7 @@
       "devsite": "authors/publishing/redirects.md",
       "sha": "edd3480b8647389925ddc85f37c9971d8ad86231",
       "sourceHash": "50595a0b4a0115ec2cde7c477038edba07d434833b56e76f921457a1e4db9892",
-      "outputHash": "b0a14f04037c5b6aa4d194d0a6d601bd98f286d0fd95a481de44e5d0d65e74f1",
+      "outputHash": "0db72b21aa143e5001dd7c1d4d01473344eaa4a3a4736bf96e113c52d97b777f",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -6396,7 +6884,7 @@
       "devsite": "releases/2025-06.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "36abc62fd9ef54fc021e281461db2659c7267403f8ced7a219e47c1d410909ec",
-      "outputHash": "93597ca3c04e9ac518bef88deb7bf591dcc3860d5c7e7369287ed9803c3b04fe",
+      "outputHash": "f390c9c177886b6a6e932796dc9bb0733281049e1bcb7809376f4c31dcaa9e77",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -6539,7 +7027,7 @@
       "devsite": "releases/changelog/checkout.md",
       "sha": "6a45cc1c091bc332a6952b88995d782be5c36578",
       "sourceHash": "d007e4c021878b18f506799a5023d3a9198be6611d72629b31089a51f103b182",
-      "outputHash": "41cd5654726b5ad51f1c746bd162e39d89addd1c4d60cb6a359a8edcd2d66f21",
+      "outputHash": "be1ad53321fd87ceab0d86ce64be0f94e32e237c349490a167907bc5ae657e3b",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -6860,7 +7348,7 @@
       "devsite": "api-reference/sdk/components/breadcrumbs.md",
       "sha": "f368a777e9c9aa8b566b95877995e1c291862a57",
       "sourceHash": "5d3e2a7bb4000fba51467425e0c831c498591d366ed032fdfa56613f673780fe",
-      "outputHash": "5b53b87aa643676a85b8cc569e88c4b1f031aad68cb30616151447e35e112b70",
+      "outputHash": "4c17bd05e289ac2dfe247bce2f1dade0fc5f8afe072a0c7d4b938fea1967a29f",
       "components": [
         "ComponentPreview"
       ],
@@ -8101,7 +8589,7 @@
       "devsite": "developers/dropins/videos/add-product-lines-to-cart-summary.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "00af6cba13822289c0cd35a1eef019250346509772884f516c1e763742c9603b",
-      "outputHash": "643fb0a0608eec5f9b7289b01c6dd219609cc6a00525c9549f2167edd66b5424",
+      "outputHash": "07378f32147de4b3b934ab244bc737e2ffecdbe24fda123bd37928224231db5b",
       "components": [
         "iframe",
         "li",
@@ -8116,7 +8604,7 @@
       "devsite": "developers/dropins/videos/buy-online-pickup-in-store.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "56a43ed013c56785e602faa3350813aead74a0e3d0cd65136f55ab055746a7a9",
-      "outputHash": "e280b776bd0ba6774c16270f219924f4ecfb6894471da790836f8b836fc7ebaf",
+      "outputHash": "25ca6c7d454d4dfd4e086a8645a57565415473d97692f164e81ba7c7626bfb69",
       "components": [
         "iframe",
         "li",
@@ -8131,7 +8619,7 @@
       "devsite": "developers/dropins/videos/customize-address-form-layout.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "eafc0af6906c99f5ba701e53b1218406b7d73ab9056251b6e18c40579bc50895",
-      "outputHash": "e238efe0aaba5c285875ed7331766229577b089588bafd0e88513101554554bb",
+      "outputHash": "721fe787072bda1ae112d3ed8d145a83b7b410b327616c8581b67fd6e1c234b3",
       "components": [
         "iframe",
         "li",
@@ -8146,7 +8634,7 @@
       "devsite": "developers/dropins/videos/customize-cart-summary.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "d756f6e081cb253b7f419240b0d6f3cfa7849b1bd7058d12047f6ec940f9e236",
-      "outputHash": "4d1aef66d5ebe4374fc2fab45df496af3d871c121c08bde7ec70eab4cbdb236f",
+      "outputHash": "2bc1645d234ce8dc80d8a0a94bd093f9ba0c6943aab226e943eae5b08ff88462",
       "components": [
         "iframe",
         "li",
@@ -8161,7 +8649,7 @@
       "devsite": "developers/dropins/videos/customize-order-summary-lines.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "bf1b907320cdac90b5ed7c925872f8e6488aab19a38c2650b2ebb5415c8827f3",
-      "outputHash": "4541cb46df690a69a41b0c338ce0c2c42437052d7a5439c6ee11a37924c95121",
+      "outputHash": "1ffeb6d6162a55db599d8c2a1cad87b11919653a28b06df03c53f9f980df2805",
       "components": [
         "iframe",
         "li",
@@ -8190,7 +8678,7 @@
       "devsite": "developers/dropins/videos/multi-step-checkout.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "69ea98596ea50fb800f23f25018ad6b31fe5359400653ab45b169d2036752831",
-      "outputHash": "c41c43c36edcd2e96a7c5697fc32dc2114ac984d4d09c6f4c6e198cfe0b17a97",
+      "outputHash": "4c44f206e43d5b8cc867210ddd137bcda9fb6a5b9fdcf2e11a0af6754ea94e3e",
       "components": [
         "iframe",
         "li",
