@@ -1361,6 +1361,17 @@
       }
     },
     {
+      "page": "dropins/index.mdx",
+      "url": "/dropins/",
+      "devsite": "api-reference/dropins/index.md",
+      "sha": "1a1006b9613aa23e85ca9939c22b60bc395ed45a",
+      "sourceHash": "8943410a500dd34307dd1e1ec8b06e4535415416ac0f3845c1ea8e63c8447c0b",
+      "outputHash": "492270cc24e7d2d09e87f23f5795601f51244c6e64675c0013ba818a7d9c138f",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "dropins/product-details/containers/product-description.mdx",
       "url": "/dropins/product-details/containers/product-description/",
       "devsite": "api-reference/dropins/product-details/containers/product-description.md",
@@ -3298,7 +3309,7 @@
       "devsite": "developers/dropins/styling/index.md",
       "sha": "e231a13a7de8d89898bc578b63880dcd8a2f6290",
       "sourceHash": "92e5851048548715cdb8731623761d81678c3d0bf417d5618136045af6907b9c",
-      "outputHash": "4d5b7f0d4a69d3f6fd339e3dfad11c311f465851751ad147d065ed771e30fa05",
+      "outputHash": "d544e53fe654c9beabd356f7402c4d14204597cb3ed3e1f60d8a8a3df5c1887a",
       "components": [
         "Callouts",
         "ColorTokenList",

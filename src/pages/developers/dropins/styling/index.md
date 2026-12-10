@@ -362,7 +362,7 @@ The grid component for the Cart drop-in uses `--spacing-small` to control the ga
 }
 ```
 
-```
+```text
 ┌─────────┐ ←──16px──→ ┌─────────┐ ←──16px──→ ┌─────────┐
 │ Product │            │ Product │            │ Product │
 │  Image  │            │  Image  │            │  Image  │

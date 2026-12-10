@@ -563,6 +563,11 @@
       "errors": []
     },
     {
+      "page": "dropins/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/product-details/containers/product-description.mdx",
       "pass": true,
       "errors": []
