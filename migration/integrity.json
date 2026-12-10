@@ -553,7 +553,102 @@
       "errors": []
     },
     {
+      "page": "dropins/cart/containers/cart-summary-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/cart-summary-table.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/coupons.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/cart/containers/empty-cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/estimate-shipping.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/free-gift-selection.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/gift-cards.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/gift-options.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/mini-cart.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/order-summary-line.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/containers/order-summary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/cart/styles.mdx",
       "pass": true,
       "errors": []
     },

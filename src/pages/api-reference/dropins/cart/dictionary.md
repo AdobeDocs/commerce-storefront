@@ -1,0 +1,327 @@
+---
+title: Cart Dictionary
+description: Customize user-facing text and labels in the Cart drop-in for
+  localization and branding.
+---
+
+# Cart Dictionary
+
+The **Cart dictionary** contains all user-facing text, labels, and messages displayed by this drop-in. Customize the dictionary to:
+
+- **Localize** the drop-in for different languages and regions
+- **Customize** labels and messages to match your brand voice
+- **Override** default text without modifying source code for the drop-in
+
+Dictionaries use the **i18n (internationalization)** pattern, where each text string is identified by a unique key path.
+
+## How to customize
+
+Override dictionary values during drop-in initialization. The drop-in deep-merges your custom values with the defaults.
+
+```javascript
+import { initialize } from '@dropins/storefront-cart';
+
+await initialize({
+  langDefinitions: {
+    en_US: {
+      "Cart": {
+        "Cart": {
+          "heading": "My Custom Title",
+          "editCart": "Custom value"
+        }
+      }
+    }
+  }
+});
+```
+
+You only need to include the keys you want to change. For multi-language support and advanced patterns, see the [Dictionary customization guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+
+## Default keys and values
+
+Below are the default English (`en_US`) strings provided by the **Cart** drop-in:
+
+**en_US.json**
+
+```json
+{
+  "Cart": {
+    "Cart": {
+      "heading": "Shopping Cart ({count})",
+      "editCart": "Edit",
+      "viewAll": "View all in cart",
+      "viewMore": "View more",
+      "loadingLabel": "Loading cart"
+    },
+    "CartSummaryTable": {
+      "item": "Item",
+      "price": "Price",
+      "qty": "Qty",
+      "subtotal": "Subtotal",
+      "mobilePrice": "Price",
+      "mobileQty": "Qty",
+      "mobileSubtotal": "Subtotal"
+    },
+    "MiniCart": {
+      "heading": "Shopping Cart ({count})",
+      "subtotal": "Subtotal",
+      "subtotalExcludingTaxes": "Subtotal excluding taxes",
+      "cartLink": "View Cart",
+      "checkoutLink": "Checkout",
+      "loadingLabel": "Loading cart",
+      "cartUpdated": "Cart updated, {count} items"
+    },
+    "EmptyCart": {
+      "heading": "Your cart is empty",
+      "cta": "Start shopping"
+    },
+    "PriceSummary": {
+      "taxToBeDetermined": "TBD",
+      "checkout": "Checkout",
+      "orderSummary": "Order Summary",
+      "loadingLabel": "Loading order summary",
+      "giftCard": {
+        "label": "Gift Card",
+        "applyAction": "Apply",
+        "applyActionAriaLabel": "Apply gift card",
+        "ariaLabel": "Enter gift card code",
+        "ariaLabelRemove": "Remove gift card",
+        "placeholder": "Enter code",
+        "title": "Gift Card",
+        "errors": {
+          "empty": "Please enter a gift card code."
+        },
+        "appliedGiftCards": {
+          "label": {
+            "singular": "Gift card",
+            "plural": "Gift cards"
+          },
+          "remainingBalance": "Remaining balance"
+        }
+      },
+      "giftOptionsTax": {
+        "printedCard": {
+          "title": "Printed card",
+          "inclTax": "Including taxes",
+          "exclTax": "excluding taxes"
+        },
+        "itemGiftWrapping": {
+          "title": "Item gift wrapping",
+          "inclTax": "Including taxes",
+          "exclTax": "excluding taxes"
+        },
+        "orderGiftWrapping": {
+          "title": "Order gift wrapping",
+          "inclTax": "Including taxes",
+          "exclTax": "excluding taxes"
+        }
+      },
+      "subTotal": {
+        "label": "Subtotal",
+        "withTaxes": "Including taxes",
+        "withoutTaxes": "excluding taxes"
+      },
+      "shipping": {
+        "label": "Shipping",
+        "editZipAction": "Apply",
+        "estimated": "Estimated Shipping",
+        "estimatedDestination": "Estimated Shipping to",
+        "destinationLinkAriaLabel": "Change destination",
+        "zipPlaceholder": "Zip Code",
+        "withTaxes": "Including taxes",
+        "withoutTaxes": "excluding taxes",
+        "alternateField": {
+          "zip": "Estimate using country/zip",
+          "state": "Estimate using country/state"
+        }
+      },
+      "taxes": {
+        "total": "Tax Total",
+        "totalOnly": "Tax",
+        "breakdown": "Taxes",
+        "showBreakdown": "Show Tax Breakdown",
+        "hideBreakdown": "Hide Tax Breakdown",
+        "estimated": "Estimated Tax"
+      },
+      "total": {
+        "estimated": "Estimated Total",
+        "free": "Free",
+        "label": "Total",
+        "withoutTax": "Total excluding taxes",
+        "saved": "Total saved"
+      },
+      "estimatedShippingForm": {
+        "country": {
+          "placeholder": "Country"
+        },
+        "state": {
+          "placeholder": "State"
+        },
+        "zip": {
+          "placeholder": "Zip Code"
+        },
+        "apply": {
+          "label": "Apply",
+          "ariaLabel": "Apply destination"
+        }
+      },
+      "freeShipping": "Free",
+      "coupon": {
+        "applyAction": "Apply",
+        "applyActionAriaLabel": "Apply discount code",
+        "placeholder": "Enter discount code",
+        "title": "Discount code",
+        "ariaLabelRemove": "Remove coupon"
+      }
+    },
+    "CartItem": {
+      "discountedPrice": "Discounted Price",
+      "download": "file",
+      "message": "Note",
+      "recipient": "To",
+      "regularPrice": "Regular Price",
+      "sender": "From",
+      "file": "{count} file",
+      "files": "{count} files",
+      "lowInventory": "Only {count} left!",
+      "insufficientQuantity": "Only {inventory} of {count} in stock",
+      "insufficientQuantityGeneral": "Not enough items for sale",
+      "notAvailableMessage": "Requested qty. not available",
+      "discountPercentage": "{discount}% off",
+      "savingsAmount": "Savings",
+      "includingTax": "Incl. tax",
+      "excludingTax": "Excl. tax",
+      "itemBeingRemoved": "\"{product}\" is being removed",
+      "itemRemoved": "\"{product}\" was removed",
+      "itemRemovedDescription": "Changed your mind? You can undo this action.",
+      "undoAction": "Undo",
+      "dismissAction": "Dismiss",
+      "confirmDeleteHeading": "Remove \"{product}\" from your cart?",
+      "confirmAction": "Remove",
+      "cancelAction": "Cancel"
+    },
+    "EstimateShipping": {
+      "label": "Shipping",
+      "editZipAction": "Apply",
+      "estimated": "Estimated Shipping",
+      "estimatedDestination": "Estimated Shipping to",
+      "destinationLinkAriaLabel": "{destination}, Change destination",
+      "zipPlaceholder": "Zip Code",
+      "withTaxes": "Including taxes",
+      "withoutTaxes": "excluding taxes",
+      "alternateField": {
+        "zip": "Estimate using country/zip",
+        "state": "Estimate using country/state"
+      },
+      "loadingLabel": "Loading shipping estimate"
+    },
+    "OutOfStockMessage": {
+      "heading": "Your cart contains items with limited stock",
+      "message": "Please adjust quantities to continue",
+      "alert": "Out of stock",
+      "action": "Remove all out of stock items from cart"
+    },
+    "GiftOptions": {
+      "accordionAriaLabel": "{title} for {product}",
+      "giftOptionsApplied": "Applied",
+      "formText": {
+        "requiredFieldError": "This field is required"
+      },
+      "modal": {
+        "defaultTitle": "Gift wrapping for Cart",
+        "title": "Gift wrapping for",
+        "wrappingText": "Wrapping choice",
+        "wrappingSubText": "",
+        "modalConfirmButton": "Apply",
+        "modalCancelButton": "Cancel",
+        "ariaLabelWrapping": "Wrapping options"
+      },
+      "order": {
+        "customize": "Customize",
+        "accordionHeading": "Gift options",
+        "giftReceiptIncluded": {
+          "title": "Use gift receipt",
+          "subtitle": "The receipt and order invoice will not show the price."
+        },
+        "printedCardIncluded": {
+          "title": "Include printed card",
+          "subtitle": ""
+        },
+        "giftOptionsWrap": {
+          "title": "Gift wrap this order",
+          "subtitle": "Wrapping option:"
+        },
+        "formContent": {
+          "formTitle": "Add a message to the order (optional)",
+          "formTo": "To",
+          "formFrom": "From",
+          "giftMessageTitle": "Gift message",
+          "formToPlaceholder": "Recipient's name",
+          "formFromPlaceholder": "Sender's name",
+          "formMessagePlaceholder": "Gift message"
+        },
+        "readOnlyFormView": {
+          "title": "Selected gift order options",
+          "giftWrap": "Gift wrap this order",
+          "giftWrapOptions": "Wrapping option:",
+          "giftReceipt": "Use gift receipt",
+          "giftReceiptText": "The receipt and order invoice will not show the price.",
+          "printCard": "Use printed card",
+          "printCardText": "",
+          "formTitle": "Your gift message",
+          "formTo": "To",
+          "formFrom": "From",
+          "formMessageTitle": "Gift message"
+        }
+      },
+      "product": {
+        "customize": "Customize",
+        "accordionHeading": "Gift options",
+        "giftReceiptIncluded": {
+          "title": "Use gift receipt",
+          "subtitle": "The receipt and order invoice will not show the price."
+        },
+        "printedCardIncluded": {
+          "title": "Include printed card",
+          "subtitle": ""
+        },
+        "giftOptionsWrap": {
+          "title": "Gift wrap this item",
+          "subtitle": "Wrapping option:"
+        },
+        "formContent": {
+          "formTitle": "Add a message to the item (optional)",
+          "formTo": "To",
+          "formFrom": "From",
+          "giftMessageTitle": "Gift message",
+          "formToPlaceholder": "Recipient's name",
+          "formFromPlaceholder": "Sender's name",
+          "formMessagePlaceholder": "Gift message"
+        },
+        "readOnlyFormView": {
+          "title": "This item is a gift",
+          "wrapping": "Wrapping:",
+          "recipient": "To:",
+          "sender": "From:",
+          "message": "Message:"
+        }
+      }
+    },
+    "FreeGiftSelection": {
+      "title": "Choose your free gift",
+      "loading": "Loading choices…",
+      "empty": "No gift options are available right now.",
+      "error": "We could not load gift choices. Try again.",
+      "ariaModal": "Free gift selection",
+      "openTrigger": "Choose your free gift",
+      "openTriggerHint": "You have free gifts to choose from.",
+      "addedMessagePrefix": "Free gift added to your cart: {names}",
+      "chooseOption": "Choose an option",
+      "configureRequired": "Choose all required options for your free gift.",
+      "ruleLabelFallback": "Free gift offer",
+      "selectProduct": "Select Options",
+      "addToCart": "Add to Cart"
+    }
+  }
+}
+```

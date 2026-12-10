@@ -214,7 +214,7 @@ This attribute contains Magento Customizable Options attached to a product. Thes
 - The example shows a parsed Catalog Service payload before prices are converted to numbers. The typed PDP accessor converts `price` fields from numeric strings (for example, `"108.000000"`) to numbers for rendering. If you read the raw attribute yourself, parse its JSON and convert prices before calculations or formatting.
 - `schemaVersion` identifies the attribute payload format. The `selectable` array contains predefined choices, and `shopperInput` contains fields for shopper-entered values.
 - `required` is a string flag, not a boolean. A value of `"1"` or `"true"` marks a required option. The `sortOrder` field defines the display order.
-- `selectable[].values[].id` and `shopperInput[].id` are base64-encoded `custom-option/<optionId>[/<valueId>]` tokens. The cart drop-in's [`addProductsToCart`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/cart/functions/#addproductstocart) expects these tokens in `optionsUIDs` for selectable choices and `enteredOptions` for shopper-input values. No mapping step is required before adding the product to the cart.
+- `selectable[].values[].id` and `shopperInput[].id` are base64-encoded `custom-option/<optionId>[/<valueId>]` tokens. The cart drop-in's [`addProductsToCart`](../cart/functions.md#addproductstocart) expects these tokens in `optionsUIDs` for selectable choices and `enteredOptions` for shopper-input values. No mapping step is required before adding the product to the cart.
 - A product with no customizable options has no `ac_customizable_options` entry in `attributes`.
 
 <InlineAlert slots="heading, text1" variant="info" />
