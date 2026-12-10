@@ -1,0 +1,26 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+graph LR
+  subgraph Tree["How you nest it in code"]
+      A("Image container<br/>overflow: hidden")
+      subgraph B["Portal"]
+          C(Tooltip)
+      end
+      A --> B
+  end
+  subgraph DOM["Where it lives in the DOM"]
+      Body(document.body)
+      D("Image container<br/>overflow: hidden")
+      subgraph E["Portal root [data-portal-root]"]
+          F(Tooltip)
+      end
+      Body --> D
+      Body --> E
+  end
+  B -.->|same Portal| E
+
+  style B fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+  style E fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+  style A fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+  style D fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+

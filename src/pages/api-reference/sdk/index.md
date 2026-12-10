@@ -20,7 +20,7 @@ The framework handles everything around the UI: it mounts components into blocks
 
 Open whichever topic answers your current question. If you are new to the SDK, start with the components you plan to render.
 
-[Components](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/overview/)
+[Components](./components/index.md)
 
 Browse the buttons, inputs, cards, and other UI building blocks you render into blocks.
 

@@ -43,7 +43,7 @@ window.addEventListener('load', initializers.mount);
 
 ## `setImageParamKeys(params)`
 
-The `setImageParamKeys` method is part of the initializers module in the `@dropins/tools` package. It allows you to set image parameters globally for all drop-in components that use the [Image](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/image/) component. CDN-based image optimization services, such as Fastly and Cloudflare, rely on these parameters to optimize images.
+The `setImageParamKeys` method is part of the initializers module in the `@dropins/tools` package. It allows you to set image parameters globally for all drop-in components that use the [Image](../components/image.md) component. CDN-based image optimization services, such as Fastly and Cloudflare, rely on these parameters to optimize images.
 
 ### Default behavior
 

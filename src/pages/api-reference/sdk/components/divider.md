@@ -37,5 +37,5 @@ await provider.render(Divider, {
 
 ## Related
 
-- [Header](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/components/header/) — renders a Divider beneath its title.
+- [Header](./header.md) — renders a Divider beneath its title.
 - [Design tokens](../design/index.md) — the colors and spacing the divider uses.
