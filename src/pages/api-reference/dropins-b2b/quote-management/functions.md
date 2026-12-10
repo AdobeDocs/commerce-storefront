@@ -1,0 +1,1033 @@
+---
+title: Quote Management Functions
+description: API functions provided by the Quote Management drop-in for
+  programmatic control and customization.
+---
+
+# Quote Management Functions
+
+The Quote Management drop-in provides API functions for managing negotiable quotes and quote templates, including creating quote requests, working with quote templates, managing items and quantities, and handling attachments.
+
+| Function                                                                  | Description                                                                                                                |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| [`acceptQuoteTemplate`](#acceptquotetemplate)                             | Accepts a negotiable quote template.                                                                                       |
+| [`addQuoteTemplateLineItemNote`](#addquotetemplatelineitemnote)           | Adds a buyer's note to a specific item in a negotiable quote template.                                                     |
+| [`addQuoteTemplateShippingAddress`](#addquotetemplateshippingaddress)     | Assigns a shipping address to a negotiable quote template.                                                                 |
+| [`cancelQuoteTemplate`](#cancelquotetemplate)                             | Cancels a negotiable quote template.                                                                                       |
+| [`closeNegotiableQuote`](#closenegotiablequote)                           | Closes one or more negotiable quotes and emits success or error events with operation results.                             |
+| [`createQuoteTemplate`](#createquotetemplate)                             | Creates a new negotiable quote template from an existing quote.                                                            |
+| [`deleteQuote`](#deletequote)                                             | Deletes one or more negotiable quotes.                                                                                     |
+| [`deleteQuoteTemplate`](#deletequotetemplate)                             | Permanently deletes a negotiable quote template.                                                                           |
+| [`duplicateQuote`](#duplicatequote)                                       | Creates a copy of a negotiable quote and emits an event with the duplicated quote data.                                    |
+| [`generateQuoteFromTemplate`](#generatequotefromtemplate)                 | Generates a negotiable quote from an accepted quote template.                                                              |
+| [`getQuoteData`](#getquotedata)                                           | Retrieves negotiable quote details by ID and emits an event with the latest quote data.                                    |
+| [`getQuoteTemplateData`](#getquotetemplatedata)                           | Fetches negotiable quote template data by template ID.                                                                     |
+| [`getQuoteTemplates`](#getquotetemplates)                                 | Retrieves the list of negotiable quote templates for the authenticated customer and emits an event with the template list. |
+| [`getStoreConfig`](#getstoreconfig)                                       | Retrieves store configuration used by Quote Management.                                                                    |
+| [`negotiableQuotes`](#negotiablequotes)                                   | Retrieves the list of negotiable quotes for the authenticated customer.                                                    |
+| [`openQuoteTemplate`](#openquotetemplate)                                 | Opens an existing negotiable quote template.                                                                               |
+| [`removeNegotiableQuoteItems`](#removenegotiablequoteitems)               | Removes one or more items from a negotiable quote and emits an event with the updated quote data.                          |
+| [`removeQuoteTemplateItems`](#removequotetemplateitems)                   | Removes one or more products from an existing negotiable quote template.                                                   |
+| [`renameNegotiableQuote`](#renamenegotiablequote)                         | Renames a negotiable quote.                                                                                                |
+| [`requestNegotiableQuote`](#requestnegotiablequote)                       | Creates a new negotiable quote request from the current cart.                                                              |
+| [`sendForReview`](#sendforreview)                                         | Submits a negotiable quote for review by the seller.                                                                       |
+| [`sendQuoteTemplateForReview`](#sendquotetemplateforreview)               | Submits a negotiable quote template for review by the seller.                                                              |
+| [`setQuoteTemplateExpirationDate`](#setquotetemplateexpirationdate)       | Sets the expiration date for a negotiable quote template.                                                                  |
+| [`setLineItemNote`](#setlineitemnote)                                     | Sets a note for a specific negotiable quote line item and emits events with the updated quote data.                        |
+| [`setShippingAddress`](#setshippingaddress)                               | Sets or updates the shipping address for a negotiable quote.                                                               |
+| [`updateQuantities`](#updatequantities)                                   | Updates the quantities of items in a negotiable quote.                                                                     |
+| [`updateQuoteTemplateItemQuantities`](#updatequotetemplateitemquantities) | Changes the quantity of one or more items in an existing negotiable quote template.                                        |
+| [`uploadFile`](#uploadfile)                                               | Uploads a file attachment and returns a key for associating the file with a quote or quote template.                       |
+
+## acceptQuoteTemplate
+
+Accepts a negotiable quote template. This action finalizes the acceptance of a quote template from the buyer's side, returns the updated template data on success, and emits an event for successful acceptance.
+
+```ts
+const acceptQuoteTemplate = async (
+  params: AcceptQuoteTemplateParams
+): Promise<any>
+```
+
+| Parameter | Type                        | Req? | Description                                                                                                                                       |
+| --------- | --------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `AcceptQuoteTemplateParams` | Yes  | An object of type \`AcceptQuoteTemplateParams\` containing the template UID and acceptance details. See the type definition for available fields. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel).
+
+## addQuoteTemplateLineItemNote
+
+Adds a buyer's note to a specific item in a negotiable quote template. This allows buyers to provide additional information or special instructions for individual line items.
+
+```ts
+const addQuoteTemplateLineItemNote = async (
+  params: AddQuoteTemplateLineItemNoteParams
+): Promise<any>
+```
+
+| Parameter | Type                                 | Req? | Description                                                                                                                                   |
+| --------- | ------------------------------------ | ---- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `AddQuoteTemplateLineItemNoteParams` | Yes  | An object of type \`AddQuoteTemplateLineItemNoteParams\` containing the template UID, item UID, and note text to add to a specific line item. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## addQuoteTemplateShippingAddress
+
+Assigns a shipping address to a negotiable quote template. This can be either a previously-defined customer address (by ID) or a new address provided with full details.
+
+```ts
+const addQuoteTemplateShippingAddress = async (
+  params: AddQuoteTemplateShippingAddressParams
+): Promise<any>
+```
+
+| Parameter | Type                                    | Req? | Description                                                                                                                                                        |
+| --------- | --------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `params`  | `AddQuoteTemplateShippingAddressParams` | Yes  | An object of type \`AddQuoteTemplateShippingAddressParams\` containing the template UID and shipping address details (street, city, region, postal code, country). |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## cancelQuoteTemplate
+
+Cancels a negotiable quote template. This action allows buyers to cancel a quote template they no longer need, with an optional comment to provide the reason for cancellation. Returns the updated template data on success and emits an event for successful cancellation.
+
+```ts
+const cancelQuoteTemplate = async (
+  params: CancelQuoteTemplateParams
+): Promise<any>
+```
+
+| Parameter | Type                        | Req? | Description                                                                                                                              |
+| --------- | --------------------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `CancelQuoteTemplateParams` | Yes  | An object of type \`CancelQuoteTemplateParams\` containing the template UID to cancel. This moves the quote template to canceled status. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## closeNegotiableQuote
+
+Closes one or more negotiable quotes and emits success or error events with operation results.
+
+```ts
+const closeNegotiableQuote = async (
+  input: CloseNegotiableQuoteInput
+): Promise<CloseNegotiableQuoteResult>
+```
+
+| Parameter | Type                                                      | Req? | Description                                                                                                              |
+| --------- | --------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------ |
+| `input`   | [`CloseNegotiableQuoteInput`](#closenegotiablequoteinput) | Yes  | An object containing an array of quote UIDs to close. Required field: `quoteUids` (array of strings, must not be empty). |
+
+### Events
+
+Emits the following events: [`quote-management/negotiable-quote-close-error`](./events.md#quote-managementnegotiable-quote-close-error-emits-and-listens), [`quote-management/negotiable-quote-closed`](./events.md#quote-managementnegotiable-quote-closed-emits-and-listens).
+
+### Returns
+
+Returns `CloseNegotiableQuoteResult`.
+
+## createQuoteTemplate
+
+Creates a new negotiable quote template from an existing quote. Returns the newly created template data on success and emits an event with the template data and user permissions.
+
+```ts
+const createQuoteTemplate = async (
+  quoteId: string
+): Promise<NegotiableQuoteTemplateModel | null>
+```
+
+| Parameter | Type     | Req? | Description                                                                                                                                                       |
+| --------- | -------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `quoteId` | `string` | Yes  | The unique identifier for the negotiable quote to convert into a reusable template. Creates a template that can be used to generate similar quotes in the future. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteTemplateModel`](#negotiablequotetemplatemodel) or `null`.
+
+## deleteQuote
+
+Deletes one or more negotiable quotes. Deleted quotes become invisible from both the Admin and storefront. On success, it emits an event with the deleted quote UIDs.
+
+```ts
+const deleteQuote = async (
+  quoteUids: string[] | string
+): Promise<DeleteQuoteOutput>
+```
+
+| Parameter   | Type                 | Req? | Description                                                                                                                                                        |
+| ----------- | -------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `quoteUids` | `string[] \| string` | Yes  | One or more negotiable quote unique identifiers to delete. Can be a single UID string or an array of UIDs for batch deletion. This permanently removes the quotes. |
+
+### Events
+
+Emits the following events: [`quote-management/negotiable-quote-delete-error`](./events.md#quote-managementnegotiable-quote-delete-error-emits), [`quote-management/negotiable-quote-deleted`](./events.md#quote-managementnegotiable-quote-deleted-emits).
+
+### Returns
+
+Returns `DeleteQuoteOutput`.
+
+## deleteQuoteTemplate
+
+Permanently deletes a negotiable quote template. This action removes the template from the system, returns a success result, and emits an event for successful deletion. This operation is irreversible.
+
+```ts
+const deleteQuoteTemplate = async (
+  params: DeleteQuoteTemplateParams
+): Promise<any>
+```
+
+| Parameter | Type                        | Req? | Description                                                                                                                         |
+| --------- | --------------------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `DeleteQuoteTemplateParams` | Yes  | An object of type \`DeleteQuoteTemplateParams\` containing the template UID to delete. This permanently removes the quote template. |
+
+### Events
+
+Emits the [`quote-management/quote-template-deleted`](./events.md#quote-managementquote-template-deleted-emits) event.
+
+### Returns
+
+Returns `void`.
+
+## duplicateQuote
+
+Creates a copy of a negotiable quote and emits an event with the duplicated quote data.
+
+### Signature
+
+```typescript
+function duplicateQuote(input: DuplicateQuoteInput): Promise<NegotiableQuoteModel | null>
+```
+
+### Parameters
+
+| Parameter | Type                                          | Required | Description                                                                                                                                                                                                             |
+| --------- | --------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input`   | [`DuplicateQuoteInput`](#duplicatequoteinput) | Yes      | An object containing the original quote UID, duplicated quote UID, and optional out-of-stock flag. Required fields: `quoteUid` (string), `duplicatedQuoteUid` (string). Optional field: `hasOutOfStockItems` (boolean). |
+
+### Returns
+
+Returns `Promise<NegotiableQuoteModel | null>`.
+
+### Events
+
+Emits the [`quote-management/quote-duplicated`](./events.md#quote-managementquote-duplicated-emits-and-listens) event.
+
+***
+
+## generateQuoteFromTemplate
+
+Generates a negotiable quote from an accepted quote template. This creates a new quote based on the template's configuration and items.
+
+```ts
+const generateQuoteFromTemplate = async (
+  params: GenerateQuoteFromTemplateParams
+): Promise<any>
+```
+
+| Parameter | Type                              | Req? | Description                                                                                                                                                                         |
+| --------- | --------------------------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `GenerateQuoteFromTemplateParams` | Yes  | An object of type \`GenerateQuoteFromTemplateParams\` containing the template UID and any customization parameters. Creates a new negotiable quote based on the template structure. |
+
+### Events
+
+Emits the [`quote-management/quote-template-generated`](./events.md#quote-managementquote-template-generated-emits) event.
+
+### Returns
+
+Returns `void`.
+
+## getQuoteData
+
+Retrieves negotiable quote details by ID and emits an event with the latest quote data.
+
+```ts
+const getQuoteData = async (
+  quoteId: string
+): Promise<any>
+```
+
+| Parameter | Type     | Req? | Description                                                                                                                                                    |
+| --------- | -------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `quoteId` | `string` | Yes  | The unique identifier for the negotiable quote to retrieve. Returns complete quote details including items, prices, history, comments, and negotiation status. |
+
+### Events
+
+Emits the [`quote-management/quote-data`](./events.md#quote-managementquote-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## getQuoteTemplateData
+
+Fetches negotiable quote template data by template ID. Returns the transformed template data on success and emits an event with the template data and user permissions.
+
+```ts
+const getQuoteTemplateData = async (
+  templateId: string
+): Promise<NegotiableQuoteTemplateModel | null>
+```
+
+| Parameter    | Type     | Req? | Description                                                                                                                                |
+| ------------ | -------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `templateId` | `string` | Yes  | The unique identifier for the quote template to retrieve. Returns template details including structure, items, and configuration settings. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteTemplateModel`](#negotiablequotetemplatemodel) or `null`.
+
+## getQuoteTemplates
+
+Retrieves the list of negotiable quote templates for the authenticated customer and emits an event with the template list.
+
+```ts
+const getQuoteTemplates = async (
+  params: GetQuoteTemplatesParams = {}
+): Promise<NegotiableQuoteTemplatesListModel>
+```
+
+| Parameter | Type                      | Req? | Description                                                                                                                                                                               |
+| --------- | ------------------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `GetQuoteTemplatesParams` | No   | An optional object of type \`GetQuoteTemplatesParams\` containing pagination and filter criteria (currentPage, pageSize, filter). Omit to retrieve all templates with default pagination. |
+
+### Events
+
+Emits the [`quote-management/quote-templates-data`](./events.md#quote-managementquote-templates-data-emits) event.
+
+### Returns
+
+Returns [`NegotiableQuoteTemplatesListModel`](#negotiablequotetemplateslistmodel).
+
+## getStoreConfig
+
+Retrieves store configuration used by Quote Management.
+
+```ts
+const getStoreConfig = async (): Promise<StoreConfigModel>
+```
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`StoreConfigModel`](#storeconfigmodel).
+
+## negotiableQuotes
+
+Retrieves the list of negotiable quotes for the authenticated customer.
+
+```ts
+const negotiableQuotes = async (
+  params: NegotiableQuotesParams = {}
+): Promise<NegotiableQuotesListModel>
+```
+
+| Parameter | Type                     | Req? | Description                                                                                                                                                                                      |
+| --------- | ------------------------ | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `params`  | `NegotiableQuotesParams` | No   | An optional object of type \`NegotiableQuotesParams\` containing pagination and filter criteria (currentPage, pageSize, filter). Omit to retrieve all negotiable quotes with default pagination. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`NegotiableQuotesListModel`](#negotiablequoteslistmodel).
+
+## openQuoteTemplate
+
+Opens an existing negotiable quote template. This action allows buyers to reopen a quote template for viewing or editing, returns the updated template data on success, and emits an event with the template data.
+
+```ts
+const openQuoteTemplate = async (
+  params: OpenQuoteTemplateParams
+): Promise<any>
+```
+
+| Parameter | Type                      | Req? | Description                                                                                                                                             |
+| --------- | ------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `OpenQuoteTemplateParams` | Yes  | An object of type \`OpenQuoteTemplateParams\` containing the template UID to open or activate. This makes the template available for generating quotes. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## removeNegotiableQuoteItems
+
+Removes one or more items from a negotiable quote and emits an event with the updated quote data.
+
+```ts
+const removeNegotiableQuoteItems = async (
+  input: RemoveNegotiableQuoteItemsInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                                                  | Req? | Description                                                                                                                                                          |
+| --------- | --------------------------------------------------------------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input`   | [`RemoveNegotiableQuoteItemsInput`](#removenegotiablequoteitemsinput) | Yes  | An object containing the quote UID and an array of item UIDs to remove. Required fields: `quoteUid` (string), `quoteItemUids` (array of strings, must not be empty). |
+
+### Events
+
+Emits the [`quote-management/quote-items-removed`](./events.md#quote-managementquote-items-removed-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## removeQuoteTemplateItems
+
+Removes one or more products from an existing negotiable quote template. This allows you to delete items from a template by providing their unique identifiers.
+
+```ts
+const removeQuoteTemplateItems = async (
+  params: RemoveQuoteTemplateItemsParams
+): Promise<any>
+```
+
+| Parameter | Type                             | Req? | Description                                                                                                                             |
+| --------- | -------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `RemoveQuoteTemplateItemsParams` | Yes  | An object of type \`RemoveQuoteTemplateItemsParams\` containing the template UID and an array of item UIDs to remove from the template. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## renameNegotiableQuote
+
+Renames a negotiable quote. It supports renaming quotes with or without a comment explaining the reason for the rename, returns the updated quote data on success, and emits an event for successful renames.
+
+```ts
+const renameNegotiableQuote = async (
+  input: RenameNegotiableQuoteInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                                        | Req? | Description                                                                                                                                                                    |
+| --------- | ----------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `input`   | [`RenameNegotiableQuoteInput`](#renamenegotiablequoteinput) | Yes  | An object containing the quote UID, new quote name, and optional comment. Required fields: `quoteUid` (string), `quoteName` (string). Optional field: `quoteComment` (string). |
+
+### Events
+
+Emits the [`quote-management/quote-renamed`](./events.md#quote-managementquote-renamed-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## requestNegotiableQuote
+
+Creates a new negotiable quote request from the current cart. This initiates the quote negotiation workflow, converting cart items into a quote that can be reviewed and negotiated by the seller.
+
+```ts
+const requestNegotiableQuote = async (
+  input: RequestNegotiableQuoteInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                                          | Req? | Description                                                                                                                                                                                                                                                                          |
+| --------- | ------------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `input`   | [`RequestNegotiableQuoteInput`](#requestnegotiablequoteinput) | Yes  | An object containing the cart ID, quote name, comment, optional draft flag, and optional file attachments. Required fields: `cartId` (string), `quoteName` (string), `comment` (string). Optional fields: `isDraft` (boolean), `attachments` (array of objects with `key` property). |
+
+### Events
+
+Emits the [`quote-management/negotiable-quote-requested`](./events.md#quote-managementnegotiable-quote-requested-emits) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## sendForReview
+
+Submits a negotiable quote for review by the seller. It supports submitting quotes with or without a comment, returns the updated quote data on success, and emits an event for successful submissions.
+
+```ts
+const sendForReview = async (
+  input: SendForReviewInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                        | Req? | Description                                                                                                                                                                                              |
+| --------- | ------------------------------------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input`   | [`SendForReviewInput`](#sendforreviewinput) | Yes  | An object containing the quote UID and optional comment and attachments. Required field: `quoteUid` (string). Optional fields: `comment` (string), `attachments` (array of objects with `key` property). |
+
+### Events
+
+Emits the [`quote-management/quote-sent-for-review`](./events.md#quote-managementquote-sent-for-review-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## sendQuoteTemplateForReview
+
+Submits a negotiable quote template for review by the seller. It supports submitting templates with optional name, comment, and reference document links, returns the updated template data on success, and emits an event for successful submissions.
+
+```ts
+const sendQuoteTemplateForReview = async (
+  params: SendQuoteTemplateForReviewParams
+): Promise<any>
+```
+
+| Parameter | Type                               | Req? | Description                                                                                                                                                              |
+| --------- | ---------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `params`  | `SendQuoteTemplateForReviewParams` | Yes  | An object of type \`SendQuoteTemplateForReviewParams\` containing the template UID and optional review notes. Submits the template for review by the seller or approver. |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## setQuoteTemplateExpirationDate
+
+Sets the expiration date for a negotiable quote template. The function calls the [setQuoteTemplateExpirationDate](https://developer.adobe.com/commerce/webapi/graphql/schema/b2b/negotiable-quote/mutations/set-quote-template-expiration-date/) mutation.
+
+```ts
+const setQuoteTemplateExpirationDate = async (
+  params: SetQuoteTemplateExpirationDateParams
+): Promise<NegotiableQuoteTemplateModel | null>
+```
+
+| Parameter | Type                                                                            | Req? | Description                                                                                                    |
+| --------- | ------------------------------------------------------------------------------- | ---- | -------------------------------------------------------------------------------------------------------------- |
+| `params`  | [`SetQuoteTemplateExpirationDateParams`](#setquotetemplateexpirationdateparams) | Yes  | An object containing the `templateId` (string) of the quote template and the `expirationDate` (string) to set. |
+
+### Events
+
+Does not emit any drop-in events.
+
+### Returns
+
+Returns [`NegotiableQuoteTemplateModel`](#negotiablequotetemplatemodel) or `null`.
+
+## setLineItemNote
+
+Sets a note for a specific negotiable quote line item and emits events with the updated quote data.
+
+```ts
+const setLineItemNote = async (
+  input: SetLineItemNoteInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                            | Req? | Description                                                                                                                                                                                     |
+| --------- | ----------------------------------------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input`   | [`SetLineItemNoteInput`](#setlineitemnoteinput) | Yes  | An object containing the quote UID, item UID, note text, and optional quantity. Required fields: `quoteUid` (string), `itemUid` (string), `note` (string). Optional field: `quantity` (number). |
+
+### Events
+
+Emits the following events: [`quote-management/line-item-note-set`](./events.md#quote-managementline-item-note-set-emits), [`quote-management/quote-data`](./events.md#quote-managementquote-data-emits-and-listens).
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## setShippingAddress
+
+Sets or updates the shipping address for a negotiable quote. It supports setting the address using either a saved customer address ID or by providing new address data. Returns the updated quote data on success and emits an event for successful updates.
+
+```ts
+const setShippingAddress = async (
+  input: SetShippingAddressInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                                  | Req? | Description                                                                                                                                                                                                                                          |
+| --------- | ----------------------------------------------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `input`   | [`SetShippingAddressInput`](#setshippingaddressinput) | Yes  | An object containing the quote UID and either a saved address ID or new address data. Required field: `quoteUid` (string). Provide either `addressId` (number) for a saved address OR `addressData` (object) for a new address. Cannot provide both. |
+
+### Examples
+
+```ts
+additionalInput: {
+  vat_id: 'GB123456789',
+  custom_attribute: 'value',
+  delivery_instructions: 'Leave at door'
+}
+```
+
+### Events
+
+Emits the [`quote-management/shipping-address-set`](./events.md#quote-managementshipping-address-set-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## updateQuantities
+
+Updates the quantities of items in a negotiable quote. It validates input, transforms the request to `GraphQL` format, returns the updated quote data on success, and emits an event for successful updates.
+
+```ts
+const updateQuantities = async (
+  input: UpdateQuantitiesInput
+): Promise<NegotiableQuoteModel | null>
+```
+
+| Parameter | Type                                              | Req? | Description                                                                                                                                                                                                                                |
+| --------- | ------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `input`   | [`UpdateQuantitiesInput`](#updatequantitiesinput) | Yes  | An object containing the quote UID and an array of items with their new quantities. Required fields: `quoteUid` (string), `items` (array of objects, each with `quoteItemUid` (string) and `quantity` (number, must be positive integer)). |
+
+### Events
+
+Emits the [`quote-management/quantities-updated`](./events.md#quote-managementquantities-updated-emits-and-listens) event.
+
+### Returns
+
+Returns [`NegotiableQuoteModel`](#negotiablequotemodel) or `null`.
+
+## updateQuoteTemplateItemQuantities
+
+Changes the quantity of one or more items in an existing negotiable quote template. This allows updating item quantities, including optional `min/max` quantity constraints when the template uses `min/max` quantity settings.
+
+```ts
+const updateQuoteTemplateItemQuantities = async (
+  params: UpdateQuoteTemplateItemQuantitiesParams
+): Promise<any>
+```
+
+| Parameter | Type                                      | Req? | Description                                                                                                                                                                |
+| --------- | ----------------------------------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `params`  | `UpdateQuoteTemplateItemQuantitiesParams` | Yes  | An object of type \`UpdateQuoteTemplateItemQuantitiesParams\` containing the template UID and an array of item quantity updates (item UID and new quantity for each item). |
+
+### Events
+
+Emits the [`quote-management/quote-template-data`](./events.md#quote-managementquote-template-data-emits-and-listens) event.
+
+### Returns
+
+Returns `void`.
+
+## uploadFile
+
+Uploads a file attachment and returns a key for associating the file with a quote or quote template.
+
+```ts
+const uploadFile = async (
+  file: File
+): Promise<{ key: string }>
+```
+
+| Parameter | Type   | Req? | Description                                                                                                                                                          |
+| --------- | ------ | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `file`    | `File` | Yes  | The File object to upload and attach to a quote. Supports specification documents, purchase orders, or any supporting files that provide context for quote requests. |
+
+### Events
+
+Emits the [`quote-management/file-upload-error`](./events.md#quote-managementfile-upload-error-emits) event.
+
+### Returns
+
+Returns `{ key: string }`.
+
+## Type Definitions
+
+The following input types are used by functions in this drop-in.
+
+### CloseNegotiableQuoteInput
+
+The `CloseNegotiableQuoteInput` type is used by [`closeNegotiableQuote`](#closenegotiablequote).
+
+```ts
+interface CloseNegotiableQuoteInput {
+  /** Array of quote UIDs to close (must not be empty) */
+  quoteUids: string[];
+}
+```
+
+### DuplicateQuoteInput
+
+The `DuplicateQuoteInput` type is used by [`duplicateQuote`](#duplicatequote).
+
+```ts
+interface DuplicateQuoteInput {
+  /** The unique identifier of the original quote to duplicate */
+  quoteUid: string;
+  /** The unique identifier of the duplicated quote */
+  duplicatedQuoteUid: string;
+  /** Optional flag indicating if the duplicated quote has out-of-stock items */
+  hasOutOfStockItems?: boolean;
+}
+```
+
+### RemoveNegotiableQuoteItemsInput
+
+The `RemoveNegotiableQuoteItemsInput` type is used by [`removeNegotiableQuoteItems`](#removenegotiablequoteitems).
+
+```ts
+interface RemoveNegotiableQuoteItemsInput {
+  /** The unique identifier of the negotiable quote */
+  quoteUid: string;
+  /** Array of quote item UIDs to remove (must not be empty) */
+  quoteItemUids: string[];
+}
+```
+
+### RenameNegotiableQuoteInput
+
+The `RenameNegotiableQuoteInput` type is used by [`renameNegotiableQuote`](#renamenegotiablequote).
+
+```ts
+interface RenameNegotiableQuoteInput {
+  /** The unique identifier of the negotiable quote */
+  quoteUid: string;
+  /** The new name for the quote */
+  quoteName: string;
+  /** Optional comment explaining the reason for the rename */
+  quoteComment?: string;
+}
+```
+
+### RequestNegotiableQuoteInput
+
+The `RequestNegotiableQuoteInput` type is used by [`requestNegotiableQuote`](#requestnegotiablequote).
+
+```ts
+interface RequestNegotiableQuoteInput {
+  /** The unique identifier of the cart to create the quote from */
+  cartId: string;
+  /** The name for the negotiable quote */
+  quoteName: string;
+  /** The comment or message to include with the quote request */
+  comment: string;
+  /** Whether to save as a draft (optional) */
+  isDraft?: boolean;
+  /** Array of file attachment keys (optional) */
+  attachments?: { key: string }[];
+}
+```
+
+### SendForReviewInput
+
+The `SendForReviewInput` type is used by [`sendForReview`](#sendforreview).
+
+```ts
+interface SendForReviewInput {
+  /** The unique identifier of the negotiable quote */
+  quoteUid: string;
+  /** Optional comment to include with the submission */
+  comment?: string;
+  /** Optional array of file attachment keys */
+  attachments?: { key: string }[];
+}
+```
+
+### SetQuoteTemplateExpirationDateParams
+
+The `SetQuoteTemplateExpirationDateParams` type is used by [`setQuoteTemplateExpirationDate`](#setquotetemplateexpirationdate).
+
+```ts
+interface SetQuoteTemplateExpirationDateParams {
+  templateId: string;
+  expirationDate: string;
+}
+```
+
+### SetLineItemNoteInput
+
+The `SetLineItemNoteInput` type is used by [`setLineItemNote`](#setlineitemnote).
+
+```ts
+interface SetLineItemNoteInput {
+  /** The unique identifier of the negotiable quote */
+  quoteUid: string;
+  /** The unique identifier of the quote line item */
+  itemUid: string;
+  /** The note text to set for the line item */
+  note: string;
+  /** Optional quantity for the line item */
+  quantity?: number;
+}
+```
+
+### SetShippingAddressInput
+
+The `SetShippingAddressInput` type is used by [`setShippingAddress`](#setshippingaddress).
+
+```ts
+interface SetShippingAddressInput {
+  /** The unique identifier of the negotiable quote */
+  quoteUid: string;
+  /** The ID of a saved customer address (use this OR addressData, not both) */
+  addressId?: number;
+  /** New address data (use this OR addressId, not both) */
+  addressData?: AddressInput;
+}
+
+interface AddressInput {
+  /** City name */
+  city: string;
+  /** Optional company name */
+  company?: string;
+  /** Two-letter country code (e.g., 'US') */
+  countryCode: string;
+  /** First name */
+  firstname: string;
+  /** Last name */
+  lastname: string;
+  /** Postal/ZIP code */
+  postcode: string;
+  /** Optional state/province name */
+  region?: string;
+  /** Optional state/province ID */
+  regionId?: number;
+  /** Whether to save this address to the customer's address book */
+  saveInAddressBook?: boolean;
+  /** Street address lines (array) */
+  street: string[];
+  /** Phone number */
+  telephone: string;
+  /** Additional custom fields for the address */
+  additionalInput?: Record<string, any>;
+}
+```
+
+### UpdateQuantitiesInput
+
+The `UpdateQuantitiesInput` type is used by [`updateQuantities`](#updatequantities).
+
+```ts
+interface UpdateQuantitiesInput {
+  /** The unique identifier of the negotiable quote */
+  quoteUid: string;
+  /** Array of items with their new quantities */
+  items: QuantityItem[];
+}
+
+interface QuantityItem {
+  /** The unique ID of the quote item */
+  quoteItemUid: string;
+  /** The new quantity for the item (must be greater than 0 and an integer) */
+  quantity: number;
+}
+```
+
+## Data Models
+
+The following data models are used by functions in this drop-in.
+
+### NegotiableQuoteModel
+
+The `NegotiableQuoteModel` object is returned by the following functions: [`duplicateQuote`](#duplicatequote), [`removeNegotiableQuoteItems`](#removenegotiablequoteitems), [`renameNegotiableQuote`](#renamenegotiablequote), [`requestNegotiableQuote`](#requestnegotiablequote), [`sendForReview`](#sendforreview), [`setLineItemNote`](#setlineitemnote), [`setShippingAddress`](#setshippingaddress), [`updateQuantities`](#updatequantities).
+
+```ts
+interface NegotiableQuoteModel {
+  uid: string;
+  name: string;
+  createdAt: string;
+  salesRepName: string;
+  expirationDate: string;
+  updatedAt: string;
+  status: NegotiableQuoteStatus;
+  isVirtual: boolean;
+  buyer: {
+    firstname: string;
+    lastname: string;
+  };
+  email?: string;
+  templateName?: string;
+  totalQuantity: number;
+  comments?: {
+    uid: string;
+    createdAt: string;
+    author: {
+      firstname: string;
+      lastname: string;
+    };
+    text: string;
+    attachments?: {
+      name: string;
+      url: string;
+    }[];
+  }[];
+  history?: NegotiableQuoteHistoryEntry[];
+  prices: {
+    appliedDiscounts?: Discount[];
+    appliedTaxes?: Tax[];
+    discount?: Currency;
+    grandTotal?: Currency;
+    grandTotalExcludingTax?: Currency;
+    shippingExcludingTax?: Currency;
+    shippingIncludingTax?: Currency;
+    subtotalExcludingTax?: Currency;
+    subtotalIncludingTax?: Currency;
+    subtotalWithDiscountExcludingTax?: Currency;
+    totalTax?: Currency;
+  };
+  items: CartItemModel[];
+  shippingAddresses?: ShippingAddress[];
+  canCheckout: boolean;
+  canSendForReview: boolean;
+  lockedForEditing?: boolean;
+  canDelete: boolean;
+  canClose: boolean;
+  canUpdateQuote: boolean;
+  readOnly: boolean;
+}
+```
+
+### NegotiableQuoteTemplateModel
+
+The `NegotiableQuoteTemplateModel` object is returned by the following functions: [`createQuoteTemplate`](#createquotetemplate), [`getQuoteTemplateData`](#getquotetemplatedata), [`setQuoteTemplateExpirationDate`](#setquotetemplateexpirationdate).
+
+```ts
+interface NegotiableQuoteTemplateModel {
+  id: string;
+  uid: string;
+  name: string;
+  createdAt: string;
+  updatedAt: string;
+  expirationDate?: string;
+  status: NegotiableQuoteTemplateStatus;
+  salesRepName: string;
+  buyer: {
+    firstname: string;
+    lastname: string;
+  };
+  comments?: QuoteTemplateComment[];
+  history?: NegotiableQuoteHistoryEntry[];
+  prices: {
+    subtotalExcludingTax?: Currency;
+    subtotalIncludingTax?: Currency;
+    subtotalWithDiscountExcludingTax?: Currency;
+    grandTotal?: Currency;
+    appliedTaxes?: {
+      amount: Currency;
+      label: string;
+    }[];
+  };
+  items: CartItemModel[];
+  shippingAddresses?: ShippingAddress[];
+  referenceDocuments?: {
+    uid: string;
+    name: string;
+    identifier?: string;
+    url: string;
+  }[];
+  // Template-specific fields
+  quantityThresholds?: {
+    min?: number;
+    max?: number;
+  };
+  canAccept: boolean;
+  canDelete: boolean;
+  canReopen: boolean;
+  canCancel: boolean;
+  canSendForReview: boolean;
+  canGenerateQuoteFromTemplate: boolean;
+  canEditTemplateItems: boolean;
+}
+```
+
+### NegotiableQuoteTemplatesListModel
+
+The `NegotiableQuoteTemplatesListModel` object is returned by the following functions: [`getQuoteTemplates`](#getquotetemplates).
+
+```ts
+interface NegotiableQuoteTemplatesListModel {
+  items: NegotiableQuoteTemplateListEntry[];
+  pageInfo: {
+    currentPage: number;
+    pageSize: number;
+    totalPages: number;
+  };
+  totalCount: number;
+  paginationInfo?: PaginationInfo;
+  sortFields?: {
+    default: string;
+    options: Array<{
+      label: string;
+      value: string;
+    }>;
+  };
+}
+```
+
+### NegotiableQuotesListModel
+
+The `NegotiableQuotesListModel` object is returned by the following functions: [`negotiableQuotes`](#negotiablequotes).
+
+```ts
+interface NegotiableQuotesListModel {
+  items: NegotiableQuoteListEntry[];
+  pageInfo: {
+    currentPage: number;
+    pageSize: number;
+    totalPages: number;
+  };
+  totalCount: number;
+  paginationInfo?: PaginationInfo;
+  sortFields?: {
+    default: string;
+    options: Array<{
+      label: string;
+      value: string;
+    }>;
+  };
+}
+```
+
+### StoreConfigModel
+
+The `StoreConfigModel` object is returned by the following functions: [`getStoreConfig`](#getstoreconfig).
+
+```ts
+interface StoreConfigModel {
+  quoteSummaryDisplayTotal: number;
+  quoteSummaryMaxItems: number;
+  quoteDisplaySettings: {
+    zeroTax: boolean;
+    subtotal: QuoteDisplayAmount;
+    price: QuoteDisplayAmount;
+    shipping: QuoteDisplayAmount;
+    fullSummary: boolean;
+    grandTotal: boolean;
+  };
+  useConfigurableParentThumbnail: boolean;
+  quoteMinimumAmount: number | null;
+  quoteMinimumAmountMessage: string | null;
+}
+```

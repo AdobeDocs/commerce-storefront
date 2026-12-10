@@ -143,6 +143,126 @@
       "errors": []
     },
     {
+      "page": "dropins-b2b/quote-management/containers/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/items-quoted-template.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/items-quoted.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/manage-negotiable-quote-template.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/manage-negotiable-quote.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/order-summary-line.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/order-summary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quote-comments-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quote-history-log.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quote-summary-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quote-template-comments-list.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quote-template-history-log.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quote-templates-list-table.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/quotes-list-table.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/request-negotiable-quote-form.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/containers/shipping-address-display.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/dictionary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/functions.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/initialization.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/quick-start.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins-b2b/quote-management/styles.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/cart/containers/cart-summary-grid.mdx",
       "pass": true,
       "errors": []
