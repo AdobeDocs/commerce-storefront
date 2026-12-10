@@ -1,0 +1,45 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+graph LR
+  Dropin["<b>Drop-in</b><br/>installed abstraction"]
+  SDK["<b>Shared SDK</b><br/>@dropins/tools"]
+
+  subgraph parts["Parts you can reuse"]
+    direction TB
+    subgraph Containers["Containers"]
+      Slots("Slots")
+    end
+    Functions("API functions")
+    Events("Events")
+    Components("SDK components")
+  end
+
+  Block["<b>Your custom<br/>commerce block</b>"]
+  Feature["<b>New storefront feature</b><br/>Product Compare"]
+
+  Dropin --> Containers
+  Dropin --> Functions
+  Dropin --> Events
+  SDK --> Components
+
+  Containers --> Block
+  Functions --> Block
+  Events --> Block
+  Components --> Block
+
+  Block -->|ships as| Feature
+
+  style Dropin fill:#bbf7d0,stroke:#16a34a,stroke-width:3px
+  style SDK fill:#bbf7d0,stroke:#16a34a,stroke-width:3px
+  style Containers fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style Slots fill:#f0fdf4,stroke:#16a34a,stroke-width:2px
+  style Functions fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style Events fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style Components fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style Block fill:#334155,stroke:#1e293b,stroke-width:3px,color:#ffffff
+  style Feature fill:#fef3c7,stroke:#d97706,stroke-width:2px
+
+  linkStyle 0,1,2,3 stroke:#16a34a,stroke-width:2px
+  linkStyle 4,5,6,7 stroke:#94a3b8,stroke-width:2px
+  linkStyle 8 stroke:#d97706,stroke-width:3px
+

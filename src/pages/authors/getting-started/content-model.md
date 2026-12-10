@@ -26,7 +26,7 @@ Your authoring work uses the blocks and layout options that a page designer prov
 | Page Designer  | Builds and modifies content blocks and Commerce blocks, including styling, spacing, and behavior across devices. Can also connect an existing drop-in to a new Commerce block.                     | HTML, CSS, JavaScript, Git, and Edge Delivery Services component design |
 | Developer      | Adds and customizes drop-ins, the packages that power shopping features such as cart, checkout, and product details. Also changes shopping behavior and helps connect your storefront to Commerce. | JavaScript and Git                                                      |
 
-See [Author and developer tasks](./author-and-developer-tasks.md) for which role handles each change. The [Blocks Reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/) lists existing blocks your page designer can extend, and [Create commerce blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/create-commerce-blocks/) explains how to build a new one.
+See [Author and developer tasks](./author-and-developer-tasks.md) for which role handles each change. The [Blocks Reference](../../developers/blocks/index.md) lists existing blocks your page designer can extend, and [Create commerce blocks](../../developers/blocks/create-commerce-blocks.md) explains how to build a new one.
 
 ## How the roles work together
 

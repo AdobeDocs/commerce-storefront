@@ -38,6 +38,36 @@
       "errors": []
     },
     {
+      "page": "blocks/arrange-block-layouts.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "blocks/blocks-and-dropins.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "blocks/build-custom-features.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "blocks/create-commerce-blocks.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "blocks/customize-blocks.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "blocks/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "boilerplate/index.mdx",
       "pass": true,
       "errors": []

@@ -13,7 +13,7 @@ You can build on the drop-ins Adobe provides in more than one way, and the path 
 
 ### Don't need a drop-in at all?
 
-If the feature doesn't fit inside any single drop-in container, you can combine an existing drop-in's API function, shared SDK components, and the event bus in a plain block instead. See [Build custom features](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/build-custom-features/).
+If the feature doesn't fit inside any single drop-in container, you can combine an existing drop-in's API function, shared SDK components, and the event bus in a plain block instead. See [Build custom features](../blocks/build-custom-features.md).
 
 ## Choose your approach
 
@@ -103,7 +103,7 @@ The drop-in SDK is in early access, with limited third-party support. Before you
 
 ### Need new UI without a new drop-in?
 
-If existing drop-ins don't cover a feature but you don't want to own a whole new drop-in package, see [Build custom features](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/build-custom-features/) — a lighter-weight pattern that combines an existing drop-in's API function, shared SDK components, and the event bus inside a custom commerce block.
+If existing drop-ins don't cover a feature but you don't want to own a whole new drop-in package, see [Build custom features](../blocks/build-custom-features.md) — a lighter-weight pattern that combines an existing drop-in's API function, shared SDK components, and the event bus inside a custom commerce block.
 
 ## Boundaries and limitations
 

@@ -36,7 +36,7 @@ The skills work together throughout the development process. Your agent uses the
 
 ### Drop-in API accuracy
 
-Four of these skills—**researcher**, **drop-in developer**, **project manager**, and **tester**—use the AI tools for drop-ins to verify slots, events, API functions, and configuration against your project's source code rather than published documentation. Without the [AI tools for drop-ins](./dropins-ai-tools.md) installed, most verification falls back to local TypeScript definitions. For details about the underlying APIs, see the [Blocks reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/) and [Drop-in components](../dropins/index.md).
+Four of these skills—**researcher**, **drop-in developer**, **project manager**, and **tester**—use the AI tools for drop-ins to verify slots, events, API functions, and configuration against your project's source code rather than published documentation. Without the [AI tools for drop-ins](./dropins-ai-tools.md) installed, most verification falls back to local TypeScript definitions. For details about the underlying APIs, see the [Blocks reference](../blocks/index.md) and [Drop-in components](../dropins/index.md).
 
 Adding the AI tools for drop-ins or [Wayfinder](./wayfinder.md) does not automatically integrate them into this workflow. To learn how these integrations interact with Boilerplate skills, see **Add coordination instructions** in [Install the integrations](../getting-started/ai.md#installation-steps), which explains the precedence rules.
 

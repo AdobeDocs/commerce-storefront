@@ -59,7 +59,7 @@ Your project's Commerce blocks, initializers, and styles use the drop-ins and St
 - **Initializers:** Set up each drop-in, including its API endpoint and labels, for example in `scripts/initializers/cart.js`.
 - **Styles:** Define design tokens that drop-ins also use, such as `--color-brand-500` in `styles/styles.css`.
 
-[Blocks and drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/blocks-and-dropins/) shows how these files connect.
+[Blocks and drop-ins](./blocks/blocks-and-dropins.md) shows how these files connect.
 
 ## Create a new storefront
 

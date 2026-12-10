@@ -70,19 +70,19 @@ Each drop-in exposes several layers of customization. Most projects need only th
 
 The table below shows every approach with links to the details.
 
-| Approach                                                                                                               | Description                                                                                                                                       |
-| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Design tokens](./styling/branding.md)                                                                                 | Override Adobe Commerce design tokens (colors, typography, spacing, shapes) for quick, global brand changes.                                      |
-| [CSS classes](./styling/index.md)                                                                                      | Override or add CSS classes to restyle specific areas of a drop-in beyond what tokens provide.                                                    |
-| [Slots](./slots.md)                                                                                                    | Use built-in extension points to add or replace UI and behavior in drop-in components.                                                            |
-| [Arrange block layouts](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/arrange-block-layouts/) | Configure where drop-in containers appear on the page via HTML fragments and block layout.                                                        |
-| [Content enrichment](../../authors/customization/enrichment.md)                                                        | Add content above or below commerce blocks by product SKU, category, and the physical position on the page.                                       |
-| [Localization](./localization/labeling.md)                                                                             | Use the placeholder system to override default drop-in text and support multiple languages.                                                       |
-| [Dictionaries](./localization/dictionaries.md)                                                                         | Customize drop-in dictionaries (deep-merge) for localization, branding, and multi-language support.                                               |
-| [Localizing links](./localization/linking.md)                                                                          | Manage localized internal links in the boilerplate so users stay within their chosen locale.                                                      |
-| [Extend a drop-in](./extending.md)                                                                                     | Add new features and Commerce API integrations to existing drop-ins (for example, gift messages in checkout).                                     |
-| [Build custom features](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/build-custom-features/) | Build a storefront feature inside a custom commerce block by composing an existing drop-in's data and components, without creating a new drop-in. |
-| [Extension options](./extend-or-create.md)                                                                             | Decide when to extend an existing drop-in, substitute with a third-party solution, or create a new one.                                           |
+| Approach                                                        | Description                                                                                                                                       |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Design tokens](./styling/branding.md)                          | Override Adobe Commerce design tokens (colors, typography, spacing, shapes) for quick, global brand changes.                                      |
+| [CSS classes](./styling/index.md)                               | Override or add CSS classes to restyle specific areas of a drop-in beyond what tokens provide.                                                    |
+| [Slots](./slots.md)                                             | Use built-in extension points to add or replace UI and behavior in drop-in components.                                                            |
+| [Arrange block layouts](../blocks/arrange-block-layouts.md)     | Configure where drop-in containers appear on the page via HTML fragments and block layout.                                                        |
+| [Content enrichment](../../authors/customization/enrichment.md) | Add content above or below commerce blocks by product SKU, category, and the physical position on the page.                                       |
+| [Localization](./localization/labeling.md)                      | Use the placeholder system to override default drop-in text and support multiple languages.                                                       |
+| [Dictionaries](./localization/dictionaries.md)                  | Customize drop-in dictionaries (deep-merge) for localization, branding, and multi-language support.                                               |
+| [Localizing links](./localization/linking.md)                   | Manage localized internal links in the boilerplate so users stay within their chosen locale.                                                      |
+| [Extend a drop-in](./extending.md)                              | Add new features and Commerce API integrations to existing drop-ins (for example, gift messages in checkout).                                     |
+| [Build custom features](../blocks/build-custom-features.md)     | Build a storefront feature inside a custom commerce block by composing an existing drop-in's data and components, without creating a new drop-in. |
+| [Extension options](./extend-or-create.md)                      | Decide when to extend an existing drop-in, substitute with a third-party solution, or create a new one.                                           |
 
 ## What's next
 

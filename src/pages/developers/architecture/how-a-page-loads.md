@@ -18,7 +18,7 @@ Six stages from document to data: the author creates a document, Edge Delivery S
 
 3. The shopper's browser requests and loads that HTML.
 
-4. The block decorator runs for each block on the page. A block decorator is the JavaScript file in your repository for that block, for example, `blocks/commerce-cart/commerce-cart.js`. Edge Delivery Services finds each block's `div` in the HTML, loads the matching file from your repository, and runs its default export, which imports the drop-in's initializer and then mounts the shopper-facing UI. See [How blocks connect to drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/blocks-and-dropins/#how-blocks-connect-to-drop-ins) for the full three-step sequence.
+4. The block decorator runs for each block on the page. A block decorator is the JavaScript file in your repository for that block, for example, `blocks/commerce-cart/commerce-cart.js`. Edge Delivery Services finds each block's `div` in the HTML, loads the matching file from your repository, and runs its default export, which imports the drop-in's initializer and then mounts the shopper-facing UI. See [How blocks connect to drop-ins](../blocks/blocks-and-dropins.md#how-blocks-connect-to-drop-ins) for the full three-step sequence.
 
 5. The drop-in component renders the shopper-facing UI — the cart, checkout form, product detail page, or whichever Commerce experience that block delivers.
 

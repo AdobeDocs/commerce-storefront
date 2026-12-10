@@ -1,0 +1,24 @@
+
+%%{init: {'flowchart': {'curve': 'basis'}}}%%
+graph LR
+T1["Row 1<br/><b>Commerce Cart</b>"]
+T2["Row 2<br/>custom-option | premium"]
+
+subgraph blockDiv["<strong>div.commerce-cart</strong><br/>data-block-name"]
+  subgraph rowDiv["row div"]
+    direction LR
+    C1["cell div<br/>custom-option"]
+    C2["cell div<br/>premium"]
+  end
+end
+
+T1 -.->|"names"| blockDiv
+T2 ==>|"becomes"| rowDiv
+
+style T1 fill:#FEF3E2,stroke:#E8A33D,stroke-width:1.5px
+style T2 fill:#E3F2FD,stroke:#4C9AD4,stroke-width:1.5px
+style blockDiv fill:#FFFDF8,stroke:#E8A33D,stroke-width:1.5px
+style rowDiv fill:#F1F8F2,stroke:#5CB85C,stroke-width:1.5px
+style C1 fill:#ffffff,stroke:#5CB85C,stroke-width:1px
+style C2 fill:#ffffff,stroke:#5CB85C,stroke-width:1px
+

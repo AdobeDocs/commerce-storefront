@@ -17,7 +17,7 @@ One drop-in package exports several containers, each covering one piece of that 
 
 ## Containers compared to SDK components
 
-A container is not the same as a shared SDK component like `Button`, `Image`, or `PriceRange` from `@dropins/tools/components.js`. Those components are presentation-only: they render UI but hold no Commerce data or state of their own. Internally, a container is typically built from several of them. Use a container for a complete, drop-in-provided feature with less code to write and maintain. Use SDK components directly when you're composing a custom block. See [Build custom features](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/build-custom-features/) for that pattern.
+A container is not the same as a shared SDK component like `Button`, `Image`, or `PriceRange` from `@dropins/tools/components.js`. Those components are presentation-only: they render UI but hold no Commerce data or state of their own. Internally, a container is typically built from several of them. Use a container for a complete, drop-in-provided feature with less code to write and maintain. Use SDK components directly when you're composing a custom block. See [Build custom features](../blocks/build-custom-features.md) for that pattern.
 
 ## How containers reach the page
 
@@ -27,13 +27,13 @@ A commerce block mounts a container the same way regardless of which drop-in it 
 
 A commerce block imports a container and that drop-in's render provider from the same npm package, then mounts the container into the block's DOM.
 
-The block's `decorate()` function imports the container plus the render provider from that drop-in's own `render.js`, then calls `provider.render(Container, props)(block)` to mount it. [Connect a drop-in](./quick-start.md) walks through that three-line pattern in full, and [Blocks and drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/blocks-and-dropins/) shows it in a complete block file.
+The block's `decorate()` function imports the container plus the render provider from that drop-in's own `render.js`, then calls `provider.render(Container, props)(block)` to mount it. [Connect a drop-in](./quick-start.md) walks through that three-line pattern in full, and [Blocks and drop-ins](../blocks/blocks-and-dropins.md) shows it in a complete block file.
 
 <InlineAlert slots="heading, text1" variant="info" />
 
 ### Each drop-in exports its own render provider
 
-The render provider a container uses comes from that drop-in's own package (`@dropins/storefront-*/render.js`), not from `@dropins/tools/components.js`. If you're rendering shared SDK components instead of a container, you import `provider.render()` from `@dropins/tools/components.js`. See [Build custom features](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/build-custom-features/).
+The render provider a container uses comes from that drop-in's own package (`@dropins/storefront-*/render.js`), not from `@dropins/tools/components.js`. If you're rendering shared SDK components instead of a container, you import `provider.render()` from `@dropins/tools/components.js`. See [Build custom features](../blocks/build-custom-features.md).
 
 ## What you can customize
 
