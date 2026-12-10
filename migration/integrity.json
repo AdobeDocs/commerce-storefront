@@ -2163,6 +2163,36 @@
       "errors": []
     },
     {
+      "page": "sdk/design/base.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/design/colors.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/design/grid.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/design/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/design/shapes.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/design/spacing.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "sdk/design/typography.mdx",
       "pass": true,
       "errors": []
