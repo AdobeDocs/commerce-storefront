@@ -33,9 +33,9 @@ Because the feature spans several drop-ins, each piece lives with the drop-in it
 - Customer preference control (`commerce-seller-assisted-buying-settings`) — [User Account — SellerAssistedBuyingSettings container](./containers/seller-assisted-buying-settings.md)
 - Administrator activity log (`commerce-seller-assisted-buying-activity`) — [User Account — SellerAssistedBuyingActivity container](./containers/seller-assisted-buying-activity.md)
 - Order label in the orders list — [User Account — OrdersList container](./containers/orders-list.md#administrator-assisted-orders)
-- Order label on the order status page — [Order — OrderStatus container](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/order/containers/order-status/#administrator-assisted-orders)
+- Order label on the order status page — [Order — OrderStatus container](../order/containers/order-status.md#administrator-assisted-orders)
 - Functions and data models — [User Account — Functions](./functions.md#getadminassistanceactions)
-- Text and labels — [User Account — Dictionary](./dictionary.md#seller-assisted-buying-keys) and [Order — Dictionary](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/order/dictionary/)
+- Text and labels — [User Account — Dictionary](./dictionary.md#seller-assisted-buying-keys) and [Order — Dictionary](../order/dictionary.md)
 - CSS classes — [User Account — Styles](./styles.md)
 
 ## Session banner
