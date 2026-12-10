@@ -145,6 +145,6 @@ For the recommended next learning exercise, practice planning and reviewing a st
 
 ## More help on this topic
 
-- [Customize blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/customize-blocks/) explains where to make broader styling and behavior changes.
+- [Customize blocks](../blocks/customize-blocks.md) explains where to make broader styling and behavior changes.
 - [Default storefront stylesheet](https://github.com/hlxsites/aem-boilerplate-commerce/blob/main/styles/styles.css)
   shows the current token definitions and their uses.

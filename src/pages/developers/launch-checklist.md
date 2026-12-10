@@ -24,7 +24,7 @@ If your launch includes Adobe Commerce on Cloud, Adobe Commerce Optimizer, and a
 - [ ] Confirm that a favicon is configured and served correctly.
 - [ ] If your content lives in SharePoint, set up dedicated SharePoint access so only the right people can edit it.
 - [ ] Confirm that all drop-ins you use (cart, checkout, product detail page, product listing page, sign-in, account) are customized and tested. See the [Drop-ins introduction](./dropins/index.md).
-- [ ] Confirm that storefront branding matches your CSS design tokens, typography, and colors. See [Customize blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/customize-blocks/).
+- [ ] Confirm that storefront branding matches your CSS design tokens, typography, and colors. See [Customize blocks](./blocks/customize-blocks.md).
 
 ### Consent and privacy
 

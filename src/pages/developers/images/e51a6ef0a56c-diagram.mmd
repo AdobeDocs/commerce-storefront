@@ -1,0 +1,50 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+graph LR
+  subgraph getdata["<b>Get Data</b>"]
+    API("Drop-in API function<br/>(preferred)")
+    GraphQL("Your own GraphQL query<br/>(fallback)")
+  end
+  subgraph renderui["<b>Render UI</b>"]
+    Components("SDK component<br/>(preferred)")
+    Markup("Your own markup<br/>(fallback)")
+  end
+  BlockA("<b>Your Block</b>")
+  subgraph coordinate["<b>Coordinate Blocks</b>"]
+    EventBus(Event bus)
+    BlockB(Another Block)
+  end
+
+  API -->|shaped data| BlockA
+  GraphQL -.->|raw data| BlockA
+  Components -->|rendered UI| BlockA
+  Markup -.->|custom UI| BlockA
+  BlockA e4@-->|"events.emit()"| EventBus
+  EventBus e5@-->|"events.on()"| BlockB
+  BlockB e6@-->|"events.emit()"| EventBus
+  EventBus e7@-->|"events.on()"| BlockA
+  e4@{ animate: true }
+  e5@{ animate: true }
+  e6@{ animate: true }
+  e7@{ animate: true }
+
+  subgraph legend["Legend"]
+    direction TB
+    LegendProvided["Storefront provides"] ~~~ LegendYou["You write (fallback)"]
+  end
+  BlockB ~~~ legend
+
+  style API fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style GraphQL fill:#dbeafe,stroke:#3b82f6,stroke-width:2px,stroke-dasharray:5 5
+  style Components fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style Markup fill:#dbeafe,stroke:#3b82f6,stroke-width:2px,stroke-dasharray:5 5
+  style EventBus fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style BlockA fill:#334155,stroke:#1e293b,stroke-width:3px,color:#ffffff
+  style BlockB fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px
+  style LegendProvided fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+  style LegendYou fill:#dbeafe,stroke:#3b82f6,stroke-width:2px,stroke-dasharray:5 5
+
+  linkStyle 0,2 stroke:#16a34a,stroke-width:3px,color:#16a34a
+  linkStyle 1,3 stroke:#94a3b8,stroke-width:3px,stroke-dasharray:8 5
+  linkStyle 4,5,6,7 stroke:#64748b,stroke-width:2px
+

@@ -45,18 +45,18 @@ aem-boilerplate-commerce/
 └── package.json            # dependencies, scripts, and drop-in install hooks
 ```
 
-| Directory                                                                           | Purpose                                                                                                                                                                                                                                                              |
-| ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [blocks/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/blocks/)   | Contains Commerce blocks and content blocks, such as header, footer, and cards.                                                                                                                                                                                      |
-| [scripts/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/scripts/) | Contains the AEM/Edge Delivery runtime, drop-in initializers, and Commerce utilities. See [Files to keep unchanged](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/customize-blocks/#files-to-keep-unchanged) before you edit anything here. |
-| [styles/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/styles/)   | Contains global styles, lazy-loaded styles, and font-face declarations.                                                                                                                                                                                              |
-| [fonts/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/fonts/)     | Contains the self-hosted font files the storefront ships by default.                                                                                                                                                                                                 |
-| [icons/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/icons/)     | Contains the SVG icons blocks use, such as cart and chevron icons.                                                                                                                                                                                                   |
-| [models/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/models/)   | Contains per-block authoring model definitions.                                                                                                                                                                                                                      |
-| [tools/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/tools/)     | Contains the product detail page (PDP) metadata tool.                                                                                                                                                                                                                |
-| [cypress/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/cypress/) | Contains the boilerplate's end-to-end test suite.                                                                                                                                                                                                                    |
+| Directory                                                                           | Purpose                                                                                                                                                                                                   |
+| ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [blocks/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/blocks/)   | Contains Commerce blocks and content blocks, such as header, footer, and cards.                                                                                                                           |
+| [scripts/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/scripts/) | Contains the AEM/Edge Delivery runtime, drop-in initializers, and Commerce utilities. See [Files to keep unchanged](../blocks/customize-blocks.md#files-to-keep-unchanged) before you edit anything here. |
+| [styles/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/styles/)   | Contains global styles, lazy-loaded styles, and font-face declarations.                                                                                                                                   |
+| [fonts/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/fonts/)     | Contains the self-hosted font files the storefront ships by default.                                                                                                                                      |
+| [icons/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/icons/)     | Contains the SVG icons blocks use, such as cart and chevron icons.                                                                                                                                        |
+| [models/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/models/)   | Contains per-block authoring model definitions.                                                                                                                                                           |
+| [tools/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/tools/)     | Contains the product detail page (PDP) metadata tool.                                                                                                                                                     |
+| [cypress/](https://github.com/hlxsites/aem-boilerplate-commerce/tree/main/cypress/) | Contains the boilerplate's end-to-end test suite.                                                                                                                                                         |
 
-The `demo-config.json` file is a sample, not a live configuration. See [Link your repository to Commerce data](../getting-started/create-storefront.md#link-your-repository-to-commerce-data) to generate your own `config.json`. For `build.mjs` and the rest of the customization layers, see [Where to customize](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/customize-blocks/#where-to-customize) in Customizing blocks.
+The `demo-config.json` file is a sample, not a live configuration. See [Link your repository to Commerce data](../getting-started/create-storefront.md#link-your-repository-to-commerce-data) to generate your own `config.json`. For `build.mjs` and the rest of the customization layers, see [Where to customize](../blocks/customize-blocks.md#where-to-customize) in Customizing blocks.
 
 ### Find your code
 
@@ -69,7 +69,7 @@ Use this table to find where a common task starts in your storefront repository:
 | Change how a drop-in connects to Commerce or which labels it loads | The drop-in's initializer in `scripts/initializers/`, such as `cart.js`                                                                                                                          |
 | Point the storefront to a different Commerce environment           | Your storefront configuration. See [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) before you change it. |
 
-See [How blocks connect to drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/blocks-and-dropins/#how-blocks-connect-to-drop-ins) for an example of cart initialization and rendering.
+See [How blocks connect to drop-ins](../blocks/blocks-and-dropins.md#how-blocks-connect-to-drop-ins) for an example of cart initialization and rendering.
 
 To understand how documents become rendered shopping experiences at runtime, see [How a page loads](../architecture/how-a-page-loads.md) in [Architecture](https://experienceleague.adobe.com/en/tools/commerce-storefront/get-started/architecture/).
 
@@ -116,7 +116,7 @@ After `npm install`, `package.json` resolves many dependencies. Use this table w
 
 ## Customizing your storefront
 
-Styles, blocks, drop-ins, Commerce wiring, and third-party scripts each live in their own layer of the boilerplate. See [Customize blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/customize-blocks/) for which files and layers to change, which to leave alone, and when to isolate your changes in new files.
+Styles, blocks, drop-ins, Commerce wiring, and third-party scripts each live in their own layer of the boilerplate. See [Customize blocks](../blocks/customize-blocks.md) for which files and layers to change, which to leave alone, and when to isolate your changes in new files.
 
 ## Deploying your storefront
 

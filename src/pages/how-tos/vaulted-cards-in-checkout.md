@@ -24,7 +24,7 @@ By the end of this how-to, you'll have updated the `commerce-checkout` block so 
 Before you begin, make sure you have:
 
 - A working [Commerce storefront](../developers/getting-started/create-storefront.md) on Edge Delivery Services
-- Familiarity with [customizing blocks](https://experienceleague.adobe.com/en/tools/commerce-storefront/blocks/customize-blocks/) in your code repository
+- Familiarity with [customizing blocks](../developers/blocks/customize-blocks.md) in your code repository
 - Completed the onboarding steps described in [Payment Services installation](../api-reference/dropins/payment-services/installation.md)
 - [@dropins/storefront-checkout](https://www.npmjs.com/package/@dropins/storefront-checkout) at version [3.5.0](https://www.npmjs.com/package/@dropins/storefront-checkout/v/3.5.0) or higher in `package.json`
 - [@dropins/storefront-payment-services](https://www.npmjs.com/package/@dropins/storefront-payment-services) at version [4.3.0](https://www.npmjs.com/package/@dropins/storefront-payment-services/v/4.3.0) or higher in `package.json`
