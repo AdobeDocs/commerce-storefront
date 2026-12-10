@@ -31,7 +31,7 @@ QuickOrderCsvUpload container with file upload and sample CSV download
 
 ## Validation errors
 
-The container displays specific messages for: invalid file type, empty file, missing or extra columns, max rows exceeded, invalid quantity, SKU required, no valid data rows, and parse/read failures. See [Quick Order Dictionary](../dictionary.md) for `CsvFileInput.uploadCSVErrors` keys and [Dictionary customization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+The container displays specific messages for: invalid file type, empty file, missing or extra columns, max rows exceeded, invalid quantity, SKU required, no valid data rows, and parse/read failures. See [Quick Order Dictionary](../dictionary.md) for `CsvFileInput.uploadCSVErrors` keys and [Dictionary customization](../../../../developers/dropins/localization/dictionaries.md).
 
 ## Behavior
 

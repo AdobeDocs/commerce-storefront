@@ -1,0 +1,20 @@
+
+%%{init: {'theme':'base', 'themeVariables': { 'edgeLabelBackground':'#ffffff'}}}%%
+flowchart LR
+  pkg["Drop-in package<br/><small>@dropins/storefront-cart</small>"]
+  container["Container<br/><small>CartSummaryList</small>"]
+  provider["Render provider<br/><small>provider.render() from the same package</small>"]
+  block["commerce block<br/><small>blocks/commerce-cart/commerce-cart.js</small>"]
+  dom["Mounted UI<br/><small>Rendered into the block's DOM</small>"]
+
+  pkg -->|exports| container
+  pkg -->|exports| provider
+  container --> block
+  provider --> block
+  block -->|renders into| dom
+
+  style container fill:#dbeafe,stroke:#1d4ed8,stroke-width:4px
+  style pkg fill:#f1f5f9,stroke:#475569,stroke-width:2px
+  style provider fill:#f1f5f9,stroke:#475569,stroke-width:2px
+  style dom fill:#fffbeb,stroke:#d97706,stroke-width:1px
+

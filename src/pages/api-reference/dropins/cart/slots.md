@@ -5,7 +5,7 @@ description: Customize UI sections in the Cart drop-in using slots.
 
 # Cart Slots
 
-The Cart drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. For default properties available to all slots, see [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
+The Cart drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. For default properties available to all slots, see [Extending drop-in components](../../../developers/dropins/extending.md).
 
 <InlineAlert slots="heading, text1" variant="info" />
 

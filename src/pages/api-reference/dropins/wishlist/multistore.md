@@ -116,7 +116,7 @@ For the SCP versions listed above, wishlist item visibility is scoped by website
 
 Wishlist links must include the store view path prefix so that customers stay inside their store view when navigating. The Commerce Boilerplate handles this automatically with `decorateLinks`, which prepends the current root path to internal links—for example, `/wishlist` becomes `/fr/wishlist` on French pages.
 
-If you render wishlist links outside of decorated content, prefix them with the active root path yourself. For details, see [Localizing links](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/linking/).
+If you render wishlist links outside of decorated content, prefix them with the active root path yourself. For details, see [Localizing links](../../../developers/dropins/localization/linking.md).
 
 ## Verify your setup
 
@@ -145,5 +145,5 @@ Use this checklist to confirm that multistore wishlist behavior works end to end
 - [Wishlist functions](./functions.md) - Guest and authenticated storage behavior, and wishlist merging
 - [Multistore setup](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/multistore-setup/) - End-to-end multistore storefront configuration
 - [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/) - `config.json` and header reference
-- [Localizing links](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/linking/) - Keeping navigation inside the active store view
+- [Localizing links](../../../developers/dropins/localization/linking.md) - Keeping navigation inside the active store view
 - [Store view configuration](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views) - Adobe Commerce Admin guide

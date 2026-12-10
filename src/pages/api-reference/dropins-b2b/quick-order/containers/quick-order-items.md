@@ -38,7 +38,7 @@ The `ProductOptions` slot is required to support configurable products. Without 
 
 ## Slots
 
-This container exposes slots for price display, product options (configurables), the add-to-cart button, and search UI. See [Quick Order Slots](../slots.md#quickorderitems-slots) and [Extending drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
+This container exposes slots for price display, product options (configurables), the add-to-cart button, and search UI. See [Quick Order Slots](../slots.md#quickorderitems-slots) and [Extending drop-ins](../../../../developers/dropins/extending.md).
 
 ## Usage
 

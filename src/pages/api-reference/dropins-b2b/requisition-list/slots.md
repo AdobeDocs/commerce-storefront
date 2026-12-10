@@ -5,7 +5,7 @@ description: Customize UI sections in the Requisition List drop-in using slots.
 
 # Requisition List Slots
 
-The Requisition List drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. For default properties available to all slots, see [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
+The Requisition List drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. For default properties available to all slots, see [Extending drop-in components](../../../developers/dropins/extending.md).
 
 | Container                                           | Slots    |
 | --------------------------------------------------- | -------- |

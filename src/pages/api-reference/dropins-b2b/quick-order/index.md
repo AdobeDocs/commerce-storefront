@@ -43,11 +43,11 @@ The following table provides an overview of the Adobe Commerce features that the
 
 ## Section topics
 
-- **[Quick Start](./quick-start.md)** — Package details, import paths, and block example. New to drop-ins? See [Connect a drop-in](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/quick-start/).
+- **[Quick Start](./quick-start.md)** — Package details, import paths, and block example. New to drop-ins? See [Connect a drop-in](../../../developers/dropins/quick-start.md).
 - **[Initialization](./initialization.md)** — Configure the initializer with language definitions and store config (`quickOrderActive`).
 - **[Containers](./containers/index.md)** — **QuickOrderCsvUpload**, **QuickOrderItems**, **QuickOrderMultipleSku** (Quick Order page); **QuickOrderVariantsGrid** (Grid Ordering on PDP). Covers container configuration and how the containers work together.
 - **[Functions](./functions.md)** — API functions (for example, `getStoreConfig`) for store configuration.
 - **[Events](./events.md)** — Event bus usage: `quick-order/add-items`, `quick-order/loading`, `quick-order/add-to-cart`, `quick-order/add-to-cart-error`, `cart/product/added`. See [Event bus reference](../../sdk/reference/events.md).
-- **[Slots](./slots.md)** — Customize `ProductPrice`, `ProductOptions`, `AddAllToCartButton`, and search slots. See [Extending drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
-- **[Dictionary](./dictionary.md)** — i18n keys for labels and messages. See [Dictionary customization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+- **[Slots](./slots.md)** — Customize `ProductPrice`, `ProductOptions`, `AddAllToCartButton`, and search slots. See [Extending drop-ins](../../../developers/dropins/extending.md).
+- **[Dictionary](./dictionary.md)** — i18n keys for labels and messages. See [Dictionary customization](../../../developers/dropins/localization/dictionaries.md).
 - **[Styles](./styles.md)** — CSS classes for the block and containers. See [Styling](../../../developers/dropins/styling/index.md).

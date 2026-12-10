@@ -69,4 +69,4 @@ On a small team, one person may perform two roles. Name the role you need on a t
 
 For why this split exists, and how layout options get built before a content author can pick them, see [How a page comes together](./content-model.md).
 
-For developer-facing vocabulary (containers, slots, events), see [Introduction to drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/introduction/).
+For developer-facing vocabulary (containers, slots, events), see [Introduction to drop-in components](../../developers/dropins/index.md).

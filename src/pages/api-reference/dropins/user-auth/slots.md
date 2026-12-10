@@ -7,7 +7,7 @@ description: Customize UI sections in the User Auth drop-in using slots. Replace
 
 # User Auth Slots
 
-The User Auth drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. Slot render functions receive a context object (for example, `DefaultSlotContext`, `ResetPasswordSlotContext`) with properties such as `isLoading`, `isSuccessful`, and where relevant `passwordError`. For default properties available to all slots, see [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/).
+The User Auth drop-in exposes slots for customizing specific UI sections. Use slots to replace or extend container components. Slot render functions receive a context object (for example, `DefaultSlotContext`, `ResetPasswordSlotContext`) with properties such as `isLoading`, `isSuccessful`, and where relevant `passwordError`. For default properties available to all slots, see [Extending drop-in components](../../../developers/dropins/extending.md).
 
 <InlineAlert slots="heading, text1" variant="info" />
 

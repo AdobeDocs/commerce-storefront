@@ -37,7 +37,7 @@ await initialize({
 });
 ```
 
-You only need to include the keys you want to change. For multi-language support and advanced patterns, see the [Dictionary customization guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+You only need to include the keys you want to change. For multi-language support and advanced patterns, see the [Dictionary customization guide](../../../developers/dropins/localization/dictionaries.md).
 
 ## Customizing form field labels and placeholders
 
