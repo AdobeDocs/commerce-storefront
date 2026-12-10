@@ -56,7 +56,7 @@ June 10, 2026
 
 **New features**
 
-- **Requisition list sharing**: B2B users can now share requisition lists with colleagues directly from the storefront. New [`ShareRequisitionListContent`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/requisition-list/containers/share-requisition-list-content/) and [`SharedRequisitionList`](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/requisition-list/containers/shared-requisition-list/) containers let users share lists by email or by copying a shareable link. Recipients can view and import shared lists. New APIs: `shareRequisitionListByEmail`, `shareRequisitionListByToken`, `getSharedRequisitionList`, `importSharedRequisitionList`, and `getCompanyUsers` ([#1268](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1268)).
+- **Requisition list sharing**: B2B users can now share requisition lists with colleagues directly from the storefront. New [`ShareRequisitionListContent`](../../api-reference/dropins-b2b/requisition-list/containers/share-requisition-list-content.md) and [`SharedRequisitionList`](../../api-reference/dropins-b2b/requisition-list/containers/shared-requisition-list.md) containers let users share lists by email or by copying a shareable link. Recipients can view and import shared lists. New APIs: `shareRequisitionListByEmail`, `shareRequisitionListByToken`, `getSharedRequisitionList`, `importSharedRequisitionList`, and `getCompanyUsers` ([#1268](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1268)).
 
 **Infrastructure**
 
@@ -81,7 +81,7 @@ March 24, 2026
 
 The Requisition List drop-in has been updated with the following changes:
 
-- **API catalog replaced with props** - The drop-in no longer calls API catalog functions directly. Product data is now provided via props injected from the integration layer. See [RequisitionListView](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/requisition-list/containers/requisition-list-view/) for required `getProductData` and `enrichConfigurableProducts` setup.
+- **API catalog replaced with props** - The drop-in no longer calls API catalog functions directly. Product data is now provided via props injected from the integration layer. See [RequisitionListView](../../api-reference/dropins-b2b/requisition-list/containers/requisition-list-view.md) for required `getProductData` and `enrichConfigurableProducts` setup.
 - **Requisition list selector disabled state** - The requisition list selector now correctly respects the disabled state in Storybook and at runtime.
 - **Boilerplate integration** - The drop-in is integrated into the March 2026 B2B suite ([#1156](https://github.com/hlxsites/aem-boilerplate-commerce/pull/1156)).
 
