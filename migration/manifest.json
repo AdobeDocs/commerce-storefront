@@ -101,6 +101,17 @@
       "assetHashes": {}
     },
     {
+      "page": "dropins-b2b/index.mdx",
+      "url": "/dropins-b2b/",
+      "devsite": "api-reference/dropins-b2b/index.md",
+      "sha": "95b6a1c327ae0926216a37b51796693ba5366aa6",
+      "sourceHash": "2ae7834082691a136bf7519eefa989ab3a0b3a694880d5adc044e54eec36b91d",
+      "outputHash": "026653f65c1921553c72af2e9215528609b177f9234f8fde60ac503b03155caf",
+      "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
       "page": "dropins/cart/containers/cart-summary-grid.mdx",
       "url": "/dropins/cart/containers/cart-summary-grid/",
       "devsite": "api-reference/dropins/cart/containers/cart-summary-grid.md",

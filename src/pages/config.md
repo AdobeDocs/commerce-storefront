@@ -441,7 +441,7 @@
             - [WishlistAlert](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/containers/wishlist-alert/)
             - [WishlistItem](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/containers/wishlist-item/)
             - [WishlistToggle](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/wishlist/containers/wishlist-toggle/)
-      - [B2B Drop-Ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/)
+      - [B2B Drop-Ins](api-reference/dropins-b2b/index.md)
         - [Company Management](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/company-management/)
           - [Company Address Book](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/company-management/company-address-book/)
           - [Quick Start](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/company-management/quick-start/)
