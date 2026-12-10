@@ -2,13 +2,42 @@
   "version": 1,
   "pages": [
     {
+      "page": "ai/boilerplate-skills.mdx",
+      "url": "/ai/boilerplate-skills/",
+      "devsite": "developers/ai-tools/boilerplate-skills.md",
+      "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
+      "sourceHash": "4e84096e164cfaa42f2b5017ca3852780c3e45f4dbd3379338296b314843d571",
+      "outputHash": "2e6c0701b8a352d8b73848ef640068b22fecfaa7d0878751cea53f7c5f21eeb3",
+      "components": [],
+      "assets": [
+        "developers/images/2d37cce40063-aio-cli-commerce-skills-select.png"
+      ],
+      "assetHashes": {
+        "developers/images/2d37cce40063-aio-cli-commerce-skills-select.png": "2d37cce40063eaa79dd824d685a3b2632e9ce59b78be3d2afc9849f603b771b4"
+      }
+    },
+    {
       "page": "ai/develop-with-ai.mdx",
       "url": "/ai/develop-with-ai/",
       "devsite": "developers/getting-started/develop-with-ai.md",
       "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
       "sourceHash": "cef523a48365afb8949854a1d88ecc3ca02c763d7e8385c1bdc2ffd63c668a68",
-      "outputHash": "70759490d054a01cea7cf6729298af8403dadb747e4b26363b86491f794f39c8",
+      "outputHash": "12bc715674627c0d0163e12218b954416857c62f347d8e949fe079660d8653be",
       "components": [],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "ai/dropins-ai-tools.mdx",
+      "url": "/ai/dropins-ai-tools/",
+      "devsite": "developers/ai-tools/dropins-ai-tools.md",
+      "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
+      "sourceHash": "c23960b548a75de8f85f444337ff267bfb015e883265c5e0f18f392ae9098ae1",
+      "outputHash": "1973b7baea94543e525bbb5c560162d79dabb562c4ebe5c942c7ad7c888860ec",
+      "components": [
+        "TabItem",
+        "Tabs"
+      ],
       "assets": [],
       "assetHashes": {}
     },
@@ -18,7 +47,7 @@
       "devsite": "developers/getting-started/ai.md",
       "sha": "a430e525db9e39f2f445433f0c7a841e1a2677b0",
       "sourceHash": "0a476a72f062454f613639c1c786b4e97faf7a8bca96f9b5175a8a1a2e22e234",
-      "outputHash": "2dcf18bd293768c73a4fe344f35655f2893249a2c10da992d66381aa1338053f",
+      "outputHash": "b77213bbc6d37e2879e1b2d559dcefe2fc89a71fa728499aa7c7425e577e11d5",
       "components": [],
       "assets": [],
       "assetHashes": {}
@@ -34,6 +63,17 @@
         "TabItem",
         "Tabs"
       ],
+      "assets": [],
+      "assetHashes": {}
+    },
+    {
+      "page": "ai/wayfinder.mdx",
+      "url": "/ai/wayfinder/",
+      "devsite": "developers/ai-tools/wayfinder.md",
+      "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
+      "sourceHash": "9c4d6d5a2a0d130e26d4561469b919a5476a3b2875a303b9f2c696ff3a41570d",
+      "outputHash": "0107bb18c46df29cfce2ef83bdd91967e4fc927614e0411e2fc1d1b5a662fb53",
+      "components": [],
       "assets": [],
       "assetHashes": {}
     },
@@ -115,7 +155,7 @@
       "devsite": "developers/dropins/extending.md",
       "sha": "11cc6e156b13283550069c9f90fd8dd30319db5a",
       "sourceHash": "3bc880053dc35aa4c03aed3a1559d17faa7f7ce3384e574bd2493841b20e5591",
-      "outputHash": "add4cc7fc683ecb58c4f979c613b1bd2413b02171667f1173d1e848160c58eb8",
+      "outputHash": "24fa5edd63f3cb1d96b3ac6fd87992fd6bcfbee459199cd075634a26fb174eb8",
       "components": [
         "Task",
         "Tasks"
@@ -5337,7 +5377,7 @@
       "devsite": "api-reference/dropins-ai-tools.md",
       "sha": "8cc00aec3e3b80e67ffd5199dce39a3cea85f081",
       "sourceHash": "3c720c207b187ac12ac8d85ad68042d523304021633df0a09995c3d718568d7d",
-      "outputHash": "4eb60f84e77d5a761dc6359924fd0aa845030621f6526166097453f2df921bb3",
+      "outputHash": "54f955bb7e9cf797b5baf38f5dad1edde27fb2deaa0f7a4b619b8dc691be99a7",
       "components": [],
       "assets": [],
       "assetHashes": {}

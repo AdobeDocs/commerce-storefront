@@ -571,4 +571,4 @@ Throughout this how-to, we examined the key steps of integrating a fictitious th
 
 ## Hand your plan to AI
 
-The steps above are a plan an AI coding agent can build from: which drop-in and fragment to extend, what UI to add, and how to wire the new field into an initializer's model transformer. Install [Boilerplate skills](https://experienceleague.adobe.com/en/tools/commerce-storefront/ai/boilerplate-skills/) so your agent follows this project's real conventions — actual fragment names, model transformers, and event payloads — instead of inventing its own.
+The steps above are a plan an AI coding agent can build from: which drop-in and fragment to extend, what UI to add, and how to wire the new field into an initializer's model transformer. Install [Boilerplate skills](../ai-tools/boilerplate-skills.md) so your agent follows this project's real conventions — actual fragment names, model transformers, and event payloads — instead of inventing its own.
