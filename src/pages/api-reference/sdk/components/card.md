@@ -1,0 +1,48 @@
+---
+title: Card
+description: Group related commerce content, media, and actions into a single
+  Card container with primary and secondary variants.
+---
+
+# Card
+
+Use `Card` to group related content, media, and actions into a single container. Pass any content as children, and choose a variant to match the surrounding layout.
+
+![The SDK Card with a title and a short description on a light surface.](../../images/8e670622f60d-card.webp)
+
+## Import
+
+```js
+import { Card } from '@dropins/tools/components.js';
+```
+
+## Props
+
+| Prop       | Type                                       | Req? | Description                                 |
+| ---------- | ------------------------------------------ | ---- | ------------------------------------------- |
+| `children` | `ComponentChildren \| ComponentChildren[]` | Yes  | The content of the card.                    |
+| `variant`  | `'primary' \| 'secondary'`                 | No   | Change the card style. Defaults to primary. |
+
+`Card` also accepts standard `<div>` HTML attributes (for example, `className` and `onClick`).
+
+## Example
+
+Render a card with a heading and a description. Build the children with `h`.
+
+```js
+import { Card, provider } from '@dropins/tools/components.js';
+import { h } from '@dropins/tools/preact.js';
+
+await provider.render(Card, {
+  variant: 'primary',
+  children: [
+    h('h2', {}, 'Title'),
+    h('p', {}, 'A short description of the item, kept to two or three lines.'),
+  ],
+})(document.querySelector('.card'));
+```
+
+## Related
+
+- [Accordion](./accordion.md) — group content into collapsible sections.
+- [Design tokens](../design/index.md) — the colors, spacing, and typography the card uses.
