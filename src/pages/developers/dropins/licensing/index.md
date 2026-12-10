@@ -1,0 +1,126 @@
+---
+title: Licensing requirements
+description: Learn about the licensing requirements and eligibility criteria for
+  accessing Adobe Commerce drop-ins.
+---
+
+# Licensing requirements
+
+Adobe Commerce drop-ins are available exclusively to customers with active Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer licenses. This page provides information about licensing requirements, how to access drop-ins, and what you need to know about versioning.
+
+## Eligibility criteria
+
+To access and use Adobe Commerce drop-ins, you must have one of the following:
+
+- **Adobe Commerce as a Cloud Service** license
+- **Adobe Commerce Optimizer** license
+
+Drop-ins are not available for other Adobe Commerce deployment types or standalone usage.
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Note
+
+If you are unsure about your licensing status or need to upgrade your license, contact your Adobe account representative.
+
+## How to access drop-ins
+
+Once you have confirmed your eligibility, you can access Adobe Commerce drop-ins through the following channels:
+
+1. **NPM Registry** - All drop-ins are published to npm under the `@dropins` scope. You can install them using standard package managers:
+
+   ```bash
+   npm install @dropins/storefront-cart
+   ```
+
+2. **GitHub Repositories** - Source code and documentation are available in the [Adobe Commerce GitHub organization](https://github.com/adobe-commerce).
+
+3. **Documentation** - Complete implementation guides and API references are available in this *Adobe Commerce Storefront* documentation.
+
+### Prerequisites
+
+Before implementing drop-ins in your storefront, ensure that you have:
+
+- An active Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license
+- The [Compatibility Package](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/storefront-compatibility/) installed on your Adobe Commerce backend
+- A modern JavaScript development environment
+- Familiarity with Adobe Commerce APIs and storefront development
+
+## Versioning and updates
+
+### Version 3.0.0 for B2C drop-ins
+
+All existing B2C drop-ins (Cart, Checkout, Product Details, and so on) are being updated to version 3.0.0 to include the updated license agreement. This version introduces:
+
+- Updated license terms (effective December 8, 2025)
+- No breaking changes to functionality
+- Continued support for all existing features and integrations
+
+### Version 1.0.0 for B2B drop-ins
+
+B2B drop-ins (Purchase Order, Company Management, Quote Management, etc.) are launching with version 1.0.0 beta, which includes:
+
+- The new license agreement from inception
+- Full B2B commerce capabilities
+- Integration with B2C drop-ins where applicable
+
+<InlineAlert slots="heading, text1" variant="info" />
+
+### Tip
+
+Existing storefront implementations will not be disrupted. Sites using version 2.x of drop-ins will continue to function.
+
+## Impact on existing implementations
+
+If you have already implemented drop-ins in your storefront:
+
+### No disruption to current deployments
+
+- **Existing implementations continue to work** - Sites using version 2.x of drop-ins will continue to function without interruption.
+- **No forced upgrades** - You can upgrade to version 3.0.0 on your own schedule.
+- **Backward compatibility** - The API surface remains consistent between version 2.x and 3.0.0.
+
+### Migration path
+
+When you are ready to upgrade to the latest version:
+
+1. Review the [license agreement](./license-agreement.md) to understand the updated terms.
+2. Update your package dependencies to version 3.0.0 or higher.
+3. Test your implementation in a development environment.
+4. Deploy the updates following your standard release process.
+
+## License agreement
+
+All drop-ins are governed by the Adobe Commerce Drop-in License Agreement. The agreement includes:
+
+- Terms for Adobe Commerce customers (Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license holders)
+- Terms for developers creating solutions with drop-ins
+- Usage restrictions and requirements
+- Intellectual property and confidentiality provisions
+
+<InlineAlert slots="heading, text1" variant="warning" />
+
+### Caution
+
+By downloading, installing, or using any Adobe Commerce drop-in, you agree to the terms and conditions of the license agreement. Review the agreement carefully before proceeding.
+
+View the complete [Adobe Commerce Drop-in License Agreement](./license-agreement.md).
+
+## Frequently asked questions
+
+### Can I use drop-ins without an Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license?
+
+No. Drop-ins are licensed exclusively for use with Adobe Commerce as a Cloud Service and Adobe Commerce Optimizer. They are not available for other deployment types or standalone usage.
+
+### Do I need to reinstall or reconfigure my implementation?
+
+No. Upgrading from version 2.x to version 3.0.0 requires only updating your package dependencies. The API surface and integration patterns remain consistent.
+
+### Where can I get help with licensing questions?
+
+For licensing questions or concerns, contact your Adobe account representative or Adobe Customer Support. For technical implementation questions, refer to the documentation on this site.
+
+## Additional resources
+
+- [Compatibility Package](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/storefront-compatibility/)
+- [Getting started guide](../quick-start.md)

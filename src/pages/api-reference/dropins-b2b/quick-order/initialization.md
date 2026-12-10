@@ -69,7 +69,7 @@ return initializers.mountImmediately(initialize, { langDefinitions });
 
 ### Tip
 
-For the full list of keys and multi-language support, see the [Quick Order Dictionary](./dictionary.md). For patterns and placeholders, see [Dictionary customization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+For the full list of keys and multi-language support, see the [Quick Order Dictionary](./dictionary.md). For patterns and placeholders, see [Dictionary customization](../../../developers/dropins/localization/dictionaries.md).
 
 ## Store configuration
 

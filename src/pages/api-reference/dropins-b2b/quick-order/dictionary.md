@@ -34,7 +34,7 @@ await initializers.mountImmediately(initialize, {
 });
 ```
 
-For multi-language support and advanced patterns, see [Dictionary customization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+For multi-language support and advanced patterns, see [Dictionary customization](../../../developers/dropins/localization/dictionaries.md).
 
 ## Default keys and values
 

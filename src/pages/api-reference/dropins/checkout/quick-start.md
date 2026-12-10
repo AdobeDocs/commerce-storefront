@@ -45,7 +45,7 @@ export default async function decorate(block) {
 }
 ```
 
-**New to drop-ins?** See the [Connect a drop-in](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/quick-start/) guide for complete step-by-step instructions.
+**New to drop-ins?** See the [Connect a drop-in](../../../developers/dropins/quick-start.md) guide for complete step-by-step instructions.
 
 ## Quick reference
 

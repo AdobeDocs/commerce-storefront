@@ -83,4 +83,4 @@ No container-specific settings. Enable Quick Order in Adobe Commerce: **Stores**
 
 ## Dictionary
 
-Labels such as "Add Products by SKU", "Use commas or paragraphs to separate SKUs.", "Enter SKUs here...", and "Add to List" come from the Quick Order dictionary. See [Quick Order Dictionary](../dictionary.md) and [Dictionary customization](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+Labels such as "Add Products by SKU", "Use commas or paragraphs to separate SKUs.", "Enter SKUs here...", and "Add to List" come from the Quick Order dictionary. See [Quick Order Dictionary](../dictionary.md) and [Dictionary customization](../../../../developers/dropins/localization/dictionaries.md).

@@ -43,7 +43,7 @@ await provider.render(ItemsQuoted, {
 })(block);
 ```
 
-To avoid missing strings, start from the defaults on this page and change only the keys you need. For multi-language support and advanced patterns, see the [Dictionary customization guide](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/dictionaries/).
+To avoid missing strings, start from the defaults on this page and change only the keys you need. For multi-language support and advanced patterns, see the [Dictionary customization guide](../../../developers/dropins/localization/dictionaries.md).
 
 ## Default keys and values
 

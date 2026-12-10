@@ -80,7 +80,7 @@ If you substitute, you are responsible for keeping compatibility with Commerce A
 
 A substituted drop-in no longer emits the ACDL events that analytics, personalization, product recommendations, and Live Search rely on. You'll need to publish those events yourself:
 
-- [Analytics events reference](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/analytics-events/) - the event lifecycle and the events each drop-in emits
+- [Analytics events reference](./analytics-events.md) - the event lifecycle and the events each drop-in emits
 - [Instrument analytics events without drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/instrument-analytics-events/) - a how-to showing how to publish those events with a helper script
 
 ### CREATE

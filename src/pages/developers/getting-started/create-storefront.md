@@ -66,7 +66,7 @@ This walkthrough uses Document Authoring on [DA.live](https://da.live/), the def
 
 ## Which backend do you have?
 
-Confirm which platform handles cart, checkout, and accounts for your project. Using the included drop-ins requires an active Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license. See [Licensing requirements](https://experienceleague.adobe.com/en/tools/commerce-storefront/licensing/) if you are unsure.
+Confirm which platform handles cart, checkout, and accounts for your project. Using the included drop-ins requires an active Adobe Commerce as a Cloud Service or Adobe Commerce Optimizer license. See [Licensing requirements](../dropins/licensing/index.md) if you are unsure.
 
 | Your project's backend                                                                                                                                                                            | What to confirm before continuing                                                                                                                                                                                                                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -275,5 +275,5 @@ To secure your content and site:
 ## More help on this topic
 
 - [Storefront configuration](https://experienceleague.adobe.com/en/tools/commerce-storefront/setup/configuration/commerce-configuration/): Look up connection settings and configuration sources.
-- [Drop-ins overview](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/introduction/) and [Extending drop-ins](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/): Understand and customize the included shopping features.
+- [Drop-ins overview](../dropins/index.md) and [Extending drop-ins](../dropins/extending.md): Understand and customize the included shopping features.
 - [Launch checklist](../launch-checklist.md): Check security, performance, and other requirements before production.

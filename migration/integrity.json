@@ -38,6 +38,11 @@
       "errors": []
     },
     {
+      "page": "custom-features/extending.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins-b2b/company-management/company-address-book.mdx",
       "pass": true,
       "errors": []
@@ -793,7 +798,22 @@
       "errors": []
     },
     {
+      "page": "dropins/connect-dropins.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "dropins/container-slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/dropin-containers.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "dropins/dropins-overview.mdx",
       "pass": true,
       "errors": []
     },
@@ -1498,6 +1518,16 @@
       "errors": []
     },
     {
+      "page": "events/analytics-events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "events/common-events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "get-started/create-storefront.mdx",
       "pass": true,
       "errors": []
@@ -1534,6 +1564,36 @@
     },
     {
       "page": "launch/launch-checklist.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "licensing/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "licensing/license-agreement.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "localization/commerce-tasks.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "localization/dictionaries.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "localization/labeling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "localization/linking.mdx",
       "pass": true,
       "errors": []
     },
@@ -2524,6 +2584,46 @@
     },
     {
       "page": "styling/styling.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/add-product-lines-to-cart-summary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/buy-online-pickup-in-store.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/customize-address-form-layout.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/customize-cart-summary.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/customize-order-summary-lines.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/multi-step-checkout.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "videos/shopper-experience.mdx",
       "pass": true,
       "errors": []
     }

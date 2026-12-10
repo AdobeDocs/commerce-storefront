@@ -59,6 +59,6 @@ ctx.onChange((next) => {
 
 ## Related resources
 
-- [Extending drop-in components](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/extending/) - Advanced customization techniques
+- [Extending drop-in components](./extending.md) - Advanced customization techniques
 - [Cart drop-in](../../api-reference/dropins/cart/index.md) - Cart drop-in documentation
 - [Recommendations drop-in](../../api-reference/dropins/recommendations/index.md) - Recommendations drop-in documentation
