@@ -6,7 +6,7 @@ description: Learn about the events used by the Company Switcher drop-in and the
 
 # Company Switcher Events and Data
 
-The **Company Switcher** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+The **Company Switcher** drop-in uses the [event bus](../../sdk/reference/events.md) to emit and listen to events for communication between drop-ins and external integrations.
 
 ## Events reference
 

@@ -6,7 +6,7 @@ description: Learn about the events used by the Cart and the data available
 
 # Cart Data & Events
 
-The **Cart** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+The **Cart** drop-in uses the [event bus](../../sdk/reference/events.md) to emit and listen to events for communication between drop-ins and external integrations.
 
 ## Events reference
 

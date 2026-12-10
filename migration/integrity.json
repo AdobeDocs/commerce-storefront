@@ -2173,6 +2173,51 @@
       "errors": []
     },
     {
+      "page": "sdk/reference/events.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/graphql.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/index.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/initializer.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/links.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/recaptcha.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/render.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/slots.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "page": "sdk/reference/VComponent.mdx",
+      "pass": true,
+      "errors": []
+    },
+    {
       "page": "sdk/utilities/classList.mdx",
       "pass": true,
       "errors": []

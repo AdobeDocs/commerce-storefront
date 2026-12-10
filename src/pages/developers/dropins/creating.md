@@ -454,7 +454,7 @@ provider.render(Container, {
 
 More Info
 
-For more details on the usage of *event bus*, *initializers*, and *render*, visit this documentation page: [SDK documentation](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/).
+For more details on the usage of *event bus*, *initializers*, and *render*, visit this documentation page: [SDK documentation](../../api-reference/sdk/reference/index.md).
 
 ### Styling the sandbox
 

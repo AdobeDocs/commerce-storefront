@@ -6,7 +6,7 @@ description: Learn about the events used by the Payment Services and the data
 
 # Payment Services Data & Events
 
-The Payment Services drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen for events, enabling communication between drop-ins and external integrations.
+The Payment Services drop-in uses the [event bus](../../sdk/reference/events.md) to emit and listen for events, enabling communication between drop-ins and external integrations.
 
 ## Events reference
 

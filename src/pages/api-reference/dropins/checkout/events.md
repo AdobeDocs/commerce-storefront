@@ -6,7 +6,7 @@ description: Learn about the events used by the Checkout and the data available
 
 # Checkout Data & Events
 
-The **Checkout** drop-in uses the [event bus](https://experienceleague.adobe.com/en/tools/commerce-storefront/sdk/reference/events) to emit and listen to events for communication between drop-ins and external integrations.
+The **Checkout** drop-in uses the [event bus](../../sdk/reference/events.md) to emit and listen to events for communication between drop-ins and external integrations.
 
 ## Events reference
 
