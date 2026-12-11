@@ -1,7 +1,7 @@
 {
-  "total": 623,
+  "total": 625,
   "offset": 0,
-  "limit": 623,
+  "limit": 625,
   "data": [
     {
       "page": "/",
@@ -3174,7 +3174,7 @@
         "https://avatars.githubusercontent.com/u/1828494?v=4",
         "https://avatars.githubusercontent.com/u/14320591?v=4"
       ],
-      "lastUpdated": "12/10/2026"
+      "lastUpdated": "12/11/2026"
     },
     {
       "page": "/developers/",
@@ -3182,6 +3182,13 @@
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
       "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/developers/ai-tools/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/11/2026"
     },
     {
       "page": "/developers/ai-tools/boilerplate-skills",
@@ -3763,6 +3770,13 @@
         "https://avatars.githubusercontent.com/u/1828494?v=4"
       ],
       "lastUpdated": "12/10/2026"
+    },
+    {
+      "page": "/developers/project-setup/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1828494?v=4"
+      ],
+      "lastUpdated": "12/11/2026"
     },
     {
       "page": "/developers/project-setup/backends",
