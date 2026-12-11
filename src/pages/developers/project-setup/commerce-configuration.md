@@ -294,11 +294,7 @@ The analytics section contains store and environment metadata for tracking and r
 > - **`website-id`** - Numeric ID for the website
 > - **`website-name`** - Display name for the website
 >
-> <InlineAlert slots="heading, text1" variant="info" />
->
-> ### Adobe Experience Platform integration
->
-> To enable automatic event forwarding to Adobe Experience Platform, include both `aep-ims-org-id` and `aep-datastream-id` in your analytics configuration. When both values are present, events will automatically be sent to AEP. See the [Adobe Experience Platform integration guide](../production/adobe-experience-platform.md) for detailed setup instructions.
+> **Adobe Experience Platform integration.** To enable automatic event forwarding to Adobe Experience Platform, include both `aep-ims-org-id` and `aep-datastream-id` in your analytics configuration. When both values are present, events will automatically be sent to AEP. See the [Adobe Experience Platform integration guide](../production/adobe-experience-platform.md) for detailed setup instructions.
 
 ### Adobe Commerce Optimizer
 

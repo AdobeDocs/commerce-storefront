@@ -112,11 +112,7 @@ This task requires a GitHub account with access to the organization or account w
 
 > Create the repo under your organization by choosing the organization as the Owner. Because installing the Code Sync app may require admin approval, confirm that you have permission to create repositories and install GitHub Apps in the organization.
 >
-> <InlineAlert slots="heading, text1" variant="info" />
->
-> ### Trouble with organization access?
->
-> If you have trouble with your organization access, you can create your repo from a personal account first, then migrate that repo to a [repoless](https://www.aem.live/docs/repoless) Edge Delivery Services site after you learn more about EDS and repoless.
+> **Trouble with organization access?** If you have trouble with your organization access, you can create your repo from a personal account first, then migrate that repo to a [repoless](https://www.aem.live/docs/repoless) Edge Delivery Services site after you learn more about EDS and repoless.
 
 ![Create your storefront repo](../images/1136211ce3bd-create-repo.webp)
 
