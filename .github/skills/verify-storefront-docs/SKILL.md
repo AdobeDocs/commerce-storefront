@@ -14,8 +14,9 @@ checks. Read [writing](../writing/SKILL.md),
 [markup](../markup/SKILL.md) for the editorial and renderer contract.
 
 1. Scope the review to the requested pages or the union of branch and uncommitted
-   changes, excluding deleted files. Use `main`, not the source site's `release`,
-   as the devsite comparison base. Preserve unrelated work.
+   changes, excluding deleted files. Use `migrate-all` until the S0 cutover, then
+   `main`, not the source site's `release`, as the devsite comparison base.
+   Preserve unrelated work.
 2. Read the [source catalog](../release-notes/code-sources.json). For each claim,
    select the owning repo and a live stable ref. For release notes, use the target
    suite's exact tags and package pins. Do not infer stable behavior from an

@@ -36,7 +36,8 @@ submitting a pull request!
 ## Authoring Devsite Documentation
 
 This repository publishes Markdown from `src/pages/` with Adobe's devsite
-renderer. The PR base is `main`. The migration source uses Starlight MDX;
+renderer. The PR base is `migrate-all` until the S0 (COMDOX-2007) cutover,
+then `main`. The migration source uses Starlight MDX;
 its imports, components, pnpm commands, and `release` branch workflow do not
 apply here. See [the migration source](../README.md#migration-source).
 
@@ -94,7 +95,7 @@ and group-selection tests plus the existing devsite lint and link commands.
 The template smoke test uses an isolated temporary repo and requires zero lint
 and link issues; it is not a product-release fact check.
 
-PR CI runs these authoring tests on every PR to `main`, checks changed Markdown
+PR CI runs these authoring tests on every PR to `migrate-all` or `main`, checks changed Markdown
 pages, and runs devsite lint and link checks for page changes. External dead-link
 results may be warnings rather than fatal errors; review and disclose them.
 Factual acceptance criteria remain blocking even if automated checks pass.

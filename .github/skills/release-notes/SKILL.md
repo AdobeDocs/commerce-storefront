@@ -15,7 +15,8 @@ Use the [template](template.md) for layout only, not as product evidence.
 
 ## Scope and inputs
 
-- Work in AdobeDocs/commerce-storefront, with PR base `main`. Default writes are
+- Work in AdobeDocs/commerce-storefront, with PR base `migrate-all` until the
+  S0 (COMDOX-2007) cutover, then `main`. Default writes are
   `src/pages/releases/index.md` and `src/pages/releases/changelog.md` only. Ask
   before expanding scope to configuration, skills, package files, or other pages.
 - Read the existing release pages. Preserve every previous suite and dated entry.

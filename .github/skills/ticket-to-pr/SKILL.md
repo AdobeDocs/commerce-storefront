@@ -10,7 +10,8 @@ description: >-
 
 Accept `/ticket-to-pr <KEY-or-URL> --groups <ID> [ID ...]`, or the same request
 in ordinary language. The repository is AdobeDocs/commerce-storefront; the PR
-base is `main`, not the source site's `release` branch.
+base is `migrate-all` until the S0 (COMDOX-2007) cutover, then `main`, not the
+source site's `release` branch.
 
 ## Read and select
 
@@ -63,6 +64,6 @@ Read and fill the actual [PR template](../../PULL_REQUEST_TEMPLATE.md), includin
 the Jira URL, group ledger, changed pages, source evidence, and validation results.
 Show the diff, title, and body. Do not create a branch, commit, push, or open a PR
 without explicit authorization. Once authorized, use a ticket-prefixed branch,
-plain commit/push, and `main` as PR base. Do not force-push, squash unrelated
+plain commit/push, and `migrate-all` as PR base until cutover. Do not force-push, squash unrelated
 commits, hardcode reviewers, or use the old repo's PR body. If there are no changes,
 report that fact instead of opening an empty PR.

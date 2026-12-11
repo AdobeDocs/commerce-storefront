@@ -1,7 +1,7 @@
 # Adobe Commerce storefront documentation
 
 This is the AdobeDocs/commerce-storefront devsite repository. Its PR base is
-`main`. Published pages are Markdown in `src/pages/`, not Starlight MDX.
+`migrate-all` until the S0 (COMDOX-2007) cutover, then `main`. Published pages are Markdown in `src/pages/`, not Starlight MDX.
 Read [Contributing](CONTRIBUTING.md) and the nearest page before editing.
 
 - Apply [writing](skills/writing/SKILL.md), [markup](skills/markup/SKILL.md),
