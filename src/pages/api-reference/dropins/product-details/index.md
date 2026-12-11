@@ -95,12 +95,6 @@ The PDP component renders product types configured in your Adobe Commerce instan
 - *Simple products* are products that are defined with a single price and quantity. Catalog Service maps the simple, virtual, downloadable, and gift card product types to [simpleProductViews](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/products/#return-details-about-a-simple-product).
 - *Complex products* comprise multiple simple products. The component simple products can have different prices. A complex product can also be defined so that the shopper can specify the quantity of component simple products. Catalog Service maps the configurable, bundle, and grouped product types to [complexProductViews](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/products/#return-details-about-a-complex-product).
 
-  ### Pro tip!
-
-  Go to the [Commerce APIs
-  &#x20;   Playground](https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/commerce-services/)
-  and run the `product` query to see the product data structure for different product types.
-
 ## Product metadata and SEO
 
 Generating product metadata is crucial for optimizing search engine visibility, enhancing user experience, integrating with social media, supporting ecommerce functionality, ensuring compliance, and enabling data-driven decision-making.

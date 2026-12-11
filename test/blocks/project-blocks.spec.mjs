@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 
 const resolverSource = await readFile(new URL('../../src/pages/blocks/project-blocks.js', import.meta.url), 'utf8');
 const sharedSource = await readFile(new URL('../../../adp-devsite/hlx_statics/scripts/lib-helix.js', import.meta.url), 'utf8');
+const iframeSource = await readFile(new URL('../../../adp-devsite/hlx_statics/blocks/iframe/iframe.js', import.meta.url), 'utf8');
 const origin = 'http://project.test';
 const prefix = '/commerce/storefront/';
 
@@ -10,14 +11,29 @@ test.beforeEach(async ({ page }) => {
   const scripts = new Map([
     [`${prefix}blocks/project-blocks.js`, resolverSource],
     ['/hlx_statics/scripts/lib-helix.js', sharedSource],
-    ['/hlx_statics/scripts/lib-adobeio.js', 'export const isLocalHostEnvironment = () => true; export const isStageEnvironment = () => false; export const getFranklinSubfolders = () => [];'],
+    ['/hlx_statics/blocks/iframe/iframe.js', iframeSource],
+    ['/hlx_statics/scripts/lib-adobeio.js', `
+      export const isLocalHostEnvironment = () => true;
+      export const isStageEnvironment = () => false;
+      export const getFranklinSubfolders = () => [];
+      export function createTag(name, attributes) {
+        const element = document.createElement(name);
+        Object.entries(attributes).forEach(([key, value]) => element.setAttribute(key, value));
+        return element;
+      }
+      export function addExtraScriptWithReturn() {
+        const script = document.createElement('script');
+        queueMicrotask(() => script.onload?.());
+        return script;
+      }
+    `],
     ['/hlx_statics/blocks/fragment/fragment.js', 'export const loadFragment = async () => null;'],
   ]);
   await page.route(`${origin}/**`, (route) => {
     const source = scripts.get(new URL(route.request().url()).pathname);
     return route.fulfill({
       contentType: source ? 'text/javascript' : 'text/html',
-      body: source || '<!doctype html><html></html>',
+      body: source || '<!doctype html><html><head><meta name="githubblobpath" content="https://github.com/AdobeDocs/commerce-storefront/blob/migrate-all/src/pages/index.md"></head></html>',
     });
   });
   await page.goto(`${origin}${prefix}`);
@@ -196,3 +212,54 @@ test('shared loader decorates a registered project block', async ({ page }) => {
   });
   expect(result).toEqual({ decorated: 'project', status: 'loaded' });
 });
+
+for (const src of [
+  'https://experienceleague.adobe.com/en/tools/commerce-storefront/storybook-static/iframe.html?id=design-colors--overview',
+  'https://experienceleague.adobe.com/en/tools/commerce-storefront/storybook-static/iframe.html?id=design-grid-system--overview',
+  'https://experienceleague.adobe.com/en/tools/commerce-storefront/storybook-static/iframe.html?id=design-shape-styles--overview',
+  'https://experienceleague.adobe.com/en/tools/commerce-storefront/storybook-static/iframe.html?id=design-spacing--overview',
+  'https://experienceleague.adobe.com/en/tools/commerce-storefront/storybook-static/iframe.html?id=design-typography--overview',
+  'https://video.tv.adobe.com/v/3441114?learn=on',
+  'https://video.tv.adobe.com/v/3441699?learn=on',
+  'https://video.tv.adobe.com/v/3442787?learn=on',
+  'https://video.tv.adobe.com/v/3442351?learn=on',
+  'https://video.tv.adobe.com/v/3441185?learn=on',
+  'https://video.tv.adobe.com/v/3442650?learn=on',
+  'https://video.tv.adobe.com/v/3446762?learn=on',
+  'https://video.tv.adobe.com/v/3446762?learn=on&setting=a=b#chapter',
+  'https://experienceleague.adobe.com/en/tools/commerce-storefront/storybook-static/iframe.html?id=design-colors--overview&args=label:a=b',
+]) {
+  test(`preserves iframe query settings: ${src}`, async ({ page }) => {
+    await page.route('https://experienceleague.adobe.com/**', (route) => route.fulfill({ body: '' }));
+    await page.route('https://video.tv.adobe.com/**', (route) => route.fulfill({ body: '' }));
+    await page.route('**/iframe/iframe.css', (route) => route.fulfill({ contentType: 'text/css', body: '' }));
+    const result = await page.evaluate(async (source) => {
+      const wrapper = document.createElement('div');
+      const block = document.createElement('div');
+      block.className = 'iframe';
+      block.dataset.blockName = 'iframe';
+      for (const metadata of [`data-src=${source}`, ' data-height = 420px ', 'data-enabled', 'data-empty=', 'data-label= value = spaced ']) {
+        const row = document.createElement('div');
+        const cell = document.createElement('div');
+        const code = document.createElement('code');
+        code.textContent = metadata;
+        cell.append(code);
+        row.append(cell);
+        block.append(row);
+      }
+      wrapper.append(block);
+      document.body.append(wrapper);
+      await window.sharedLoader.loadBlock(block);
+      return {
+        configuredSrc: block.dataset.src,
+        enabled: block.dataset.enabled,
+        empty: block.dataset.empty,
+        label: block.dataset.label,
+        remainingMetadata: block.querySelectorAll('code').length,
+      };
+    }, src);
+    expect(result).toEqual({ configuredSrc: src, enabled: 'true', empty: 'true', label: 'value = spaced', remainingMetadata: 0 });
+    await expect(page.locator('#penpalIframe')).toHaveAttribute('src', src);
+    await expect(page.locator('#penpalIframe')).toHaveCSS('height', '420px');
+  });
+}

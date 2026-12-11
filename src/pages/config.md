@@ -201,37 +201,37 @@
       - [commerce-picker](authors/getting-started/visual-editing/commerce-picker.md)
     - [How-tos](how-tos/index.md)
       - [Overview](how-tos/index.md)
-      - Author How-tos
-        - [Browse All](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/#how-tos-for-authors/)
-        - Pages and blocks
+      - [Author how-tos](how-tos/index.md#how-tos-for-authors)
+        - [Browse all](how-tos/index.md#how-tos-for-authors)
+        - [Pages and blocks](how-tos/index.md#pages-and-blocks)
           - [Build a category page manually](how-tos/manual-category-page.md)
           - [Add a block to a page](how-tos/add-block-to-page.md)
           - [Add page metadata](how-tos/add-page-metadata.md)
           - [Apply section styling](how-tos/apply-section-styling.md)
-        - Products and campaigns
+        - [Products and campaigns](how-tos/index.md#products-and-campaigns)
           - [Preview a product](how-tos/preview-product.md)
           - [Feature a product on a campaign page](how-tos/feature-product-on-campaign-page.md)
           - [Add supporting content to product pages](how-tos/add-supporting-content-to-product-pages.md)
           - [Show enrichment content](how-tos/show-enrichment-content.md)
           - [Show targeted content](how-tos/show-targeted-content.md)
           - [Add product recommendations](how-tos/add-product-recommendations.md)
-        - Labels and experiments
+        - [Labels and experiments](how-tos/index.md#labels-and-experiments)
           - [Change labels and placeholders](how-tos/change-labels-and-placeholders.md)
           - [Create a page experiment](how-tos/create-page-experiment.md)
           - [Test alternate storefront labels](how-tos/test-alternate-storefront-labels.md)
-        - Publishing and translation
+        - [Publishing and translation](how-tos/index.md#publishing-and-translation)
           - [Copy content between projects](how-tos/copy-content-between-projects.md)
           - [Translate storefront content](how-tos/translate-storefront-content.md)
           - [Submit a storefront sitemap](how-tos/submit-storefront-sitemap.md)
         - [Add terms and conditions to checkout](how-tos/add-terms-and-conditions.md)
-      - Developer How-tos
-        - [Browse All](https://experienceleague.adobe.com/en/tools/commerce-storefront/how-tos/#how-tos-for-developers/)
-        - Product and category pages
+      - [Developer how-tos](how-tos/index.md#how-tos-for-developers)
+        - [Browse all](how-tos/index.md#how-tos-for-developers)
+        - [Product and category pages](how-tos/index.md#product-and-category-pages)
           - [Add breadcrumbs to product and category pages](how-tos/breadcrumbs-plp-pdp.md)
           - [Add gift options to a product page](how-tos/gift-options.md)
           - [Add a Notify Me button](how-tos/notify-me-cta.md)
           - [Generate category pages programmatically](how-tos/automatic-category-page.md)
-        - Cart and checkout
+        - [Cart and checkout](how-tos/index.md#cart-and-checkout)
           - [Add a custom payment method](how-tos/add-payment-method.md)
           - [Add custom product lines to the cart summary](how-tos/add-product-lines-to-cart-summary.md)
           - [Add messages to the mini cart](how-tos/add-messages-to-mini-cart.md)
@@ -244,18 +244,18 @@
           - [Integrate address verification](how-tos/address-integration.md)
           - [Use saved cards in checkout](how-tos/vaulted-cards-in-checkout.md)
           - [Validate a shipping address](how-tos/validate-shipping-address.md)
-        - Accounts and wishlist
+        - [Accounts and wishlist](how-tos/index.md#accounts-and-wishlist)
           - [Add stored payment methods to My Account](how-tos/payment-services-my-account.md)
           - [Customize the address form layout](how-tos/customize-layout.md)
           - [Display an additional wishlist](how-tos/render-additional-wishlist.md)
           - [Sign in or create an account for AI agents](how-tos/sign-in-or-create-account-for-ai-agents.md)
           - [Validate a saved address](how-tos/validate-address.md)
-        - Orders
+        - [Orders](how-tos/index.md#orders)
           - [Implement order cancellation](how-tos/order-cancellation.md)
-        - Search
+        - [Search](how-tos/index.md#search)
           - [Combine content and product search results](how-tos/federated-search.md)
           - [Configure search redirects](how-tos/search-redirects.md)
-        - Analytics
+        - [Analytics](how-tos/index.md#analytics)
           - [Instrument analytics events](how-tos/instrument-analytics-events.md)
           - [Publish an add-to-cart event](how-tos/instrument-add-to-cart-event.md)
           - [Publish a product page view event](how-tos/instrument-product-page-view-event.md)
@@ -622,10 +622,6 @@
           - [getPathValue](api-reference/sdk/utilities/getpathvalue.md)
         - [SDK CLI](api-reference/sdk/cli.md)
       - [Dropins AI tools](api-reference/dropins-ai-tools.md)
-      - API Playgrounds
-        - [Introduction](https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/)
-        - [Commerce API Playground](https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/commerce-services/)
-        - [Commerce Optimizer API Playground](https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/commerce-optimizer/)
       - [Package Archive](api-reference/package-archive/index.md)
         - [Adobe Commerce 2.4.8](api-reference/package-archive/v248.md)
         - [Adobe Commerce 2.4.7](api-reference/package-archive/v247.md)
