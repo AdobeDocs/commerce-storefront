@@ -15,7 +15,7 @@ Before creating the project, confirm your backend type and access to its require
 
 [Prerequisites](../project-setup/before-you-start.md) lists the accounts, permissions, and tools needed for project creation. For local tooling, content preview URLs, and verification, use [Run your storefront locally](./run-locally.md).
 
-You can return later for optional steps such as Sidekick and Experience Workspace.
+You can set up these authoring tools later. The [Sidekick browser extension](#use-sidekick-for-content-editing) lets you preview, publish, and open source documents. [Experience Workspace](#use-experience-workspace-for-content-editing) lets you edit content directly on a preview or live page without opening the source document.
 
 ## Site Creator or this walkthrough
 
@@ -38,7 +38,7 @@ If your organization does not allow Site Creator at all, ask the project owner f
 
 ## Big picture
 
-This how-to uses Edge Delivery Services (EDS) to host the storefront, the Commerce boilerplate for code, and Document Authoring (DA.live) for page content. You create a new EDS storefront from the [Commerce boilerplate template](https://github.com/hlxsites/aem-boilerplate-commerce). After you connect your own backend, the same repo holds local preview, demo content, and a path to production.
+Edge Delivery Services (EDS) hosts the storefront and serves its pages from servers close to shoppers. The [Commerce boilerplate template](https://github.com/hlxsites/aem-boilerplate-commerce) provides the code, and Document Authoring (DA.live) provides the page content. After you connect your own backend, use the same repository for local preview and deployment.
 
 Complete the repository, code connection, Commerce configuration, and content setup first. Then continue to local development. Authoring tools can wait; review access controls before sharing the site.
 
@@ -62,7 +62,7 @@ Steps to create and configure your starter storefront. The numbered list below e
 
 ### Document Authoring content source
 
-This walkthrough uses Document Authoring on [DA.live](https://da.live/), the default for new EDS storefronts. For AEM Sites content (for example, Commerce drop-ins on an existing AEM as a Cloud Service site), content setup differs. See the [XCOM boilerplate](https://github.com/adobe-rnd/aem-boilerplate-xcom) and [Edge Delivery Services with AEM Sites](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/edge-delivery/overview).
+This walkthrough uses Document Authoring on [DA.live](https://da.live/), the default for new EDS storefronts. You can build pages without writing code by using tables in the source documents to define page blocks. For AEM Sites content (for example, Commerce drop-ins on an existing AEM as a Cloud Service site), content setup differs. See the [XCOM boilerplate](https://github.com/adobe-rnd/aem-boilerplate-xcom) and [Edge Delivery Services with AEM Sites](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/edge-delivery/overview).
 
 ## Which backend do you have?
 

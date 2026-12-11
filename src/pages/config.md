@@ -18,7 +18,7 @@
         - [Make your first change](developers/getting-started/first-change.md)
         - [Install the AI tools](developers/getting-started/ai.md)
         - [Make a change with AI](developers/getting-started/develop-with-ai.md)
-      - AI tools
+      - [AI tools](developers/ai-tools/index.md)
         - [Boilerplate skills](developers/ai-tools/boilerplate-skills.md)
         - [Dropins AI tools](developers/ai-tools/dropins-ai-tools.md)
         - [Wayfinder](developers/ai-tools/wayfinder.md)
@@ -29,7 +29,7 @@
         - [How drop-ins coordinate](developers/architecture/drop-ins-on-a-page.md)
         - [Commerce services at a glance](developers/architecture/commerce-services-and-backends.md)
         - [Event bus](developers/architecture/events.md)
-      - Project setup
+      - [Project setup](developers/project-setup/index.md)
         - [Prerequisites](developers/project-setup/before-you-start.md)
         - [Backend options](developers/project-setup/backends.md)
         - [Storefront configuration](developers/project-setup/commerce-configuration.md)
