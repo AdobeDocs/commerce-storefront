@@ -1,0 +1,60 @@
+---
+name: PR validation
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: AdobeDocs/adp-devsite-workflow/.github/workflows/validate-pr-v3.yml@main
+    with:
+      pr_number: ${{ github.event.pull_request.number }}
+      base_ref: ${{ github.event.pull_request.base.ref }}
+
+  authoring:
+    name: Storefront authoring and links
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - name: Install authoring dependencies
+        run: npm install --ignore-scripts
+
+      - name: Check authoring workflow and changed Markdown
+        id: authoring
+        continue-on-error: true
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git diff --name-only --diff-filter=ACMR -z "origin/${BASE_REF}...HEAD" -- ':(glob)src/pages/**/*.md' ':(glob)src/pages/**/*.mdx' > "$RUNNER_TEMP/storefront-authoring-pages"
+          mapfile -d '' -t pages < "$RUNNER_TEMP/storefront-authoring-pages"
+          npm run check:authoring -- "${pages[@]}"
+          npm run test:authoring
+
+      - name: Check for src/pages changes
+        id: changes
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          changed_files=$(git diff --name-only "origin/${BASE_REF}...HEAD" -- src/pages/)
+          if [[ -n "$changed_files" ]]; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check links
+        if: steps.changes.outputs.changed == 'true'
+        run: npm run link:checkAllLinks
+
+      - name: Fail if authoring checks found errors
+        if: steps.authoring.outcome == 'failure'
+        run: exit 1
