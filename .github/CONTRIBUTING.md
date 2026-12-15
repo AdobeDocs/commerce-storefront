@@ -33,6 +33,77 @@ for more information on sending pull requests.
 Lastly, please follow the [pull request template](PULL_REQUEST_TEMPLATE.md) when
 submitting a pull request!
 
+## Authoring Devsite Documentation
+
+This repository publishes Markdown from `src/pages/` with Adobe's devsite
+renderer. The PR base is `main`. The migration source uses Starlight MDX;
+its imports, components, pnpm commands, and `release` branch workflow do not
+apply here. See [the migration source](../README.md#migration-source).
+
+### Writing and Formatting
+
+- **Audience:** Write for developers, including those new to Commerce storefronts.
+	Explain unfamiliar Commerce concepts, preserve common developer abbreviations,
+	and lead with the result and its benefit. Keep guidance factual and reassuring
+	without promising unsupported behavior.
+- **Pages:** Use `.md` files with `title` and `description` frontmatter and one H1.
+	Use sentence-case headings, ordered procedures, Markdown tables, and
+	language-tagged code fences. Name files and explain placeholders in examples.
+- **Links:** Use relative `.md` links for migrated pages, with actual heading
+	anchors. Consult `migration/manifest.json`; use verified published deep links
+	for unmigrated topics. Register new pages in `src/pages/config.md`.
+- **Components:** Replace Starlight wrappers with Markdown. Native devsite
+	markers consume consecutive Markdown nodes according to their slots; they are
+	not JSX. Follow the [markup skill](skills/markup/SKILL.md) and the
+	[project-block contract](../BLOCK_DEVELOPMENT.md) before changing a marker.
+- **Facts:** Verify named APIs, props, events, paths, defaults, backend support,
+	and licensing against live implementation or exact product documentation.
+	Record missing evidence rather than guessing.
+
+### Shared Agent Skills
+
+These workspace skills are available to writers and agents in `.github/skills/`:
+
+| Skill | Use |
+| --- | --- |
+| [writing](skills/writing/SKILL.md) | Prose, developer audience, and product naming |
+| [markup](skills/markup/SKILL.md) | Devsite Markdown and native component contracts |
+| [commerce-storefront-docs](skills/commerce-storefront-docs/SKILL.md) | Commerce terminology and topic structure |
+| [release-notes](skills/release-notes/SKILL.md) | Evidence-backed release suites and Markdown changelog entries |
+| [verify-storefront-docs](skills/verify-storefront-docs/SKILL.md) | Source, link, and renderer verification |
+| [ticket-to-pr](skills/ticket-to-pr/SKILL.md) | Jira implementation, exact group IDs, and PR handoff |
+
+For a grouped story, request `/ticket-to-pr <STORY-KEY> --groups <ID> [ID ...]`
+with IDs actually defined in that story. The workflow checks prerequisites and
+reports completion by ID; it does not invent IDs or silently expand the selection.
+
+### Done Checks
+
+Use the Node version in `package.json` and install dependencies with
+`npm install --ignore-scripts`. Before requesting review, run:
+
+```bash
+npm run check:authoring -- src/pages/path/to/changed-page.md
+npm run check:docs
+```
+
+Replace the example path with actual changed pages. `check:authoring` validates
+shared skill metadata, local links and anchors, and supplied pages' frontmatter,
+H1, code fences, and legacy MDX syntax. `check:docs` also runs the release-template
+and group-selection tests plus the existing devsite lint and link commands.
+The template smoke test uses an isolated temporary repo and requires zero lint
+and link issues; it is not a product-release fact check.
+
+PR CI runs these authoring tests on every PR to `main`, checks changed Markdown
+pages, and runs devsite lint and link checks for page changes. External dead-link
+results may be warnings rather than fatal errors; review and disclose them.
+Factual acceptance criteria remain blocking even if automated checks pass.
+
+For native component or layout changes, also run `npm run preview` and affected
+block tests. Record source evidence, commands, results, warnings, and each
+requested group's acceptance evidence in the PR. Preserve previous release suites
+and unrelated work; obtain approval before committing or pushing.
+
 ## From Contributor To Committer
 
 We love contributions from our community! If you'd like to go a step beyond contributor
