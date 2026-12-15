@@ -89,6 +89,10 @@ test('serves the static block manifest for GET and HEAD requests', async () => {
       js: 'storefronthome/storefronthome.js',
       css: 'storefronthome/storefronthome.css',
     },
+    table: {
+      js: 'table/table.js',
+      css: 'table/table.css',
+    },
   });
   const head = await fetch(url, { method: 'HEAD' });
   assert.equal(head.status, 200);

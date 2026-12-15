@@ -2,6 +2,7 @@
 title: Checkout initialization
 description: Configure the Checkout drop-in with language definitions, custom
   data models, and drop-in-specific options.
+projectBlocks: blocks/project-blocks.js
 ---
 
 # Checkout initialization

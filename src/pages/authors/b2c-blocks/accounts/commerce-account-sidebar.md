@@ -2,6 +2,7 @@
 title: Commerce Account Sidebar
 description: Customers navigate account sections through this sidebar. Place it
   on account pages for easy navigation.
+projectBlocks: blocks/project-blocks.js
 ---
 
 # Commerce Account Sidebar
@@ -16,7 +17,7 @@ No configurations available for this block.
 
 Control the section styling, spacing, and layout that wraps your commerce block. All properties are optional:
 
-| section-metadata |                     |
+| [[table:block-example]] section-metadata | |
 | ---------------- | ------------------- |
 | Style            | *light (optional)*  |
 | Padding          | *medium (optional)* |

@@ -2,5 +2,9 @@
   "storefronthome": {
     "js": "storefronthome/storefronthome.js",
     "css": "storefronthome/storefronthome.css"
+  },
+  "table": {
+    "js": "table/table.js",
+    "css": "table/table.css"
   }
 }
